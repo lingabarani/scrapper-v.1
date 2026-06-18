@@ -40,6 +40,9 @@ export interface FashionImageMetadata {
   retry_count: number;
   blocked_status: MetadataBlockedStatus;
   out_of_scope_for_ai_analysis: boolean;
+  target_bucket?: string;
+  counted_toward_portal_target?: boolean;
+  in_scope_for_trend_analysis?: boolean;
   ai_eligible: boolean;
   ai_ineligibility_reason: string;
   ai_exclusion_reason: string;
@@ -79,6 +82,9 @@ export const metadataFields = [
   'retry_count',
   'blocked_status',
   'out_of_scope_for_ai_analysis',
+  'target_bucket',
+  'counted_toward_portal_target',
+  'in_scope_for_trend_analysis',
   'ai_eligible',
   'ai_ineligibility_reason',
   'ai_exclusion_reason',

@@ -1,9 +1,9 @@
 import ExcelJS from 'exceljs';
+import { mkdir, rename, rm } from 'node:fs/promises';
 import path from 'node:path';
 import type { MetadataRecord } from '../types/metadata.js';
 import { metadataFields } from '../config/metadataSchema.js';
 import { combinedMetadataPath, portalMetadataPath } from '../utils/fileManager.js';
-import { logger } from '../utils/logger.js';
 
 const widthByField: Record<string, number> = {
   image_id: 66,
@@ -20,12 +20,14 @@ const widthByField: Record<string, number> = {
 
 export async function writePortalMetadata(portal: string, week: string, records: MetadataRecord[]): Promise<string> {
   const outputPath = portalMetadataPath(portal, week);
-  return writeWorkbookWithFallback(outputPath, records);
+  await writeWorkbook(outputPath, records);
+  return outputPath;
 }
 
 export async function writeCombinedMetadata(week: string, records: MetadataRecord[]): Promise<string> {
   const outputPath = combinedMetadataPath(week);
-  return writeWorkbookWithFallback(outputPath, records);
+  await writeWorkbook(outputPath, records);
+  return outputPath;
 }
 
 export async function writeMetadataFiles(week: string, records: MetadataRecord[]): Promise<void> {
@@ -37,6 +39,7 @@ export async function writeMetadataFiles(week: string, records: MetadataRecord[]
 }
 
 async function writeWorkbook(filePath: string, records: MetadataRecord[]): Promise<void> {
+  await mkdir(path.dirname(filePath), { recursive: true });
   const workbook = new ExcelJS.Workbook();
   const sheet = workbook.addWorksheet('metadata');
   sheet.columns = metadataFields.map((field) => ({
@@ -47,23 +50,16 @@ async function writeWorkbook(filePath: string, records: MetadataRecord[]): Promi
   sheet.addRows(records.map((record) => normalizeRecord(record)));
   sheet.getRow(1).font = { bold: true };
   sheet.views = [{ state: 'frozen', ySplit: 1 }];
-  await workbook.xlsx.writeFile(filePath);
-}
-
-async function writeWorkbookWithFallback(filePath: string, records: MetadataRecord[]): Promise<string> {
+  const tempPath = temporaryWorkbookPath(filePath);
   try {
-    await writeWorkbook(filePath, records);
-    return filePath;
+    await workbook.xlsx.writeFile(tempPath);
+    await rename(tempPath, filePath);
   } catch (error) {
-    if (!isLockedFileError(error)) throw error;
-    const fallbackPath = timestampedWorkbookPath(filePath);
-    logger.warn('Excel file is locked. Close Excel before rerun.', {
-      targetPath: filePath,
-      fallbackPath,
-      error: error instanceof Error ? error.message : String(error),
-    });
-    await writeWorkbook(fallbackPath, records);
-    return fallbackPath;
+    await rm(tempPath, { force: true }).catch(() => undefined);
+    if (isLockedFileError(error)) {
+      throw new Error(`Cannot write metadata because Excel has the file open: ${filePath}`);
+    }
+    throw error;
   }
 }
 
@@ -71,10 +67,10 @@ function isLockedFileError(error: unknown): boolean {
   return Boolean(error && typeof error === 'object' && 'code' in error && String((error as { code?: unknown }).code) === 'EBUSY');
 }
 
-function timestampedWorkbookPath(filePath: string): string {
+function temporaryWorkbookPath(filePath: string): string {
   const parsed = path.parse(filePath);
-  const stamp = new Date().toISOString().replace(/[-:]/g, '').replace(/\.\d{3}Z$/, '');
-  return path.join(parsed.dir, `${parsed.name}_${stamp}${parsed.ext}`);
+  const stamp = `${process.pid}_${Date.now()}`;
+  return path.join(parsed.dir, `.${parsed.name}.${stamp}.tmp${parsed.ext}`);
 }
 
 function normalizeRecord(record: MetadataRecord): Record<string, string | number | boolean> {

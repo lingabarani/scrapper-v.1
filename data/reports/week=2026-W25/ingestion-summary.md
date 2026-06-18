@@ -1,57 +1,61 @@
 # Weekly Ingestion Summary
 
-Generated: 2026-06-17T12:56:21.656Z
+Generated: 2026-06-18T12:43:38.725Z
 Week: 2026-W25
-Run ID: 5e0ab1b5-06e5-405a-84b3-8400cc042c5b
+Run ID: 7484d8ce-22a8-41c8-bf2f-ed02f66bc88d
 Total portals: 8
 
 ## Totals
 
-- Total records: 144
-- Total success: 9
-- Total failed: 41
-- Total blocked: 37
-- Total duplicates: 94
-- Total AI eligible: 79
-- Total out of scope: 28
-- Total low resolution: 97
-- Success percentage: 71.53%
+- Total records: 324
+- Total success: 71
+- Total failed: 49
+- Total blocked: 4
+- Total duplicates: 204
+- Valid in-scope target images: 71
+- Accessories ignored: 0
+- Unknown ignored: 11
+- Total AI eligible: 129
+- Total out of scope: 15
+- Total low resolution: 273
+- Success percentage: 84.88%
 
 ## Portal Summary
 
-| Portal | Records | Success | Failed | Blocked | Duplicates | AI Eligible | Out of Scope | Low Resolution | Success % | Status |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| asos | 40 | 0 | 0 | 0 | 40 | 30 | 10 | 40 | 100% | partial |
-| hbx | 28 | 0 | 4 | 0 | 24 | 16 | 8 | 24 | 85.71% | partial |
-| revolve | 39 | 9 | 0 | 0 | 30 | 33 | 6 | 33 | 100% | pass |
-| zara | 10 | 0 | 10 | 10 | 0 | 0 | 1 | 0 | 0% | blocked |
-| hm | 9 | 0 | 9 | 9 | 0 | 0 | 1 | 0 | 0% | blocked |
-| vogue | 3 | 0 | 3 | 3 | 0 | 0 | 1 | 0 | 0% | blocked |
-| mango | 8 | 0 | 8 | 8 | 0 | 0 | 1 | 0 | 0% | blocked |
-| shein | 7 | 0 | 7 | 7 | 0 | 0 | 0 | 0 | 0% | blocked |
+| Portal | Target Progress | Records | Success | Failed | Blocked | Duplicates | Accessories Ignored | Unknown Ignored | AI Eligible | Out of Scope | Low Resolution | Success % | Status | Buckets |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | --- |
+| asos | 25/100 | 196 | 25 | 7 | 4 | 164 | 0 | 5 | 49 | 5 | 189 | 96.43% | partial | men_outerwear=17; men_underwear=0; men_footwear=8; women_outerwear=0; women_underwear=0; women_footwear=0; kids_outerwear=0; kids_underwear=0; kids_footwear=0 |
+| hbx | 36/100 | 82 | 36 | 6 | 0 | 40 | 0 | 6 | 70 | 6 | 76 | 92.68% | partial | men_outerwear=9; men_underwear=0; men_footwear=9; women_outerwear=9; women_underwear=0; women_footwear=9; kids_outerwear=0; kids_underwear=0; kids_footwear=0 |
+| revolve | 0/100 | 7 | 0 | 7 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0% | failed | men_outerwear=0; men_underwear=0; men_footwear=0; women_outerwear=0; women_underwear=0; women_footwear=0; kids_outerwear=0; kids_underwear=0; kids_footwear=0 |
+| zara | 0/100 | 10 | 0 | 10 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0% | failed | men_outerwear=0; men_underwear=0; men_footwear=0; women_outerwear=0; women_underwear=0; women_footwear=0; kids_outerwear=0; kids_underwear=0; kids_footwear=0 |
+| hm | 0/100 | 9 | 0 | 9 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0% | failed | men_outerwear=0; men_underwear=0; men_footwear=0; women_outerwear=0; women_underwear=0; women_footwear=0; kids_outerwear=0; kids_underwear=0; kids_footwear=0 |
+| vogue | 0/100 | 3 | 0 | 3 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0% | failed | men_outerwear=0; men_underwear=0; men_footwear=0; women_outerwear=0; women_underwear=0; women_footwear=0; kids_outerwear=0; kids_underwear=0; kids_footwear=0 |
+| mango | 10/100 | 10 | 10 | 0 | 0 | 0 | 0 | 0 | 10 | 0 | 8 | 100% | pass | men_outerwear=2; men_underwear=1; men_footwear=1; women_outerwear=2; women_underwear=0; women_footwear=1; kids_outerwear=2; kids_underwear=0; kids_footwear=1 |
+| shein | 0/100 | 7 | 0 | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0% | failed | men_outerwear=0; men_underwear=0; men_footwear=0; women_outerwear=0; women_underwear=0; women_footwear=0; kids_outerwear=0; kids_underwear=0; kids_footwear=0 |
 
 ## Classification
 
-- Failed portals: none
-- Blocked portals: zara, hm, vogue, mango, shein
+- Failed portals: revolve, zara, hm, vogue, shein
+- Blocked portals: none
 - Partial portals: asos, hbx
-- Pass portals: revolve
+- Pass portals: mango
 - Missing metadata portals: none
 
 ## AI Ineligibility Breakdown
 
-- accessories: 24
-- download_failed: 41
+- unsupported_download_status: 146
+- download_failed: 49
 
 ## Notes
 
 - blocked-page detection recorded protected pages; no bypass attempted
+- asos: blocked pages detected (bot_detected)
 - asos: low or unreadable image resolution rows present
 - hbx: failed rows present; inspect error_message values
 - hbx: low or unreadable image resolution rows present
-- revolve: low or unreadable image resolution rows present
-- zara: blocked pages detected (bot_detected, verification_page)
-- hm: blocked pages detected (bot_detected)
-- vogue: blocked pages detected (bot_detected)
-- mango: blocked pages detected (bot_detected)
-- shein: blocked pages detected (bot_detected)
+- revolve: failed rows present; inspect error_message values
+- zara: failed rows present; inspect error_message values
+- hm: failed rows present; inspect error_message values
+- vogue: failed rows present; inspect error_message values
+- mango: low or unreadable image resolution rows present
+- shein: failed rows present; inspect error_message values

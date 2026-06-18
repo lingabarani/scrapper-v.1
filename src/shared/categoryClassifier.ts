@@ -41,14 +41,14 @@ export function classifyCandidate(candidate: ImageCandidate, portal: PortalConfi
     matchStrongPosition(breadcrumbText) ??
     matchPosition(pageText, true) ??
     'unknown';
-  const subcategory = extractSubcategory(allText, position);
+  const subcategory = candidate.subcategoryHint ?? extractSubcategory(allText, position);
 
   return {
     category,
     position,
     subcategory,
     garment_type: position === 'unknown' ? '' : position,
-    out_of_scope_for_ai_analysis: position === 'accessories',
+    out_of_scope_for_ai_analysis: position === 'accessories' || position === 'unknown' || category === 'unknown',
   };
 }
 
@@ -77,9 +77,16 @@ function matchPosition(text: string, allowWeakAccessories: boolean): Position | 
 
 function extractSubcategory(text: string, position: Position): Subcategory {
   if (position === 'footwear') return 'footwear';
+  if (position === 'accessories') return 'unknown';
   if (position === 'unknown') return 'unknown';
   const lower = text.toLowerCase();
-  if (/\b(coat|jacket|outerwear|blazer|parka|trench|overcoat|vest)\b/i.test(lower)) return 'outerwear';
-  if (/\b(underwear|briefs|boxers|lingerie|bra|panties|thermal|base layer)\b/i.test(lower)) return 'underwear';
-  return 'unknown';
+  if (/\b(underwear|innerwear|sleepwear|briefs|boxers|lingerie|bra|bras|panties|thermal|base layer|baselayer|socks?|pajamas?|pyjamas?|nightwear)\b/i.test(lower)) return 'underwear';
+  if (
+    /\b(coat|jacket|outerwear|blazer|parka|trench|overcoat|vest|shirt|t-shirt|tee|top|blouse|sweater|sweatshirt|hoodie|cardigan|polo|crop top|bodysuit|dress|jeans|trousers|pants|joggers|leggings|shorts|skirts?|swimwear)\b/i.test(
+      lower,
+    )
+  ) {
+    return 'outerwear';
+  }
+  return 'outerwear';
 }

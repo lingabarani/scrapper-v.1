@@ -25,6 +25,7 @@ interface DownloadResponse {
 export interface DownloadContext {
   runId: string;
   week: string;
+  saveNewImages?: boolean;
 }
 
 export function resetImageDedupe(): void {
@@ -48,7 +49,7 @@ export async function downloadImage(
   for (let attempt = 1; attempt <= 3; attempt += 1) {
     await randomDelay(minDelay, maxDelay);
     const method = portal.key === 'asos' && requestContext ? 'playwright-request' : 'fetch';
-    const record = await attemptDownload(portal, candidate, method, attempt, requestContext, cookieHeader, runId, week);
+    const record = await attemptDownload(portal, candidate, method, attempt, requestContext, cookieHeader, runId, week, context?.saveNewImages ?? true);
     if (isTerminalStatus(record.download_status)) return record;
     lastRecord = record;
     logger.warn('Image download failed', {
@@ -62,7 +63,7 @@ export async function downloadImage(
     });
 
     if (method === 'playwright-request') {
-      const fallback = await attemptDownload(portal, candidate, 'fetch', attempt, requestContext, cookieHeader, runId, week);
+      const fallback = await attemptDownload(portal, candidate, 'fetch', attempt, requestContext, cookieHeader, runId, week, context?.saveNewImages ?? true);
       if (isTerminalStatus(fallback.download_status)) return fallback;
       lastRecord = fallback;
     }
@@ -80,6 +81,7 @@ async function attemptDownload(
   cookieHeader: string | undefined,
   runId: string,
   week: string,
+  saveNewImages: boolean,
 ): Promise<MetadataRecord> {
   try {
     const headers = browserHeaders(portal.referer ?? candidate.pageUrl, cookieHeader);
@@ -110,9 +112,15 @@ async function attemptDownload(
     const dimensions = imageDimensions(response.buffer, detectedExtension);
     const downloadedAt = new Date();
     const firstImageId = firstImageIdByHash.get(imageHash) ?? '';
-    const registryEntry = await lookupImage(imageHash);
 
     if (seenHashes.has(imageHash)) {
+      logger.info('Duplicate image skipped', {
+        portal: portal.key,
+        imageHash,
+        imageUrl: candidate.imageUrl,
+        duplicateOf: firstImageId,
+        duplicate_debug_reason: 'current_run_sha256_match_before_save',
+      });
       return applyAiEligibility({
         ...baseRecord(
           portal,
@@ -149,7 +157,16 @@ async function attemptDownload(
       });
     }
 
+    const registryEntry = await lookupImage(imageHash);
     if (registryEntry) {
+      logger.info('Duplicate image skipped', {
+        portal: portal.key,
+        imageHash,
+        imageUrl: candidate.imageUrl,
+        duplicateOf: registryEntry.image_id,
+        originalLocalPath: registryEntry.original_local_path,
+        duplicate_debug_reason: 'registry_sha256_match_before_save',
+      });
       return applyAiEligibility({
         ...baseRecord(
           portal,
@@ -192,6 +209,27 @@ async function attemptDownload(
 
     seenHashes.add(imageHash);
     firstImageIdByHash.set(imageHash, imageHash);
+    if (!saveNewImages) {
+      logger.info('Unique image not saved', {
+        portal: portal.key,
+        imageHash,
+        imageUrl: candidate.imageUrl,
+        duplicate_debug_reason: 'target_quota_already_satisfied_for_week',
+      });
+      return baseRecord(
+        portal,
+        candidate,
+        runId,
+        week,
+        'failed',
+        attempt,
+        'target quota already satisfied for week; unique image not saved',
+        response.status,
+        classification.category,
+        classification.position,
+      );
+    }
+
     const outputDir = await ensureImageOutput(week, portal.name, classification.category, classification.position);
     const localPath = path.join(outputDir, fileName);
     await writeFile(localPath, response.buffer);

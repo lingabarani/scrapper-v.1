@@ -20,6 +20,10 @@ export interface AiAnalysisInputRecord {
   ai_status: string;
 }
 
+export interface AiAnalysisRejectedRecord extends AiAnalysisInputRecord {
+  rejection_reason: string;
+}
+
 export const analysisInputFields = [
   'image_id',
   'week',
@@ -42,4 +46,10 @@ export const analysisInputFields = [
   'ai_status',
 ] as const satisfies ReadonlyArray<keyof AiAnalysisInputRecord>;
 
+export const analysisRejectedFields = [
+  ...analysisInputFields,
+  'rejection_reason',
+] as const satisfies ReadonlyArray<keyof AiAnalysisRejectedRecord>;
+
 export type AnalysisInputField = (typeof analysisInputFields)[number];
+export type AnalysisRejectedField = (typeof analysisRejectedFields)[number];

@@ -24,6 +24,7 @@ export interface ScrapeTarget {
   portal?: PortalKey;
   category: Category;
   position: Position;
+  subcategory?: Subcategory;
   url: string;
   maxImages?: number;
   selectors?: string[];
@@ -55,6 +56,7 @@ export interface ImageCandidate {
   productText?: string;
   categoryHint?: Category;
   positionHint?: Position;
+  subcategoryHint?: Subcategory;
 }
 
 export type MetadataRecord = FashionImageMetadata;
@@ -77,6 +79,10 @@ export interface PortalRunSummary {
   failed_downloads: number;
   blocked_pages: number;
   out_of_scope_count: number;
+  valid_in_scope_count: number;
+  accessories_count: number;
+  unknown_count: number;
+  bucket_counts: Record<string, number>;
   failures: number;
   metadataPath: string;
 }

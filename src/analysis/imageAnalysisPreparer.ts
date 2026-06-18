@@ -1,17 +1,20 @@
-import { readdir } from 'node:fs/promises';
+import { access, readdir } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import ExcelJS from 'exceljs';
-import type { AiAnalysisInputRecord } from './analysisSchema.js';
+import type { AiAnalysisInputRecord, AiAnalysisRejectedRecord } from './analysisSchema.js';
 import { writeAnalysisInputs } from './analysisWriter.js';
 
 interface PreparationResult {
   week: string;
   metadataPath: string;
   recordsRead: number;
-  exportedRecords: number;
+  eligibleRecords: number;
+  rejectedRecords: number;
   jsonPath: string;
   xlsxPath: string;
+  rejectedJsonPath: string;
+  rejectedXlsxPath: string;
 }
 
 type WorkbookRow = Record<string, unknown>;
@@ -36,16 +39,28 @@ const weekDirPattern = /^week=(\d{4})-W(\d{2})$/;
 export async function prepareImageAnalysisInputs(): Promise<PreparationResult> {
   const latestMetadata = await findLatestWeeklyMetadata();
   const { recordsRead, rows } = await readMetadataRows(latestMetadata.metadataPath);
-  const aiRecords = rows.filter((row) => isTrue(row.ai_eligible)).map(toAnalysisInputRecord);
-  const outputPaths = await writeAnalysisInputs(latestMetadata.week, aiRecords);
+  const evaluatedRows = await Promise.all(rows.map(evaluateRow));
+  const aiRecords = evaluatedRows
+    .filter((row): row is { record: AiAnalysisInputRecord; rejectionReason: '' } => row.rejectionReason === '')
+    .map((row) => row.record);
+  const rejectedRecords = evaluatedRows
+    .filter((row): row is { record: AiAnalysisInputRecord; rejectionReason: string } => row.rejectionReason !== '')
+    .map((row) => ({
+      ...row.record,
+      rejection_reason: row.rejectionReason,
+    }));
+  const outputPaths = await writeAnalysisInputs(latestMetadata.week, aiRecords, rejectedRecords);
 
   return {
     week: latestMetadata.week,
     metadataPath: latestMetadata.metadataPath,
     recordsRead,
-    exportedRecords: aiRecords.length,
+    eligibleRecords: aiRecords.length,
+    rejectedRecords: rejectedRecords.length,
     jsonPath: outputPaths.jsonPath,
     xlsxPath: outputPaths.xlsxPath,
+    rejectedJsonPath: outputPaths.rejectedJsonPath,
+    rejectedXlsxPath: outputPaths.rejectedXlsxPath,
   };
 }
 
@@ -118,10 +133,43 @@ function toAnalysisInputRecord(row: WorkbookRow): AiAnalysisInputRecord {
   } as AiAnalysisInputRecord;
 }
 
-function isTrue(value: unknown): boolean {
+async function evaluateRow(row: WorkbookRow): Promise<{ record: AiAnalysisInputRecord; rejectionReason: string }> {
+  const record = toAnalysisInputRecord(row);
+  const rejectionReasons: string[] = [];
+  const localFilePath = record.local_file_path.trim();
+
+  if (cellToString(row.download_status).trim().toLowerCase() !== 'success') {
+    rejectionReasons.push('download_status_not_success');
+  }
+  if (cellToBoolean(row.out_of_scope_for_ai_analysis)) {
+    rejectionReasons.push('out_of_scope_for_ai_analysis');
+  }
+  if (!localFilePath) {
+    rejectionReasons.push('missing_local_file_path');
+  } else if (!(await fileExists(localFilePath))) {
+    rejectionReasons.push('local_file_missing');
+  }
+
+  return {
+    record,
+    rejectionReason: rejectionReasons.join('; '),
+  };
+}
+
+async function fileExists(filePath: string): Promise<boolean> {
+  try {
+    await access(filePath);
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+function cellToBoolean(value: unknown): boolean {
   if (value === true) return true;
-  if (typeof value === 'number') return value === 1;
-  return String(value).trim().toLowerCase() === 'true';
+  if (value === false || value === undefined || value === null) return false;
+  if (typeof value === 'number') return value !== 0;
+  return ['true', '1', 'yes', 'y'].includes(cellToString(value).trim().toLowerCase());
 }
 
 function cellToString(value: unknown): string {
@@ -143,9 +191,12 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
       console.log(`Analysis input prepared for ${result.week}`);
       console.log(`Metadata source: ${result.metadataPath}`);
       console.log(`Records read: ${result.recordsRead}`);
-      console.log(`AI-eligible records exported: ${result.exportedRecords}`);
-      console.log(`JSON output: ${result.jsonPath}`);
-      console.log(`Excel output: ${result.xlsxPath}`);
+      console.log(`Eligible records exported: ${result.eligibleRecords}`);
+      console.log(`Rejected records exported: ${result.rejectedRecords}`);
+      console.log(`Eligible JSON output: ${result.jsonPath}`);
+      console.log(`Eligible Excel output: ${result.xlsxPath}`);
+      console.log(`Rejected JSON output: ${result.rejectedJsonPath}`);
+      console.log(`Rejected Excel output: ${result.rejectedXlsxPath}`);
     })
     .catch((error) => {
       console.error(error instanceof Error ? error.message : error);

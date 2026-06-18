@@ -1,0 +1,191 @@
+{
+  "week": "2026-W25",
+  "generatedAt": "2026-06-18T05:12:53.276Z",
+  "inputPaths": {
+    "eligibleWorkbook": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\processed\\week=2026-W25\\ai-analysis-input.xlsx",
+    "rejectedWorkbook": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\processed\\week=2026-W25\\ai-analysis-rejected.xlsx",
+    "metadataWorkbook": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\metadata\\week=2026-W25\\all_portals_metadata.xlsx"
+  },
+  "outputPaths": {
+    "markdown": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\processed\\week=2026-W25\\ai-analysis-rejection-summary.md",
+    "json": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\processed\\week=2026-W25\\ai-analysis-rejection-summary.json"
+  },
+  "totals": {
+    "totalRecords": 144,
+    "eligibleCount": 9,
+    "rejectedCount": 135,
+    "percentageEligible": 6.25
+  },
+  "groupings": {
+    "rejectionReason": [
+      {
+        "key": "download_status_not_success",
+        "count": 70
+      },
+      {
+        "key": "download_status_not_success; missing_local_file_path",
+        "count": 37
+      },
+      {
+        "key": "download_status_not_success; out_of_scope_for_ai_analysis",
+        "count": 24
+      },
+      {
+        "key": "download_status_not_success; out_of_scope_for_ai_analysis; missing_local_file_path",
+        "count": 4
+      }
+    ],
+    "portal": [
+      {
+        "key": "asos",
+        "count": 40
+      },
+      {
+        "key": "revolve",
+        "count": 30
+      },
+      {
+        "key": "hbx",
+        "count": 28
+      },
+      {
+        "key": "zara",
+        "count": 10
+      },
+      {
+        "key": "hm",
+        "count": 9
+      },
+      {
+        "key": "mango",
+        "count": 8
+      },
+      {
+        "key": "shein",
+        "count": 7
+      },
+      {
+        "key": "vogue",
+        "count": 3
+      }
+    ],
+    "downloadStatus": [
+      {
+        "key": "skipped_previous_week_duplicate",
+        "count": 94
+      },
+      {
+        "key": "failed",
+        "count": 41
+      }
+    ],
+    "category": [
+      {
+        "key": "women",
+        "count": 70
+      },
+      {
+        "key": "men",
+        "count": 58
+      },
+      {
+        "key": "kids",
+        "count": 7
+      }
+    ],
+    "position": [
+      {
+        "key": "upper_garment",
+        "count": 43
+      },
+      {
+        "key": "footwear",
+        "count": 35
+      },
+      {
+        "key": "lower_garment",
+        "count": 29
+      },
+      {
+        "key": "accessories",
+        "count": 28
+      }
+    ]
+  },
+  "topRejectionReasons": [
+    {
+      "key": "download_status_not_success",
+      "count": 70
+    },
+    {
+      "key": "download_status_not_success; missing_local_file_path",
+      "count": 37
+    },
+    {
+      "key": "download_status_not_success; out_of_scope_for_ai_analysis",
+      "count": 24
+    },
+    {
+      "key": "download_status_not_success; out_of_scope_for_ai_analysis; missing_local_file_path",
+      "count": 4
+    }
+  ],
+  "portalEligibleVsRejected": [
+    {
+      "portal": "asos",
+      "eligible": 0,
+      "rejected": 40,
+      "total": 40,
+      "percentageEligible": 0
+    },
+    {
+      "portal": "hbx",
+      "eligible": 0,
+      "rejected": 28,
+      "total": 28,
+      "percentageEligible": 0
+    },
+    {
+      "portal": "hm",
+      "eligible": 0,
+      "rejected": 9,
+      "total": 9,
+      "percentageEligible": 0
+    },
+    {
+      "portal": "mango",
+      "eligible": 0,
+      "rejected": 8,
+      "total": 8,
+      "percentageEligible": 0
+    },
+    {
+      "portal": "revolve",
+      "eligible": 9,
+      "rejected": 30,
+      "total": 39,
+      "percentageEligible": 23.08
+    },
+    {
+      "portal": "shein",
+      "eligible": 0,
+      "rejected": 7,
+      "total": 7,
+      "percentageEligible": 0
+    },
+    {
+      "portal": "vogue",
+      "eligible": 0,
+      "rejected": 3,
+      "total": 3,
+      "percentageEligible": 0
+    },
+    {
+      "portal": "zara",
+      "eligible": 0,
+      "rejected": 10,
+      "total": 10,
+      "percentageEligible": 0
+    }
+  ]
+}

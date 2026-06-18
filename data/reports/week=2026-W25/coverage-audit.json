@@ -1,25 +1,40 @@
 {
   "week": "2026-W25",
-  "generated_at": "2026-06-17T12:56:21.668Z",
+  "generated_at": "2026-06-18T12:43:38.488Z",
   "portals": [
     {
       "portal": "asos",
       "status": "PARTIAL",
-      "total_records": 40,
-      "success_count": 0,
-      "failed_count": 0,
-      "blocked_count": 0,
-      "duplicate_count": 40,
-      "ai_eligible_count": 30,
-      "out_of_scope_count": 10,
-      "low_resolution_count": 40,
-      "metadata_file": "data\\metadata\\week=2026-W25\\asos_metadata_20260617T122951.xlsx",
+      "total_records": 196,
+      "success_count": 25,
+      "failed_count": 7,
+      "blocked_count": 4,
+      "duplicate_count": 164,
+      "target_progress": "25/100",
+      "valid_in_scope_count": 25,
+      "accessories_ignored_count": 0,
+      "unknown_ignored_count": 5,
+      "bucket_counts": {
+        "men_outerwear": 17,
+        "men_underwear": 0,
+        "men_footwear": 8,
+        "women_outerwear": 0,
+        "women_underwear": 0,
+        "women_footwear": 0,
+        "kids_outerwear": 0,
+        "kids_underwear": 0,
+        "kids_footwear": 0
+      },
+      "ai_eligible_count": 49,
+      "out_of_scope_count": 5,
+      "low_resolution_count": 189,
+      "metadata_file": "data\\metadata\\week=2026-W25\\asos_metadata.xlsx",
       "targets": {
         "women_upper": {
           "success_count": 0,
           "failed_count": 0,
           "blocked_count": 0,
-          "duplicate_count": 5,
+          "duplicate_count": 2,
           "status": "PARTIAL",
           "notes": [
             "only duplicate rows collected",
@@ -30,7 +45,7 @@
           "success_count": 0,
           "failed_count": 0,
           "blocked_count": 0,
-          "duplicate_count": 5,
+          "duplicate_count": 1,
           "status": "PARTIAL",
           "notes": [
             "only duplicate rows collected",
@@ -41,7 +56,7 @@
           "success_count": 0,
           "failed_count": 0,
           "blocked_count": 0,
-          "duplicate_count": 5,
+          "duplicate_count": 1,
           "status": "PARTIAL",
           "notes": [
             "only duplicate rows collected",
@@ -49,110 +64,119 @@
           ]
         },
         "men_upper": {
-          "success_count": 0,
-          "failed_count": 0,
+          "success_count": 9,
+          "failed_count": 1,
           "blocked_count": 0,
-          "duplicate_count": 5,
+          "duplicate_count": 55,
           "status": "PARTIAL",
           "notes": [
-            "only duplicate rows collected",
             "low or unreadable image resolution"
           ]
         },
         "men_lower": {
-          "success_count": 0,
-          "failed_count": 0,
-          "blocked_count": 0,
-          "duplicate_count": 5,
+          "success_count": 8,
+          "failed_count": 2,
+          "blocked_count": 1,
+          "duplicate_count": 50,
           "status": "PARTIAL",
           "notes": [
-            "only duplicate rows collected",
+            "blocked rows present",
             "low or unreadable image resolution"
           ]
         },
         "men_footwear": {
-          "success_count": 0,
-          "failed_count": 0,
+          "success_count": 8,
+          "failed_count": 1,
           "blocked_count": 0,
-          "duplicate_count": 5,
+          "duplicate_count": 55,
           "status": "PARTIAL",
           "notes": [
-            "only duplicate rows collected",
             "low or unreadable image resolution"
           ]
         },
         "kids_upper": {
           "success_count": 0,
-          "failed_count": 0,
-          "blocked_count": 0,
+          "failed_count": 1,
+          "blocked_count": 1,
           "duplicate_count": 0,
-          "status": "LIMITED",
+          "status": "BLOCKED",
           "notes": [
-            "no configured scrape target",
-            "no metadata rows for target"
+            "blocked rows present"
           ]
         },
         "kids_lower": {
           "success_count": 0,
-          "failed_count": 0,
-          "blocked_count": 0,
+          "failed_count": 1,
+          "blocked_count": 1,
           "duplicate_count": 0,
-          "status": "LIMITED",
+          "status": "BLOCKED",
           "notes": [
-            "no configured scrape target",
-            "no metadata rows for target"
+            "blocked rows present"
           ]
         },
         "kids_footwear": {
           "success_count": 0,
-          "failed_count": 0,
-          "blocked_count": 0,
+          "failed_count": 1,
+          "blocked_count": 1,
           "duplicate_count": 0,
-          "status": "LIMITED",
+          "status": "BLOCKED",
           "notes": [
-            "no configured scrape target",
-            "no metadata rows for target"
+            "blocked rows present"
           ]
         },
         "accessories_out_of_scope": {
           "success_count": 0,
           "failed_count": 0,
           "blocked_count": 0,
-          "duplicate_count": 10,
-          "status": "PARTIAL",
+          "duplicate_count": 0,
+          "status": "LIMITED",
           "notes": [
-            "only duplicate rows collected",
-            "low or unreadable image resolution"
+            "no configured scrape target",
+            "no metadata rows for target"
           ]
         }
       },
       "notes": [
-        "configured targets without successful downloads: women_upper, women_lower, women_footwear, men_upper, men_lower, men_footwear",
-        "not configured for SOW target(s): kids_upper, kids_lower, kids_footwear",
-        "AI ineligibility: accessories=10"
+        "blocked statuses observed: bot_detected",
+        "configured targets without successful downloads: women_upper, women_lower, women_footwear, kids_upper, kids_lower, kids_footwear",
+        "AI ineligibility: unsupported_download_status=140, download_failed=7"
       ]
     },
     {
       "portal": "hbx",
       "status": "PARTIAL",
-      "total_records": 28,
-      "success_count": 0,
-      "failed_count": 4,
+      "total_records": 82,
+      "success_count": 36,
+      "failed_count": 6,
       "blocked_count": 0,
-      "duplicate_count": 24,
-      "ai_eligible_count": 16,
-      "out_of_scope_count": 8,
-      "low_resolution_count": 24,
+      "duplicate_count": 40,
+      "target_progress": "36/100",
+      "valid_in_scope_count": 36,
+      "accessories_ignored_count": 0,
+      "unknown_ignored_count": 6,
+      "bucket_counts": {
+        "men_outerwear": 9,
+        "men_underwear": 0,
+        "men_footwear": 9,
+        "women_outerwear": 9,
+        "women_underwear": 0,
+        "women_footwear": 9,
+        "kids_outerwear": 0,
+        "kids_underwear": 0,
+        "kids_footwear": 0
+      },
+      "ai_eligible_count": 70,
+      "out_of_scope_count": 6,
+      "low_resolution_count": 76,
       "metadata_file": "data\\metadata\\week=2026-W25\\hbx_metadata.xlsx",
       "targets": {
         "women_upper": {
-          "success_count": 0,
-          "failed_count": 0,
+          "success_count": 9,
+          "failed_count": 1,
           "blocked_count": 0,
-          "duplicate_count": 4,
+          "duplicate_count": 9,
           "status": "PARTIAL",
           "notes": [
-            "only duplicate rows collected",
             "low or unreadable image resolution"
           ]
         },
@@ -165,24 +189,22 @@
           "notes": []
         },
         "women_footwear": {
-          "success_count": 0,
+          "success_count": 9,
           "failed_count": 0,
           "blocked_count": 0,
-          "duplicate_count": 4,
-          "status": "PARTIAL",
+          "duplicate_count": 11,
+          "status": "PASS",
           "notes": [
-            "only duplicate rows collected",
             "low or unreadable image resolution"
           ]
         },
         "men_upper": {
-          "success_count": 0,
-          "failed_count": 0,
+          "success_count": 9,
+          "failed_count": 1,
           "blocked_count": 0,
-          "duplicate_count": 4,
+          "duplicate_count": 9,
           "status": "PARTIAL",
           "notes": [
-            "only duplicate rows collected",
             "low or unreadable image resolution"
           ]
         },
@@ -195,13 +217,12 @@
           "notes": []
         },
         "men_footwear": {
-          "success_count": 0,
+          "success_count": 9,
           "failed_count": 0,
           "blocked_count": 0,
-          "duplicate_count": 4,
-          "status": "PARTIAL",
+          "duplicate_count": 11,
+          "status": "PASS",
           "notes": [
-            "only duplicate rows collected",
             "low or unreadable image resolution"
           ]
         },
@@ -242,156 +263,169 @@
           "success_count": 0,
           "failed_count": 0,
           "blocked_count": 0,
-          "duplicate_count": 8,
-          "status": "PARTIAL",
+          "duplicate_count": 0,
+          "status": "LIMITED",
           "notes": [
-            "only duplicate rows collected",
-            "low or unreadable image resolution"
+            "no configured scrape target",
+            "no metadata rows for target"
+          ]
+        }
+      },
+      "notes": [
+        "configured targets without successful downloads: women_lower, men_lower",
+        "not configured for SOW target(s): kids_upper, kids_lower, kids_footwear",
+        "AI ineligibility: unsupported_download_status=6, download_failed=6"
+      ]
+    },
+    {
+      "portal": "revolve",
+      "status": "FAIL",
+      "total_records": 7,
+      "success_count": 0,
+      "failed_count": 7,
+      "blocked_count": 0,
+      "duplicate_count": 0,
+      "target_progress": "0/100",
+      "valid_in_scope_count": 0,
+      "accessories_ignored_count": 0,
+      "unknown_ignored_count": 0,
+      "bucket_counts": {
+        "men_outerwear": 0,
+        "men_underwear": 0,
+        "men_footwear": 0,
+        "women_outerwear": 0,
+        "women_underwear": 0,
+        "women_footwear": 0,
+        "kids_outerwear": 0,
+        "kids_underwear": 0,
+        "kids_footwear": 0
+      },
+      "ai_eligible_count": 0,
+      "out_of_scope_count": 1,
+      "low_resolution_count": 0,
+      "metadata_file": "data\\metadata\\week=2026-W25\\revolve_metadata.xlsx",
+      "targets": {
+        "women_upper": {
+          "success_count": 0,
+          "failed_count": 1,
+          "blocked_count": 0,
+          "duplicate_count": 0,
+          "status": "FAIL",
+          "notes": []
+        },
+        "women_lower": {
+          "success_count": 0,
+          "failed_count": 1,
+          "blocked_count": 0,
+          "duplicate_count": 0,
+          "status": "FAIL",
+          "notes": []
+        },
+        "women_footwear": {
+          "success_count": 0,
+          "failed_count": 1,
+          "blocked_count": 0,
+          "duplicate_count": 0,
+          "status": "FAIL",
+          "notes": []
+        },
+        "men_upper": {
+          "success_count": 0,
+          "failed_count": 1,
+          "blocked_count": 0,
+          "duplicate_count": 0,
+          "status": "FAIL",
+          "notes": []
+        },
+        "men_lower": {
+          "success_count": 0,
+          "failed_count": 1,
+          "blocked_count": 0,
+          "duplicate_count": 0,
+          "status": "FAIL",
+          "notes": []
+        },
+        "men_footwear": {
+          "success_count": 0,
+          "failed_count": 1,
+          "blocked_count": 0,
+          "duplicate_count": 0,
+          "status": "FAIL",
+          "notes": []
+        },
+        "kids_upper": {
+          "success_count": 0,
+          "failed_count": 0,
+          "blocked_count": 0,
+          "duplicate_count": 0,
+          "status": "LIMITED",
+          "notes": [
+            "no configured scrape target",
+            "no metadata rows for target"
+          ]
+        },
+        "kids_lower": {
+          "success_count": 0,
+          "failed_count": 0,
+          "blocked_count": 0,
+          "duplicate_count": 0,
+          "status": "LIMITED",
+          "notes": [
+            "no configured scrape target",
+            "no metadata rows for target"
+          ]
+        },
+        "kids_footwear": {
+          "success_count": 0,
+          "failed_count": 0,
+          "blocked_count": 0,
+          "duplicate_count": 0,
+          "status": "LIMITED",
+          "notes": [
+            "no configured scrape target",
+            "no metadata rows for target"
+          ]
+        },
+        "accessories_out_of_scope": {
+          "success_count": 0,
+          "failed_count": 1,
+          "blocked_count": 0,
+          "duplicate_count": 0,
+          "status": "LIMITED",
+          "notes": [
+            "no configured scrape target"
           ]
         }
       },
       "notes": [
         "configured targets without successful downloads: women_upper, women_lower, women_footwear, men_upper, men_lower, men_footwear",
         "not configured for SOW target(s): kids_upper, kids_lower, kids_footwear",
-        "AI ineligibility: download_failed=4, accessories=8"
-      ]
-    },
-    {
-      "portal": "revolve",
-      "status": "PARTIAL",
-      "total_records": 39,
-      "success_count": 9,
-      "failed_count": 0,
-      "blocked_count": 0,
-      "duplicate_count": 30,
-      "ai_eligible_count": 33,
-      "out_of_scope_count": 6,
-      "low_resolution_count": 33,
-      "metadata_file": "data\\metadata\\week=2026-W25\\revolve_metadata.xlsx",
-      "targets": {
-        "women_upper": {
-          "success_count": 0,
-          "failed_count": 0,
-          "blocked_count": 0,
-          "duplicate_count": 6,
-          "status": "PARTIAL",
-          "notes": [
-            "only duplicate rows collected",
-            "low or unreadable image resolution"
-          ]
-        },
-        "women_lower": {
-          "success_count": 3,
-          "failed_count": 0,
-          "blocked_count": 0,
-          "duplicate_count": 0,
-          "status": "PASS",
-          "notes": [
-            "low or unreadable image resolution"
-          ]
-        },
-        "women_footwear": {
-          "success_count": 0,
-          "failed_count": 0,
-          "blocked_count": 0,
-          "duplicate_count": 6,
-          "status": "PARTIAL",
-          "notes": [
-            "only duplicate rows collected",
-            "low or unreadable image resolution"
-          ]
-        },
-        "men_upper": {
-          "success_count": 0,
-          "failed_count": 0,
-          "blocked_count": 0,
-          "duplicate_count": 6,
-          "status": "PARTIAL",
-          "notes": [
-            "only duplicate rows collected",
-            "low or unreadable image resolution"
-          ]
-        },
-        "men_lower": {
-          "success_count": 0,
-          "failed_count": 0,
-          "blocked_count": 0,
-          "duplicate_count": 6,
-          "status": "PARTIAL",
-          "notes": [
-            "only duplicate rows collected",
-            "low or unreadable image resolution"
-          ]
-        },
-        "men_footwear": {
-          "success_count": 6,
-          "failed_count": 0,
-          "blocked_count": 0,
-          "duplicate_count": 0,
-          "status": "PASS",
-          "notes": [
-            "low or unreadable image resolution"
-          ]
-        },
-        "kids_upper": {
-          "success_count": 0,
-          "failed_count": 0,
-          "blocked_count": 0,
-          "duplicate_count": 0,
-          "status": "LIMITED",
-          "notes": [
-            "no configured scrape target",
-            "no metadata rows for target"
-          ]
-        },
-        "kids_lower": {
-          "success_count": 0,
-          "failed_count": 0,
-          "blocked_count": 0,
-          "duplicate_count": 0,
-          "status": "LIMITED",
-          "notes": [
-            "no configured scrape target",
-            "no metadata rows for target"
-          ]
-        },
-        "kids_footwear": {
-          "success_count": 0,
-          "failed_count": 0,
-          "blocked_count": 0,
-          "duplicate_count": 0,
-          "status": "LIMITED",
-          "notes": [
-            "no configured scrape target",
-            "no metadata rows for target"
-          ]
-        },
-        "accessories_out_of_scope": {
-          "success_count": 0,
-          "failed_count": 0,
-          "blocked_count": 0,
-          "duplicate_count": 6,
-          "status": "PARTIAL",
-          "notes": [
-            "only duplicate rows collected",
-            "low or unreadable image resolution"
-          ]
-        }
-      },
-      "notes": [
-        "configured targets without successful downloads: women_upper, women_footwear, men_upper, men_lower",
-        "not configured for SOW target(s): kids_upper, kids_lower, kids_footwear",
-        "AI ineligibility: accessories=6"
+        "AI ineligibility: download_failed=7"
       ]
     },
     {
       "portal": "zara",
-      "status": "BLOCKED",
+      "status": "FAIL",
       "total_records": 10,
       "success_count": 0,
       "failed_count": 10,
-      "blocked_count": 10,
+      "blocked_count": 0,
       "duplicate_count": 0,
+      "target_progress": "0/100",
+      "valid_in_scope_count": 0,
+      "accessories_ignored_count": 0,
+      "unknown_ignored_count": 0,
+      "bucket_counts": {
+        "men_outerwear": 0,
+        "men_underwear": 0,
+        "men_footwear": 0,
+        "women_outerwear": 0,
+        "women_underwear": 0,
+        "women_footwear": 0,
+        "kids_outerwear": 0,
+        "kids_underwear": 0,
+        "kids_footwear": 0
+      },
       "ai_eligible_count": 0,
       "out_of_scope_count": 1,
       "low_resolution_count": 0,
@@ -400,118 +434,114 @@
         "women_upper": {
           "success_count": 0,
           "failed_count": 1,
-          "blocked_count": 1,
+          "blocked_count": 0,
           "duplicate_count": 0,
-          "status": "BLOCKED",
-          "notes": [
-            "blocked rows present"
-          ]
+          "status": "FAIL",
+          "notes": []
         },
         "women_lower": {
           "success_count": 0,
           "failed_count": 1,
-          "blocked_count": 1,
+          "blocked_count": 0,
           "duplicate_count": 0,
-          "status": "BLOCKED",
-          "notes": [
-            "blocked rows present"
-          ]
+          "status": "FAIL",
+          "notes": []
         },
         "women_footwear": {
           "success_count": 0,
           "failed_count": 1,
-          "blocked_count": 1,
+          "blocked_count": 0,
           "duplicate_count": 0,
-          "status": "BLOCKED",
-          "notes": [
-            "blocked rows present"
-          ]
+          "status": "FAIL",
+          "notes": []
         },
         "men_upper": {
           "success_count": 0,
           "failed_count": 1,
-          "blocked_count": 1,
+          "blocked_count": 0,
           "duplicate_count": 0,
-          "status": "BLOCKED",
-          "notes": [
-            "blocked rows present"
-          ]
+          "status": "FAIL",
+          "notes": []
         },
         "men_lower": {
           "success_count": 0,
           "failed_count": 1,
-          "blocked_count": 1,
+          "blocked_count": 0,
           "duplicate_count": 0,
-          "status": "BLOCKED",
-          "notes": [
-            "blocked rows present"
-          ]
+          "status": "FAIL",
+          "notes": []
         },
         "men_footwear": {
           "success_count": 0,
           "failed_count": 1,
-          "blocked_count": 1,
+          "blocked_count": 0,
           "duplicate_count": 0,
-          "status": "BLOCKED",
-          "notes": [
-            "blocked rows present"
-          ]
+          "status": "FAIL",
+          "notes": []
         },
         "kids_upper": {
           "success_count": 0,
           "failed_count": 1,
-          "blocked_count": 1,
+          "blocked_count": 0,
           "duplicate_count": 0,
-          "status": "BLOCKED",
-          "notes": [
-            "blocked rows present"
-          ]
+          "status": "FAIL",
+          "notes": []
         },
         "kids_lower": {
           "success_count": 0,
           "failed_count": 1,
-          "blocked_count": 1,
+          "blocked_count": 0,
           "duplicate_count": 0,
-          "status": "BLOCKED",
-          "notes": [
-            "blocked rows present"
-          ]
+          "status": "FAIL",
+          "notes": []
         },
         "kids_footwear": {
           "success_count": 0,
           "failed_count": 1,
-          "blocked_count": 1,
+          "blocked_count": 0,
           "duplicate_count": 0,
-          "status": "BLOCKED",
-          "notes": [
-            "blocked rows present"
-          ]
+          "status": "FAIL",
+          "notes": []
         },
         "accessories_out_of_scope": {
           "success_count": 0,
           "failed_count": 1,
-          "blocked_count": 1,
+          "blocked_count": 0,
           "duplicate_count": 0,
-          "status": "BLOCKED",
+          "status": "LIMITED",
           "notes": [
-            "blocked rows present"
+            "no configured scrape target"
           ]
         }
       },
       "notes": [
-        "blocked statuses observed: bot_detected, verification_page",
         "configured targets without successful downloads: women_upper, women_lower, women_footwear, men_upper, men_lower, men_footwear, kids_upper, kids_lower, kids_footwear",
         "AI ineligibility: download_failed=10"
       ]
     },
     {
       "portal": "hm",
-      "status": "BLOCKED",
+      "status": "FAIL",
       "total_records": 9,
       "success_count": 0,
       "failed_count": 9,
-      "blocked_count": 9,
+      "blocked_count": 0,
       "duplicate_count": 0,
+      "target_progress": "0/100",
+      "valid_in_scope_count": 0,
+      "accessories_ignored_count": 0,
+      "unknown_ignored_count": 0,
+      "bucket_counts": {
+        "men_outerwear": 0,
+        "men_underwear": 0,
+        "men_footwear": 0,
+        "women_outerwear": 0,
+        "women_underwear": 0,
+        "women_footwear": 0,
+        "kids_outerwear": 0,
+        "kids_underwear": 0,
+        "kids_footwear": 0
+      },
       "ai_eligible_count": 0,
       "out_of_scope_count": 1,
       "low_resolution_count": 0,
@@ -520,72 +550,58 @@
         "women_upper": {
           "success_count": 0,
           "failed_count": 1,
-          "blocked_count": 1,
+          "blocked_count": 0,
           "duplicate_count": 0,
-          "status": "BLOCKED",
-          "notes": [
-            "blocked rows present"
-          ]
+          "status": "FAIL",
+          "notes": []
         },
         "women_lower": {
           "success_count": 0,
           "failed_count": 1,
-          "blocked_count": 1,
+          "blocked_count": 0,
           "duplicate_count": 0,
-          "status": "BLOCKED",
-          "notes": [
-            "blocked rows present"
-          ]
+          "status": "FAIL",
+          "notes": []
         },
         "women_footwear": {
           "success_count": 0,
           "failed_count": 1,
-          "blocked_count": 1,
+          "blocked_count": 0,
           "duplicate_count": 0,
-          "status": "BLOCKED",
-          "notes": [
-            "blocked rows present"
-          ]
+          "status": "FAIL",
+          "notes": []
         },
         "men_upper": {
           "success_count": 0,
           "failed_count": 1,
-          "blocked_count": 1,
+          "blocked_count": 0,
           "duplicate_count": 0,
-          "status": "BLOCKED",
-          "notes": [
-            "blocked rows present"
-          ]
+          "status": "FAIL",
+          "notes": []
         },
         "men_lower": {
           "success_count": 0,
           "failed_count": 1,
-          "blocked_count": 1,
+          "blocked_count": 0,
           "duplicate_count": 0,
-          "status": "BLOCKED",
-          "notes": [
-            "blocked rows present"
-          ]
+          "status": "FAIL",
+          "notes": []
         },
         "men_footwear": {
           "success_count": 0,
           "failed_count": 1,
-          "blocked_count": 1,
+          "blocked_count": 0,
           "duplicate_count": 0,
-          "status": "BLOCKED",
-          "notes": [
-            "blocked rows present"
-          ]
+          "status": "FAIL",
+          "notes": []
         },
         "kids_upper": {
           "success_count": 0,
           "failed_count": 1,
-          "blocked_count": 1,
+          "blocked_count": 0,
           "duplicate_count": 0,
-          "status": "BLOCKED",
-          "notes": [
-            "blocked rows present"
-          ]
+          "status": "FAIL",
+          "notes": []
         },
         "kids_lower": {
           "success_count": 0,
@@ -601,26 +617,23 @@
         "kids_footwear": {
           "success_count": 0,
           "failed_count": 1,
-          "blocked_count": 1,
+          "blocked_count": 0,
           "duplicate_count": 0,
-          "status": "BLOCKED",
-          "notes": [
-            "blocked rows present"
-          ]
+          "status": "FAIL",
+          "notes": []
         },
         "accessories_out_of_scope": {
           "success_count": 0,
           "failed_count": 1,
-          "blocked_count": 1,
+          "blocked_count": 0,
           "duplicate_count": 0,
-          "status": "BLOCKED",
+          "status": "LIMITED",
           "notes": [
-            "blocked rows present"
+            "no configured scrape target"
           ]
         }
       },
       "notes": [
-        "blocked statuses observed: bot_detected",
         "configured targets without successful downloads: women_upper, women_lower, women_footwear, men_upper, men_lower, men_footwear, kids_upper, kids_footwear",
         "not configured for SOW target(s): kids_lower",
         "AI ineligibility: download_failed=9"
@@ -628,12 +641,27 @@
     },
     {
       "portal": "vogue",
-      "status": "BLOCKED",
+      "status": "FAIL",
       "total_records": 3,
       "success_count": 0,
       "failed_count": 3,
-      "blocked_count": 3,
+      "blocked_count": 0,
       "duplicate_count": 0,
+      "target_progress": "0/100",
+      "valid_in_scope_count": 0,
+      "accessories_ignored_count": 0,
+      "unknown_ignored_count": 0,
+      "bucket_counts": {
+        "men_outerwear": 0,
+        "men_underwear": 0,
+        "men_footwear": 0,
+        "women_outerwear": 0,
+        "women_underwear": 0,
+        "women_footwear": 0,
+        "kids_outerwear": 0,
+        "kids_underwear": 0,
+        "kids_footwear": 0
+      },
       "ai_eligible_count": 0,
       "out_of_scope_count": 1,
       "low_resolution_count": 0,
@@ -642,12 +670,10 @@
         "women_upper": {
           "success_count": 0,
           "failed_count": 1,
-          "blocked_count": 1,
+          "blocked_count": 0,
           "duplicate_count": 0,
-          "status": "BLOCKED",
-          "notes": [
-            "blocked rows present"
-          ]
+          "status": "FAIL",
+          "notes": []
         },
         "women_lower": {
           "success_count": 0,
@@ -662,12 +688,10 @@
         "women_footwear": {
           "success_count": 0,
           "failed_count": 1,
-          "blocked_count": 1,
+          "blocked_count": 0,
           "duplicate_count": 0,
-          "status": "BLOCKED",
-          "notes": [
-            "blocked rows present"
-          ]
+          "status": "FAIL",
+          "notes": []
         },
         "men_upper": {
           "success_count": 0,
@@ -738,16 +762,15 @@
         "accessories_out_of_scope": {
           "success_count": 0,
           "failed_count": 1,
-          "blocked_count": 1,
+          "blocked_count": 0,
           "duplicate_count": 0,
-          "status": "BLOCKED",
+          "status": "LIMITED",
           "notes": [
-            "blocked rows present"
+            "no configured scrape target"
           ]
         }
       },
       "notes": [
-        "blocked statuses observed: bot_detected",
         "configured targets without successful downloads: women_upper, women_lower, women_footwear",
         "not configured for SOW target(s): men_upper, men_lower, men_footwear, kids_upper, kids_lower, kids_footwear",
         "AI ineligibility: download_failed=3",
@@ -756,135 +779,155 @@
     },
     {
       "portal": "mango",
-      "status": "BLOCKED",
-      "total_records": 8,
-      "success_count": 0,
-      "failed_count": 8,
-      "blocked_count": 8,
+      "status": "PASS",
+      "total_records": 10,
+      "success_count": 10,
+      "failed_count": 0,
+      "blocked_count": 0,
       "duplicate_count": 0,
-      "ai_eligible_count": 0,
-      "out_of_scope_count": 1,
-      "low_resolution_count": 0,
+      "target_progress": "10/100",
+      "valid_in_scope_count": 10,
+      "accessories_ignored_count": 0,
+      "unknown_ignored_count": 0,
+      "bucket_counts": {
+        "men_outerwear": 2,
+        "men_underwear": 1,
+        "men_footwear": 1,
+        "women_outerwear": 2,
+        "women_underwear": 0,
+        "women_footwear": 1,
+        "kids_outerwear": 2,
+        "kids_underwear": 0,
+        "kids_footwear": 1
+      },
+      "ai_eligible_count": 10,
+      "out_of_scope_count": 0,
+      "low_resolution_count": 8,
       "metadata_file": "data\\metadata\\week=2026-W25\\mango_metadata.xlsx",
       "targets": {
         "women_upper": {
-          "success_count": 0,
-          "failed_count": 1,
-          "blocked_count": 1,
+          "success_count": 1,
+          "failed_count": 0,
+          "blocked_count": 0,
           "duplicate_count": 0,
-          "status": "BLOCKED",
+          "status": "PASS",
           "notes": [
-            "blocked rows present"
+            "low or unreadable image resolution"
           ]
         },
         "women_lower": {
-          "success_count": 0,
-          "failed_count": 1,
-          "blocked_count": 1,
+          "success_count": 1,
+          "failed_count": 0,
+          "blocked_count": 0,
           "duplicate_count": 0,
-          "status": "BLOCKED",
+          "status": "PASS",
           "notes": [
-            "blocked rows present"
+            "low or unreadable image resolution"
           ]
         },
         "women_footwear": {
-          "success_count": 0,
-          "failed_count": 1,
-          "blocked_count": 1,
+          "success_count": 1,
+          "failed_count": 0,
+          "blocked_count": 0,
           "duplicate_count": 0,
-          "status": "BLOCKED",
+          "status": "PASS",
           "notes": [
-            "blocked rows present"
+            "low or unreadable image resolution"
           ]
         },
         "men_upper": {
-          "success_count": 0,
-          "failed_count": 1,
-          "blocked_count": 1,
+          "success_count": 1,
+          "failed_count": 0,
+          "blocked_count": 0,
           "duplicate_count": 0,
-          "status": "BLOCKED",
-          "notes": [
-            "blocked rows present"
-          ]
+          "status": "PASS",
+          "notes": []
         },
         "men_lower": {
-          "success_count": 0,
-          "failed_count": 1,
-          "blocked_count": 1,
+          "success_count": 2,
+          "failed_count": 0,
+          "blocked_count": 0,
           "duplicate_count": 0,
-          "status": "BLOCKED",
+          "status": "PASS",
           "notes": [
-            "blocked rows present"
+            "low or unreadable image resolution"
           ]
         },
         "men_footwear": {
-          "success_count": 0,
-          "failed_count": 1,
-          "blocked_count": 1,
+          "success_count": 1,
+          "failed_count": 0,
+          "blocked_count": 0,
           "duplicate_count": 0,
-          "status": "BLOCKED",
+          "status": "PASS",
           "notes": [
-            "blocked rows present"
+            "low or unreadable image resolution"
           ]
         },
         "kids_upper": {
-          "success_count": 0,
-          "failed_count": 1,
-          "blocked_count": 1,
+          "success_count": 1,
+          "failed_count": 0,
+          "blocked_count": 0,
           "duplicate_count": 0,
-          "status": "BLOCKED",
+          "status": "PASS",
           "notes": [
-            "blocked rows present"
+            "low or unreadable image resolution"
           ]
         },
         "kids_lower": {
-          "success_count": 0,
+          "success_count": 1,
           "failed_count": 0,
           "blocked_count": 0,
           "duplicate_count": 0,
-          "status": "LIMITED",
-          "notes": [
-            "no configured scrape target",
-            "no metadata rows for target"
-          ]
+          "status": "PASS",
+          "notes": []
         },
         "kids_footwear": {
-          "success_count": 0,
+          "success_count": 1,
           "failed_count": 0,
           "blocked_count": 0,
           "duplicate_count": 0,
-          "status": "LIMITED",
+          "status": "PASS",
           "notes": [
-            "no configured scrape target",
-            "no metadata rows for target"
+            "low or unreadable image resolution"
           ]
         },
         "accessories_out_of_scope": {
           "success_count": 0,
-          "failed_count": 1,
-          "blocked_count": 1,
+          "failed_count": 0,
+          "blocked_count": 0,
           "duplicate_count": 0,
-          "status": "BLOCKED",
+          "status": "LIMITED",
           "notes": [
-            "blocked rows present"
+            "no configured scrape target",
+            "no metadata rows for target"
           ]
         }
       },
-      "notes": [
-        "blocked statuses observed: bot_detected",
-        "configured targets without successful downloads: women_upper, women_lower, women_footwear, men_upper, men_lower, men_footwear, kids_upper",
-        "not configured for SOW target(s): kids_lower, kids_footwear",
-        "AI ineligibility: download_failed=8"
-      ]
+      "notes": []
     },
     {
       "portal": "shein",
-      "status": "BLOCKED",
+      "status": "FAIL",
       "total_records": 7,
       "success_count": 0,
       "failed_count": 7,
-      "blocked_count": 7,
+      "blocked_count": 0,
       "duplicate_count": 0,
+      "target_progress": "0/100",
+      "valid_in_scope_count": 0,
+      "accessories_ignored_count": 0,
+      "unknown_ignored_count": 0,
+      "bucket_counts": {
+        "men_outerwear": 0,
+        "men_underwear": 0,
+        "men_footwear": 0,
+        "women_outerwear": 0,
+        "women_underwear": 0,
+        "women_footwear": 0,
+        "kids_outerwear": 0,
+        "kids_underwear": 0,
+        "kids_footwear": 0
+      },
       "ai_eligible_count": 0,
       "out_of_scope_count": 0,
       "low_resolution_count": 0,
@@ -893,72 +936,58 @@
         "women_upper": {
           "success_count": 0,
           "failed_count": 1,
-          "blocked_count": 1,
+          "blocked_count": 0,
           "duplicate_count": 0,
-          "status": "BLOCKED",
-          "notes": [
-            "blocked rows present"
-          ]
+          "status": "FAIL",
+          "notes": []
         },
         "women_lower": {
           "success_count": 0,
           "failed_count": 1,
-          "blocked_count": 1,
+          "blocked_count": 0,
           "duplicate_count": 0,
-          "status": "BLOCKED",
-          "notes": [
-            "blocked rows present"
-          ]
+          "status": "FAIL",
+          "notes": []
         },
         "women_footwear": {
           "success_count": 0,
           "failed_count": 1,
-          "blocked_count": 1,
+          "blocked_count": 0,
           "duplicate_count": 0,
-          "status": "BLOCKED",
-          "notes": [
-            "blocked rows present"
-          ]
+          "status": "FAIL",
+          "notes": []
         },
         "men_upper": {
           "success_count": 0,
           "failed_count": 1,
-          "blocked_count": 1,
+          "blocked_count": 0,
           "duplicate_count": 0,
-          "status": "BLOCKED",
-          "notes": [
-            "blocked rows present"
-          ]
+          "status": "FAIL",
+          "notes": []
         },
         "men_lower": {
           "success_count": 0,
           "failed_count": 1,
-          "blocked_count": 1,
+          "blocked_count": 0,
           "duplicate_count": 0,
-          "status": "BLOCKED",
-          "notes": [
-            "blocked rows present"
-          ]
+          "status": "FAIL",
+          "notes": []
         },
         "men_footwear": {
           "success_count": 0,
           "failed_count": 1,
-          "blocked_count": 1,
+          "blocked_count": 0,
           "duplicate_count": 0,
-          "status": "BLOCKED",
-          "notes": [
-            "blocked rows present"
-          ]
+          "status": "FAIL",
+          "notes": []
         },
         "kids_upper": {
           "success_count": 0,
           "failed_count": 1,
-          "blocked_count": 1,
+          "blocked_count": 0,
           "duplicate_count": 0,
-          "status": "BLOCKED",
-          "notes": [
-            "blocked rows present"
-          ]
+          "status": "FAIL",
+          "notes": []
         },
         "kids_lower": {
           "success_count": 0,
@@ -995,7 +1024,6 @@
         }
       },
       "notes": [
-        "blocked statuses observed: bot_detected",
         "configured targets without successful downloads: women_upper, women_lower, women_footwear, men_upper, men_lower, men_footwear, kids_upper",
         "not configured for SOW target(s): kids_lower, kids_footwear",
         "AI ineligibility: download_failed=7"
@@ -1003,13 +1031,28 @@
     }
   ],
   "totals": {
-    "total_records": 144,
-    "success_count": 9,
-    "failed_count": 41,
-    "blocked_count": 37,
-    "duplicate_count": 94,
-    "ai_eligible_count": 79,
-    "out_of_scope_count": 28,
-    "low_resolution_count": 97
+    "total_records": 324,
+    "success_count": 71,
+    "failed_count": 49,
+    "blocked_count": 4,
+    "duplicate_count": 204,
+    "target_progress": "71/100",
+    "valid_in_scope_count": 71,
+    "accessories_ignored_count": 0,
+    "unknown_ignored_count": 11,
+    "bucket_counts": {
+      "men_outerwear": 28,
+      "men_underwear": 1,
+      "men_footwear": 18,
+      "women_outerwear": 11,
+      "women_underwear": 0,
+      "women_footwear": 10,
+      "kids_outerwear": 2,
+      "kids_underwear": 0,
+      "kids_footwear": 1
+    },
+    "ai_eligible_count": 129,
+    "out_of_scope_count": 15,
+    "low_resolution_count": 273
   }
 }

@@ -1,17 +1,21 @@
 import { randomUUID } from 'node:crypto';
+import { readdir } from 'node:fs/promises';
 import { PlaywrightCrawler } from 'crawlee';
-import type { Category, MetadataRecord, PortalConfig, PortalRunSummary, Position, RunnerOptions, ScrapeTarget } from '../types/metadata.js';
+import type { Category, ImageCandidate, MetadataRecord, PortalConfig, PortalRunSummary, Position, RunnerOptions, ScrapeTarget } from '../types/metadata.js';
 import { portalKeys, portals } from '../config/portals.js';
 import { downloadImage, resetImageDedupe } from './imageDownloader.js';
 import { extractImageCandidates, slowScroll } from '../utils/imageExtractor.js';
-import { writeCombinedMetadata, writePortalMetadata } from './metadataWriter.js';
-import { ensurePortalOutput, portalMetadataPath } from '../utils/fileManager.js';
+import { writeMetadataFiles } from './metadataWriter.js';
+import { ensurePortalOutput, portalMetadataPath, rawImagesDir } from '../utils/fileManager.js';
 import { uniqueByUrl } from '../utils/dedupe.js';
 import { logger } from '../utils/logger.js';
 import { robotsAllowed } from '../utils/robots.js';
+import { randomDelay } from '../utils/delay.js';
 import { applyAiEligibility } from './aiEligibility.js';
 import { generateCoverageAudit } from '../reports/coverageAudit.js';
+import { generateDuplicateDebugReport } from '../reports/duplicateDebug.js';
 import { generateIngestionSummary } from '../reports/ingestionSummary.js';
+import { createPortalTargetTracker, emptyBucketCounts, isSuccessfulInScopeRecord } from './targetTracker.js';
 
 export async function runPortals(options: RunnerOptions): Promise<PortalRunSummary[]> {
   const runId = randomUUID();
@@ -33,14 +37,13 @@ export async function runPortals(options: RunnerOptions): Promise<PortalRunSumma
       });
       const failureRecord = failedPortalRecord(portals[key], runId, week, error);
       const failure = failedPortalSummary(key, runId, week, error);
-      await safeWritePortalMetadata(portals[key].name, week, [failureRecord]);
       allRecords.push(failureRecord);
       summaries.push(failure);
     }
   }
 
-  await safeWriteCombinedMetadata(week, allRecords);
-  logger.info('Combined metadata written', { week, records: allRecords.length });
+  await safeWriteMetadataFiles(week, allRecords);
+  logger.info('Metadata files written', { week, records: allRecords.length });
   await safeGenerateReports(week);
   return summaries;
 }
@@ -54,8 +57,13 @@ export async function runPortal(
   const week = context?.week ?? isoWeek(new Date());
   if (context?.resetDedupe !== false) resetImageDedupe();
 
+  if (portal.key === 'mango') {
+    return runMangoHttpPortal(portal, options, runId, week);
+  }
+
   await ensurePortalOutput(portal.name, week);
   const records: MetadataRecord[] = [];
+  const targetTracker = createPortalTargetTracker(portal.name, maxImages(portal, options));
   const seenImageUrls = new Set<string>();
   const startEntries = startEntriesFor(portal, options.startUrl, maxImages(portal, options));
   const allowedEntries: Array<ScrapeTarget & { targetId: string }> = [];
@@ -102,6 +110,7 @@ export async function runPortal(
       },
     ],
     requestHandler: async ({ page, request }) => {
+      if (targetTracker.isComplete()) return;
       logger.info('Opening portal page', { portal: portal.key, url: request.url });
       await page.waitForLoadState('domcontentloaded');
       await page.waitForTimeout(2500);
@@ -118,12 +127,14 @@ export async function runPortal(
 
       const categoryHint = target.category;
       const positionHint = target.position;
+      const subcategoryHint = target.subcategory;
       const targetQuota = target.maxImages ?? perTargetQuota(maxImages(portal, options), startEntries.length);
       const targetDone = targetTerminalCounts.get(target.targetId) ?? 0;
       const candidates = uniqueByUrl(await extractImageCandidates(page, portal, target), seenImageUrls).map((candidate) => ({
         ...candidate,
         categoryHint,
         positionHint,
+        subcategoryHint,
       }));
       imagesFound += candidates.length;
       logger.info('Image candidates extracted', {
@@ -139,13 +150,23 @@ export async function runPortal(
       }
 
       for (const candidate of candidates) {
+        if (targetTracker.isComplete()) break;
         const currentTargetDone = targetTerminalCounts.get(target.targetId) ?? targetDone;
         if (currentTargetDone >= targetQuota) break;
         const cookieHeader = await cookieHeaderFor(page.context(), candidate.imageUrl);
-        const record = await downloadImage(portal, candidate, page.context().request, cookieHeader, { runId, week });
+        const targetAlreadySatisfied = await existingTargetImageCount(week, portal.name, categoryHint, positionHint) >= targetQuota;
+        const record = await downloadImage(portal, candidate, page.context().request, cookieHeader, {
+          runId,
+          week,
+          saveNewImages: !targetAlreadySatisfied,
+        });
         records.push(record);
-        if (record.download_status !== 'failed') {
+        targetTracker.update(record);
+        if (isSuccessfulInScopeRecord(record)) {
           targetTerminalCounts.set(target.targetId, currentTargetDone + 1);
+        }
+        if (targetAlreadySatisfied) {
+          targetTerminalCounts.set(target.targetId, targetQuota);
         }
       }
     },
@@ -157,41 +178,242 @@ export async function runPortal(
   });
 
   await crawler.run(allowedEntries.map((entry) => ({ url: entry.url, userData: { target: entry } })));
-  await safeWritePortalMetadata(portal.name, week, records);
-
-  const summary = summaryFromRecords(portal, runId, week, imagesFound, blockedPages, records);
+  const summary = summaryFromRecords(portal, runId, week, imagesFound, blockedPages, records, targetTracker.progress);
   logger.info('Portal completed', summary);
   return Object.assign(summary, { summary, records });
 }
 
-async function safeWritePortalMetadata(portal: string, week: string, records: MetadataRecord[]): Promise<void> {
-  try {
-    const metadataPath = await writePortalMetadata(portal, week, records);
-    logger.info('Portal metadata written', { portal, week, metadataPath });
-  } catch (error) {
-    logger.error('Portal metadata write failed; continuing run', {
-      portal,
-      week,
-      error: error instanceof Error ? error.message : String(error),
+async function runMangoHttpPortal(
+  portal: PortalConfig,
+  options: RunnerOptions,
+  runId: string,
+  week: string,
+): Promise<PortalRunSummary & { summary: PortalRunSummary; records: MetadataRecord[] }> {
+  await ensurePortalOutput(portal.name, week);
+  const records: MetadataRecord[] = [];
+  const targetTracker = createPortalTargetTracker(portal.name, maxImages(portal, options));
+  const seenImageUrls = new Set<string>();
+  const startEntries = startEntriesFor(portal, options.startUrl, maxImages(portal, options));
+  const allowedEntries: Array<ScrapeTarget & { targetId: string }> = [];
+  let blockedPages = 0;
+  let imagesFound = 0;
+  const targetTerminalCounts = new Map<string, number>();
+
+  for (const entry of startEntries) {
+    if (await robotsAllowed(entry.url)) allowedEntries.push(entry);
+    else {
+      logger.warn('Robots.txt disallowed start URL', { portal: portal.key, url: entry.url });
+      records.push(failedPageRecord(portal, entry.url, runId, week, new Error('Robots.txt disallowed start URL'), false, entry));
+    }
+  }
+
+  if (allowedEntries.length === 0 && records.length === 0) {
+    records.push(failedPageRecord(portal, portal.baseUrl, runId, week, new Error('No allowed start URLs after robots checks'), false));
+  }
+
+  for (const entry of allowedEntries) {
+    if (targetTracker.isComplete()) break;
+    await randomDelay(1500, 3500);
+    logger.info('Opening Mango catalog page', { portal: portal.key, url: entry.url });
+
+    try {
+      const response = await fetch(entry.url, { headers: mangoCatalogHeaders(portal, entry.url) });
+      const html = await response.text();
+      if (!response.ok || isMangoBlockedHtml(html, response.status)) {
+        const blocked = response.status === 403 || isMangoBlockedHtml(html, response.status);
+        blockedPages += blocked ? 1 : 0;
+        records.push(
+          failedPageRecord(
+            portal,
+            entry.url,
+            runId,
+            week,
+            new Error(`Mango catalog HTTP ${response.status}${blocked ? ' blocked' : ''}`),
+            blocked,
+            entry,
+          ),
+        );
+        continue;
+      }
+
+      const targetQuota = entry.maxImages ?? perTargetQuota(maxImages(portal, options), startEntries.length);
+      const targetDone = targetTerminalCounts.get(entry.targetId) ?? 0;
+      const candidates = uniqueByUrl(extractMangoCandidatesFromHtml(html, response.url || entry.url), seenImageUrls).map((candidate) => ({
+        ...candidate,
+        categoryHint: entry.category,
+        positionHint: entry.position,
+        subcategoryHint: entry.subcategory,
+      }));
+      imagesFound += candidates.length;
+      logger.info('Image candidates extracted', {
+        portal: portal.key,
+        category: entry.category,
+        position: entry.position,
+        count: candidates.length,
+        targetQuota,
+        extractionMode: 'mango-http-catalog',
+      });
+
+      if (candidates.length === 0) {
+        records.push(failedPageRecord(portal, entry.url, runId, week, new Error('No valid product images found for target'), false, entry));
+        continue;
+      }
+
+      for (const candidate of candidates) {
+        if (targetTracker.isComplete()) break;
+        const currentTargetDone = targetTerminalCounts.get(entry.targetId) ?? targetDone;
+        if (currentTargetDone >= targetQuota) break;
+        const record = await downloadImage(portal, candidate, undefined, undefined, {
+          runId,
+          week,
+          saveNewImages: true,
+        });
+        records.push(record);
+        targetTracker.update(record);
+        if (isSuccessfulInScopeRecord(record)) {
+          targetTerminalCounts.set(entry.targetId, currentTargetDone + 1);
+        }
+      }
+    } catch (error) {
+      const blocked = isBlockedError(error, portal);
+      blockedPages += blocked ? 1 : 0;
+      records.push(failedPageRecord(portal, entry.url, runId, week, error, blocked, entry));
+    }
+  }
+
+  const summary = summaryFromRecords(portal, runId, week, imagesFound, blockedPages, records, targetTracker.progress);
+  logger.info('Portal completed', summary);
+  return Object.assign(summary, { summary, records });
+}
+
+function extractMangoCandidatesFromHtml(html: string, pageUrl: string): ImageCandidate[] {
+  const candidates: ImageCandidate[] = [];
+  const seen = new Set<string>();
+  const imageByProductColor = mangoImageUrlMap(html);
+  const productHrefPattern = /href="([^"]*\/p\/[^"]+?\/(\d{8})\/([a-z0-9]{2})\/\d+[^"]*)"/gi;
+  let match: RegExpExecArray | null;
+
+  while ((match = productHrefPattern.exec(html)) !== null) {
+    const productUrl = absoluteHtmlUrl(decodeHtml(match[1]), pageUrl);
+    const productId = match[2];
+    const colorId = match[3].toUpperCase();
+    const key = `${productId}:${colorId}`;
+    const imageUrl = imageByProductColor.get(key);
+    if (!productUrl || !imageUrl || seen.has(key)) continue;
+    seen.add(key);
+    candidates.push({
+      imageUrl,
+      productUrl,
+      pageUrl,
+      productText: productNameFromMangoUrl(productUrl),
+      altText: productNameFromMangoUrl(productUrl),
+      breadcrumbText: breadcrumbFromMangoUrl(pageUrl),
     });
+  }
+
+  if (candidates.length > 0) return candidates;
+
+  const itemPattern = /"productId":"(\d{8})"[\s\S]{0,160}?"colorId":"([a-z0-9]{2})"|\"colorId\":\"([a-z0-9]{2})\"[\s\S]{0,160}?\"productId\":\"(\d{8})\"/gi;
+  while ((match = itemPattern.exec(html)) !== null) {
+    const productId = match[1] ?? match[4];
+    const colorId = (match[2] ?? match[3]).toUpperCase();
+    const key = `${productId}:${colorId}`;
+    const imageUrl = imageByProductColor.get(key);
+    if (!imageUrl || seen.has(key)) continue;
+    seen.add(key);
+    candidates.push({
+      imageUrl,
+      pageUrl,
+      productText: `Mango product ${productId}`,
+      altText: `Mango product ${productId}`,
+      breadcrumbText: breadcrumbFromMangoUrl(pageUrl),
+    });
+  }
+
+  return candidates;
+}
+
+function mangoImageUrlMap(html: string): Map<string, string> {
+  const images = new Map<string, string>();
+  const mediaPattern = /https:\/\/media\.mango\.com\/is\/image\/punto\/(\d{8})-([a-z0-9]{2})-(\d{3})\?([^"' <]+)/gi;
+  let match: RegExpExecArray | null;
+  while ((match = mediaPattern.exec(html)) !== null) {
+    const productId = match[1];
+    const colorId = match[2].toUpperCase();
+    const variantId = match[3];
+    const query = decodeHtml(match[4]).split(/\s/)[0];
+    const key = `${productId}:${colorId}`;
+    if (images.has(key) && !query.includes('wid=600')) continue;
+    images.set(key, `https://media.mango.com/is/image/punto/${productId}-${colorId}-${variantId}?wid=600&hei=840&fit=crop`);
+  }
+  return images;
+}
+
+function mangoCatalogHeaders(portal: PortalConfig, referer: string): Record<string, string> {
+  return {
+    'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0 Safari/537.36',
+    Accept: 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
+    'Accept-Language': 'en-GB,en;q=0.9',
+    Referer: portal.referer ?? referer,
+  };
+}
+
+function isMangoBlockedHtml(html: string, status: number): boolean {
+  const firstChunk = html.slice(0, 2000).toLowerCase();
+  return status === 403 || /<title>\s*access denied\s*<\/title>/i.test(html) || firstChunk.includes('errors.edgesuite.net');
+}
+
+function absoluteHtmlUrl(value: string, baseUrl: string): string | undefined {
+  try {
+    return new URL(value, baseUrl).toString();
+  } catch {
+    return undefined;
   }
 }
 
-async function safeWriteCombinedMetadata(week: string, records: MetadataRecord[]): Promise<void> {
+function decodeHtml(value: string): string {
+  return value.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#x27;/g, "'");
+}
+
+function productNameFromMangoUrl(productUrl: string): string {
   try {
-    const metadataPath = await writeCombinedMetadata(week, records);
-    logger.info('Combined metadata written', { week, metadataPath });
+    const parts = new URL(productUrl).pathname.split('/').filter(Boolean);
+    const productIdIndex = parts.findIndex((part) => /^\d{8}$/.test(part));
+    const slug = productIdIndex > 0 ? parts[productIdIndex - 1] : parts.at(-1) ?? '';
+    return slug.replace(/-/g, ' ').replace(/\b\w/g, (char) => char.toUpperCase());
+  } catch {
+    return '';
+  }
+}
+
+function breadcrumbFromMangoUrl(pageUrl: string): string {
+  try {
+    return new URL(pageUrl).pathname
+      .split('/')
+      .filter((part) => part && !/^[a-f0-9]{8}$/i.test(part))
+      .slice(2)
+      .join(' ');
+  } catch {
+    return '';
+  }
+}
+
+async function safeWriteMetadataFiles(week: string, records: MetadataRecord[]): Promise<void> {
+  try {
+    await writeMetadataFiles(week, records);
   } catch (error) {
-    logger.error('Combined metadata write failed', {
+    logger.error('Metadata write failed', {
       week,
       error: error instanceof Error ? error.message : String(error),
     });
+    throw error;
   }
 }
 
 async function safeGenerateReports(week: string): Promise<void> {
   try {
     await generateCoverageAudit(week);
+    await generateDuplicateDebugReport(week);
     await generateIngestionSummary(week);
   } catch (error) {
     logger.error('Weekly report generation failed', {
@@ -208,6 +430,7 @@ function summaryFromRecords(
   imagesFound: number,
   blockedPages: number,
   records: MetadataRecord[],
+  targetProgress?: ReturnType<typeof createPortalTargetTracker>['progress'],
 ): PortalRunSummary {
   const failedDownloads = records.filter((record) => record.download_status === 'failed').length;
   return {
@@ -227,9 +450,22 @@ function summaryFromRecords(
     failed_downloads: failedDownloads,
     blocked_pages: blockedPages,
     out_of_scope_count: records.filter((record) => record.out_of_scope_for_ai_analysis).length,
+    valid_in_scope_count: targetProgress?.valid_in_scope_count ?? records.filter(isSuccessfulInScopeRecord).length,
+    accessories_count: targetProgress?.accessories_count ?? records.filter((record) => record.target_bucket === 'accessories_out_of_scope').length,
+    unknown_count: targetProgress?.unknown_count ?? records.filter((record) => record.target_bucket === 'unknown_out_of_scope').length,
+    bucket_counts: targetProgress?.bucket_counts ?? bucketCountsFromRecords(records),
     failures: failedDownloads,
     metadataPath: portalMetadataPath(portal.name, week),
   };
+}
+
+function bucketCountsFromRecords(records: MetadataRecord[]): Record<string, number> {
+  const counts = emptyBucketCounts();
+  for (const record of records.filter(isSuccessfulInScopeRecord)) {
+    const bucket = record.target_bucket ?? '';
+    if (bucket in counts) counts[bucket as keyof typeof counts] += 1;
+  }
+  return counts;
 }
 
 function failedPortalSummary(portal: PortalConfig['key'], runId: string, week: string, error: unknown): PortalRunSummary {
@@ -246,6 +482,10 @@ function failedPortalSummary(portal: PortalConfig['key'], runId: string, week: s
     failed_downloads: 1,
     blocked_pages: isBlockedMessage(error) ? 1 : 0,
     out_of_scope_count: 0,
+    valid_in_scope_count: 0,
+    accessories_count: 0,
+    unknown_count: 0,
+    bucket_counts: emptyBucketCounts(),
     failures: 1,
     metadataPath: portalMetadataPath(portal, week),
   };
@@ -305,7 +545,7 @@ function isBadPageText(text: string, portal: PortalConfig): boolean {
   const normalized = text.toLowerCase();
   if (!normalized.trim()) return true;
   if (portal.key === 'mango') {
-    return /page doesn'?t exist|we.?re sorry|access denied|unavailable/i.test(normalized);
+    return /page doesn'?t exist|we.?re sorry|errors\.edgesuite\.net|<title>\s*access denied\s*<\/title>|^access denied/i.test(normalized);
   }
   return /access denied|verify you are human|captcha|forbidden|unusual traffic/i.test(normalized);
 }
@@ -373,6 +613,14 @@ function failedPageRecord(
 async function cookieHeaderFor(context: { cookies: (urls?: string | string[]) => Promise<Array<{ name: string; value: string }>> }, url: string): Promise<string> {
   const cookies = await context.cookies(url);
   return cookies.map((cookie) => `${cookie.name}=${cookie.value}`).join('; ');
+}
+
+async function existingTargetImageCount(week: string, portal: string, category: Category, position: Position): Promise<number> {
+  try {
+    return (await readdir(rawImagesDir(week, portal, category, position), { withFileTypes: true })).filter((entry) => entry.isFile()).length;
+  } catch {
+    return 0;
+  }
 }
 
 function isoWeek(date: Date): string {

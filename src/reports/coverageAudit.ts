@@ -5,6 +5,7 @@ import ExcelJS from 'exceljs';
 import { portalKeys, portals } from '../config/portals.js';
 import { metadataFields, type FashionImageMetadata } from '../config/metadataSchema.js';
 import { aiIneligibilityReason } from '../shared/aiEligibility.js';
+import { emptyBucketCounts, isDuplicateStatus, isSuccessfulInScopeRecord, targetBuckets } from '../shared/targetTracker.js';
 
 type PortalStatus = 'PASS' | 'PARTIAL' | 'BLOCKED' | 'LIMITED' | 'FAIL' | 'MISSING_METADATA';
 type TargetKey =
@@ -36,6 +37,11 @@ interface PortalCoverage {
   failed_count: number;
   blocked_count: number;
   duplicate_count: number;
+  target_progress: string;
+  valid_in_scope_count: number;
+  accessories_ignored_count: number;
+  unknown_ignored_count: number;
+  bucket_counts: Record<string, number>;
   ai_eligible_count: number;
   out_of_scope_count: number;
   low_resolution_count: number;
@@ -93,6 +99,7 @@ async function summarizePortal(portal: string, week: string, metadataDir: string
   const failedCount = rows.filter((row) => row.download_status === 'failed').length;
   const blockedCount = rows.filter(isBlockedRow).length;
   const duplicateCount = rows.filter(isDuplicateRow).length;
+  const validInScopeCount = rows.filter(isSuccessfulInScopeRecord).length;
   const aiEligibleCount = rows.filter(isAiEligibleRow).length;
   const outOfScopeCount = rows.filter((row) => booleanValue(row.out_of_scope_for_ai_analysis)).length;
   const lowResolutionCount = rows.filter(isLowResolutionRow).length;
@@ -105,6 +112,11 @@ async function summarizePortal(portal: string, week: string, metadataDir: string
     failed_count: failedCount,
     blocked_count: blockedCount,
     duplicate_count: duplicateCount,
+    target_progress: `${validInScopeCount}/100`,
+    valid_in_scope_count: validInScopeCount,
+    accessories_ignored_count: rows.filter((row) => row.target_bucket === 'accessories_out_of_scope').length,
+    unknown_ignored_count: rows.filter((row) => row.target_bucket === 'unknown_out_of_scope').length,
+    bucket_counts: bucketCountsFromRows(rows),
     ai_eligible_count: aiEligibleCount,
     out_of_scope_count: outOfScopeCount,
     low_resolution_count: lowResolutionCount,
@@ -248,11 +260,11 @@ function renderMarkdown(audit: CoverageAudit): string {
     `Generated: ${audit.generated_at}`,
     `Week: ${audit.week}`,
     '',
-    '| Portal | Status | Total Records | Success | Failed | Blocked | Duplicates | AI Eligible | Out of Scope | Low Resolution | Metadata File | Notes |',
-    '| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | --- |',
+    '| Portal | Status | Target Progress | Total Records | Success | Failed | Blocked | Duplicates | Accessories Ignored | Unknown Ignored | AI Eligible | Out of Scope | Low Resolution | Metadata File | Bucket Distribution | Notes |',
+    '| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | --- | --- |',
     ...audit.portals.map(
       (portal) =>
-        `| ${portal.portal} | ${portal.status} | ${portal.total_records} | ${portal.success_count} | ${portal.failed_count} | ${portal.blocked_count} | ${portal.duplicate_count} | ${portal.ai_eligible_count} | ${portal.out_of_scope_count} | ${portal.low_resolution_count} | ${portal.metadata_file || 'missing'} | ${portal.notes.join('; ') || 'none'} |`,
+        `| ${portal.portal} | ${portal.status} | ${portal.target_progress} | ${portal.total_records} | ${portal.success_count} | ${portal.failed_count} | ${portal.blocked_count} | ${portal.duplicate_count} | ${portal.accessories_ignored_count} | ${portal.unknown_ignored_count} | ${portal.ai_eligible_count} | ${portal.out_of_scope_count} | ${portal.low_resolution_count} | ${portal.metadata_file || 'missing'} | ${bucketSummary(portal.bucket_counts)} | ${portal.notes.join('; ') || 'none'} |`,
     ),
     '',
     '## SOW Target Coverage',
@@ -273,10 +285,10 @@ function renderConsole(audit: CoverageAudit): string {
     `Markdown: data/reports/week=${audit.week}/coverage-audit.md`,
     `JSON: data/reports/week=${audit.week}/coverage-audit.json`,
     '',
-    'Portal | Status | Total | Success | Failed | Blocked | Duplicates | AI Eligible | Out Of Scope | Low Resolution',
+    'Portal | Status | Target | Total | Success | Failed | Blocked | Duplicates | Accessories Ignored | Unknown Ignored | AI Eligible | Out Of Scope | Low Resolution',
     ...audit.portals.map(
       (portal) =>
-        `${portal.portal} | ${portal.status} | ${portal.total_records} | ${portal.success_count} | ${portal.failed_count} | ${portal.blocked_count} | ${portal.duplicate_count} | ${portal.ai_eligible_count} | ${portal.out_of_scope_count} | ${portal.low_resolution_count}`,
+        `${portal.portal} | ${portal.status} | ${portal.target_progress} | ${portal.total_records} | ${portal.success_count} | ${portal.failed_count} | ${portal.blocked_count} | ${portal.duplicate_count} | ${portal.accessories_ignored_count} | ${portal.unknown_ignored_count} | ${portal.ai_eligible_count} | ${portal.out_of_scope_count} | ${portal.low_resolution_count}`,
     ),
   ].join('\n');
 }
@@ -293,6 +305,11 @@ function totalCoverage(portalsCoverage: PortalCoverage[]): CoverageAudit['totals
       failed_count: acc.failed_count + portal.failed_count,
       blocked_count: acc.blocked_count + portal.blocked_count,
       duplicate_count: acc.duplicate_count + portal.duplicate_count,
+      target_progress: `${acc.valid_in_scope_count + portal.valid_in_scope_count}/100`,
+      valid_in_scope_count: acc.valid_in_scope_count + portal.valid_in_scope_count,
+      accessories_ignored_count: acc.accessories_ignored_count + portal.accessories_ignored_count,
+      unknown_ignored_count: acc.unknown_ignored_count + portal.unknown_ignored_count,
+      bucket_counts: mergeBucketCounts(acc.bucket_counts, portal.bucket_counts),
       ai_eligible_count: acc.ai_eligible_count + portal.ai_eligible_count,
       out_of_scope_count: acc.out_of_scope_count + portal.out_of_scope_count,
       low_resolution_count: acc.low_resolution_count + portal.low_resolution_count,
@@ -303,11 +320,24 @@ function totalCoverage(portalsCoverage: PortalCoverage[]): CoverageAudit['totals
       failed_count: 0,
       blocked_count: 0,
       duplicate_count: 0,
+      target_progress: '0/100',
+      valid_in_scope_count: 0,
+      accessories_ignored_count: 0,
+      unknown_ignored_count: 0,
+      bucket_counts: emptyBucketCounts(),
       ai_eligible_count: 0,
       out_of_scope_count: 0,
       low_resolution_count: 0,
     },
   );
+}
+
+function mergeBucketCounts(a: Record<string, number>, b: Record<string, number>): Record<string, number> {
+  const merged = { ...a };
+  for (const bucket of targetBuckets) {
+    merged[bucket] = (merged[bucket] ?? 0) + (b[bucket] ?? 0);
+  }
+  return merged;
 }
 
 async function readPortalRows(filePath: string): Promise<FashionImageMetadata[]> {
@@ -371,7 +401,20 @@ function isBlockedRow(row: FashionImageMetadata): boolean {
 }
 
 function isDuplicateRow(row: FashionImageMetadata): boolean {
-  return booleanValue(row.is_duplicate) || String(row.download_status).startsWith('skipped_duplicate');
+  return booleanValue(row.is_duplicate) || isDuplicateStatus(row.download_status);
+}
+
+function bucketCountsFromRows(rows: FashionImageMetadata[]): Record<string, number> {
+  const counts = emptyBucketCounts();
+  for (const row of rows.filter(isSuccessfulInScopeRecord)) {
+    const bucket = row.target_bucket ?? '';
+    if ((targetBuckets as readonly string[]).includes(bucket)) counts[bucket as keyof typeof counts] += 1;
+  }
+  return counts;
+}
+
+function bucketSummary(counts: Record<string, number>): string {
+  return targetBuckets.map((bucket) => `${bucket}=${counts[bucket] ?? 0}`).join('; ');
 }
 
 function isLowResolutionRow(row: FashionImageMetadata): boolean {

@@ -5,6 +5,7 @@ import ExcelJS from 'exceljs';
 import { portalKeys } from '../config/portals.js';
 import { metadataFields, type FashionImageMetadata } from '../config/metadataSchema.js';
 import { aiIneligibilityReason } from '../shared/aiEligibility.js';
+import { emptyBucketCounts, isDuplicateStatus, isSuccessfulInScopeRecord, targetBuckets } from '../shared/targetTracker.js';
 
 type PortalStatus = 'failed' | 'partial' | 'pass' | 'blocked' | 'missing_metadata';
 
@@ -15,6 +16,12 @@ interface PortalSummary {
   total_failed: number;
   total_blocked: number;
   total_duplicates: number;
+  target_progress: string;
+  valid_in_scope_count: number;
+  target_total: number;
+  accessories_ignored_count: number;
+  unknown_ignored_count: number;
+  bucket_counts: Record<string, number>;
   total_ai_eligible: number;
   total_out_of_scope: number;
   total_low_resolution: number;
@@ -35,6 +42,9 @@ interface IngestionSummary {
   total_failed: number;
   total_blocked: number;
   total_duplicates: number;
+  valid_in_scope_count: number;
+  accessories_ignored_count: number;
+  unknown_ignored_count: number;
   total_ai_eligible: number;
   total_out_of_scope: number;
   total_low_resolution: number;
@@ -70,6 +80,10 @@ async function summarizePortal(portal: string, dir: string): Promise<PortalSumma
   const totalFailed = rows.filter((row) => row.download_status === 'failed').length;
   const totalBlocked = rows.filter(isBlockedRow).length;
   const totalDuplicates = rows.filter(isDuplicateRow).length;
+  const validInScopeCount = rows.filter(isSuccessfulInScopeRecord).length;
+  const bucketCounts = bucketCountsFromRows(rows);
+  const accessoriesIgnoredCount = rows.filter((row) => row.target_bucket === 'accessories_out_of_scope').length;
+  const unknownIgnoredCount = rows.filter((row) => row.target_bucket === 'unknown_out_of_scope').length;
   const totalAiEligible = rows.filter(isAiEligibleRow).length;
   const totalOutOfScope = rows.filter((row) => booleanValue(row.out_of_scope_for_ai_analysis)).length;
   const totalLowResolution = rows.filter(isLowResolutionRow).length;
@@ -84,6 +98,12 @@ async function summarizePortal(portal: string, dir: string): Promise<PortalSumma
     total_failed: totalFailed,
     total_blocked: totalBlocked,
     total_duplicates: totalDuplicates,
+    target_progress: `${validInScopeCount}/100`,
+    valid_in_scope_count: validInScopeCount,
+    target_total: 100,
+    accessories_ignored_count: accessoriesIgnoredCount,
+    unknown_ignored_count: unknownIgnoredCount,
+    bucket_counts: bucketCounts,
     total_ai_eligible: totalAiEligible,
     total_out_of_scope: totalOutOfScope,
     total_low_resolution: totalLowResolution,
@@ -122,6 +142,9 @@ function buildSummary(weekValue: string, portals: PortalSummary[]): IngestionSum
       total_failed: acc.total_failed + portal.total_failed,
       total_blocked: acc.total_blocked + portal.total_blocked,
       total_duplicates: acc.total_duplicates + portal.total_duplicates,
+      valid_in_scope_count: acc.valid_in_scope_count + portal.valid_in_scope_count,
+      accessories_ignored_count: acc.accessories_ignored_count + portal.accessories_ignored_count,
+      unknown_ignored_count: acc.unknown_ignored_count + portal.unknown_ignored_count,
       total_ai_eligible: acc.total_ai_eligible + portal.total_ai_eligible,
       total_out_of_scope: acc.total_out_of_scope + portal.total_out_of_scope,
       total_low_resolution: acc.total_low_resolution + portal.total_low_resolution,
@@ -132,6 +155,9 @@ function buildSummary(weekValue: string, portals: PortalSummary[]): IngestionSum
       total_failed: 0,
       total_blocked: 0,
       total_duplicates: 0,
+      valid_in_scope_count: 0,
+      accessories_ignored_count: 0,
+      unknown_ignored_count: 0,
       total_ai_eligible: 0,
       total_out_of_scope: 0,
       total_low_resolution: 0,
@@ -241,6 +267,9 @@ function renderMarkdown(summary: IngestionSummary): string {
     `- Total failed: ${summary.total_failed}`,
     `- Total blocked: ${summary.total_blocked}`,
     `- Total duplicates: ${summary.total_duplicates}`,
+    `- Valid in-scope target images: ${summary.valid_in_scope_count}`,
+    `- Accessories ignored: ${summary.accessories_ignored_count}`,
+    `- Unknown ignored: ${summary.unknown_ignored_count}`,
     `- Total AI eligible: ${summary.total_ai_eligible}`,
     `- Total out of scope: ${summary.total_out_of_scope}`,
     `- Total low resolution: ${summary.total_low_resolution}`,
@@ -248,11 +277,11 @@ function renderMarkdown(summary: IngestionSummary): string {
     '',
     '## Portal Summary',
     '',
-    '| Portal | Records | Success | Failed | Blocked | Duplicates | AI Eligible | Out of Scope | Low Resolution | Success % | Status |',
-    '| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |',
+    '| Portal | Target Progress | Records | Success | Failed | Blocked | Duplicates | Accessories Ignored | Unknown Ignored | AI Eligible | Out of Scope | Low Resolution | Success % | Status | Buckets |',
+    '| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | --- |',
     ...summary.portals.map(
       (portal) =>
-        `| ${portal.portal} | ${portal.total_records} | ${portal.total_success} | ${portal.total_failed} | ${portal.total_blocked} | ${portal.total_duplicates} | ${portal.total_ai_eligible} | ${portal.total_out_of_scope} | ${portal.total_low_resolution} | ${portal.success_percentage}% | ${portal.status} |`,
+        `| ${portal.portal} | ${portal.target_progress} | ${portal.total_records} | ${portal.total_success} | ${portal.total_failed} | ${portal.total_blocked} | ${portal.total_duplicates} | ${portal.accessories_ignored_count} | ${portal.unknown_ignored_count} | ${portal.total_ai_eligible} | ${portal.total_out_of_scope} | ${portal.total_low_resolution} | ${portal.success_percentage}% | ${portal.status} | ${bucketSummary(portal.bucket_counts)} |`,
     ),
     '',
     '## Classification',
@@ -285,10 +314,10 @@ function renderConsoleSummary(summary: IngestionSummary): string {
     `Markdown: data/reports/week=${summary.week}/ingestion-summary.md`,
     `JSON: data/reports/week=${summary.week}/ingestion-summary.json`,
     '',
-    'Portal | Records | Success | Failed | Blocked | Duplicates | AI Eligible | Success % | Status',
+    'Portal | Target | Records | Success | Failed | Duplicates | Accessories Ignored | Unknown Ignored | AI Eligible | Success % | Status',
     ...summary.portals.map(
       (portal) =>
-        `${portal.portal} | ${portal.total_records} | ${portal.total_success} | ${portal.total_failed} | ${portal.total_blocked} | ${portal.total_duplicates} | ${portal.total_ai_eligible} | ${portal.success_percentage}% | ${portal.status}`,
+        `${portal.portal} | ${portal.target_progress} | ${portal.total_records} | ${portal.total_success} | ${portal.total_failed} | ${portal.total_duplicates} | ${portal.accessories_ignored_count} | ${portal.unknown_ignored_count} | ${portal.total_ai_eligible} | ${portal.success_percentage}% | ${portal.status}`,
     ),
   ].join('\n');
 }
@@ -298,7 +327,20 @@ function isBlockedRow(row: FashionImageMetadata): boolean {
 }
 
 function isDuplicateRow(row: FashionImageMetadata): boolean {
-  return booleanValue(row.is_duplicate) || String(row.download_status).startsWith('skipped_duplicate');
+  return booleanValue(row.is_duplicate) || isDuplicateStatus(row.download_status);
+}
+
+function bucketCountsFromRows(rows: FashionImageMetadata[]): Record<string, number> {
+  const counts = emptyBucketCounts();
+  for (const row of rows.filter(isSuccessfulInScopeRecord)) {
+    const bucket = row.target_bucket ?? '';
+    if ((targetBuckets as readonly string[]).includes(bucket)) counts[bucket as keyof typeof counts] += 1;
+  }
+  return counts;
+}
+
+function bucketSummary(counts: Record<string, number>): string {
+  return targetBuckets.map((bucket) => `${bucket}=${counts[bucket] ?? 0}`).join('; ');
 }
 
 function isLowResolutionRow(row: FashionImageMetadata): boolean {

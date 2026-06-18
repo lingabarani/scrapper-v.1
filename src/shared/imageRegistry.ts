@@ -41,7 +41,10 @@ async function loadRegistry(): Promise<ImageRegistry> {
       images: normalizeEntries(parsed.images ?? {}),
     };
     await saveRegistry(registryCache);
-  } catch {
+  } catch (error) {
+    if (!isMissingFileError(error)) {
+      throw new Error(`Unable to load image registry at ${registryPath()}: ${error instanceof Error ? error.message : String(error)}`);
+    }
     registryCache = { version: 1, images: {} };
   }
   return registryCache;
@@ -76,4 +79,8 @@ function normalizeEntries(entries: Record<string, unknown>): Record<string, Imag
 
 function registryPath(): string {
   return path.resolve(process.cwd(), 'data', 'index', 'image_registry.json');
+}
+
+function isMissingFileError(error: unknown): boolean {
+  return Boolean(error && typeof error === 'object' && 'code' in error && String((error as { code?: unknown }).code) === 'ENOENT');
 }

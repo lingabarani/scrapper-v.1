@@ -2100,6 +2100,1286 @@
       "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=revolve\\category=men\\position=footwear\\revolve_men_footwear_974143c9_20260617T123759.avif",
       "original_s3_key": "raw-images/week=2026-W25/portal=revolve/category=men/position=footwear/revolve_men_footwear_974143c9_20260617T123759.avif",
       "first_seen_timestamp": "2026-06-17T12:37:59.727Z"
+    },
+    "1e5c6c7b6445bcaee0c53a4f3c55408d23b50bf7f54589ad56d046507b177e1a": {
+      "image_id": "1e5c6c7b6445bcaee0c53a4f3c55408d23b50bf7f54589ad56d046507b177e1a",
+      "sha256": "1e5c6c7b6445bcaee0c53a4f3c55408d23b50bf7f54589ad56d046507b177e1a",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/mango-beaded-handbag-in-brown/211032404-1-brown?%24n_320w%24=",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=women\\position=accessories\\asos_women_accessories_1e5c6c7b_20260618T054208.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=women/position=accessories/asos_women_accessories_1e5c6c7b_20260618T054208.avif",
+      "first_seen_timestamp": "2026-06-18T05:42:08.707Z"
+    },
+    "a4839a9def289c72909bec81af1e5b7a3a040cfd7744eb6c27edcc0589674ae6": {
+      "image_id": "a4839a9def289c72909bec81af1e5b7a3a040cfd7744eb6c27edcc0589674ae6",
+      "sha256": "a4839a9def289c72909bec81af1e5b7a3a040cfd7744eb6c27edcc0589674ae6",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/jack-jones-loose-tech-cargo-trousers-in-grey/209320662-1-castlerock?%24n_320w%24=",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=men\\position=lower_garment\\asos_men_lower_garment_a4839a9d_20260618T054249.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=men/position=lower_garment/asos_men_lower_garment_a4839a9d_20260618T054249.avif",
+      "first_seen_timestamp": "2026-06-18T05:42:49.919Z"
+    },
+    "08888751b1ae30d980894d2d7418a1ad57111d8883ae811009a85a1ccfe53c3f": {
+      "image_id": "08888751b1ae30d980894d2d7418a1ad57111d8883ae811009a85a1ccfe53c3f",
+      "sha256": "08888751b1ae30d980894d2d7418a1ad57111d8883ae811009a85a1ccfe53c3f",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2Fbe%2F94%2Ftherocker-aluminium-product-1-be949b23.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=men\\position=footwear\\hbx_men_footwear_08888751_20260618T054441.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=men/position=footwear/hbx_men_footwear_08888751_20260618T054441.avif",
+      "first_seen_timestamp": "2026-06-18T05:44:41.093Z"
+    },
+    "ec34035d3ed9ff467e835f9a220f4f8383fb175defdfb246ea9b962180f78e1b": {
+      "image_id": "ec34035d3ed9ff467e835f9a220f4f8383fb175defdfb246ea9b962180f78e1b",
+      "sha256": "ec34035d3ed9ff467e835f9a220f4f8383fb175defdfb246ea9b962180f78e1b",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2Fff%2Fc9%2Ftherocker-aluminium-model-4-ffc9444f.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=men\\position=footwear\\hbx_men_footwear_ec34035d_20260618T054443.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=men/position=footwear/hbx_men_footwear_ec34035d_20260618T054443.avif",
+      "first_seen_timestamp": "2026-06-18T05:44:43.346Z"
+    },
+    "51b7586cb4d57e6a77cbec5657cb3b31e8acc5d5112b6621b383a501d849bf45": {
+      "image_id": "51b7586cb4d57e6a77cbec5657cb3b31e8acc5d5112b6621b383a501d849bf45",
+      "sha256": "51b7586cb4d57e6a77cbec5657cb3b31e8acc5d5112b6621b383a501d849bf45",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2Fdd%2Fcd%2Fear-cuff-slim-silver-product-1-ddcd31e0.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=men\\position=accessories\\hbx_men_accessories_51b7586c_20260618T054459.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=men/position=accessories/hbx_men_accessories_51b7586c_20260618T054459.avif",
+      "first_seen_timestamp": "2026-06-18T05:44:59.765Z"
+    },
+    "10388e390b2fcd3475a31f1f740752319f44f0e8749ba4079f4894f2282a9e41": {
+      "image_id": "10388e390b2fcd3475a31f1f740752319f44f0e8749ba4079f4894f2282a9e41",
+      "sha256": "10388e390b2fcd3475a31f1f740752319f44f0e8749ba4079f4894f2282a9e41",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2F28%2F8e%2Fear-cuff-slim-silver-model-2-288eec7e.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=men\\position=accessories\\hbx_men_accessories_10388e39_20260618T054502.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=men/position=accessories/hbx_men_accessories_10388e39_20260618T054502.avif",
+      "first_seen_timestamp": "2026-06-18T05:45:02.258Z"
+    },
+    "806ce0ac69e00b411d96292242102358379c5a4e333e402f3ce55a8291a132fb": {
+      "image_id": "806ce0ac69e00b411d96292242102358379c5a4e333e402f3ce55a8291a132fb",
+      "sha256": "806ce0ac69e00b411d96292242102358379c5a4e333e402f3ce55a8291a132fb",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2F6e%2F9f%2Fumi-band-ring-medium-silver-product-1-6e9f3f09.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=men\\position=accessories\\hbx_men_accessories_806ce0ac_20260618T054504.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=men/position=accessories/hbx_men_accessories_806ce0ac_20260618T054504.avif",
+      "first_seen_timestamp": "2026-06-18T05:45:04.929Z"
+    },
+    "e884eb5ab25380ebc8646e5cca4fa96e55ab229f5eaf4dae08cc671b6662cd36": {
+      "image_id": "e884eb5ab25380ebc8646e5cca4fa96e55ab229f5eaf4dae08cc671b6662cd36",
+      "sha256": "e884eb5ab25380ebc8646e5cca4fa96e55ab229f5eaf4dae08cc671b6662cd36",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2F50%2Fce%2Flinen-mono-origami-trousers-faded-black-model-2-50ce645d.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=men\\position=upper_garment\\hbx_men_upper_garment_e884eb5a_20260618T055625.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=men/position=upper_garment/hbx_men_upper_garment_e884eb5a_20260618T055625.avif",
+      "first_seen_timestamp": "2026-06-18T05:56:25.925Z"
+    },
+    "a35538e59ae099c45a36eacf0da950dc9be490eb0363f685434161a41d7dd86d": {
+      "image_id": "a35538e59ae099c45a36eacf0da950dc9be490eb0363f685434161a41d7dd86d",
+      "sha256": "a35538e59ae099c45a36eacf0da950dc9be490eb0363f685434161a41d7dd86d",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2F8f%2F54%2Fbig-foot-derby-plane-black-model-4-8f544bf6.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=men\\position=footwear\\hbx_men_footwear_a35538e5_20260618T055716.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=men/position=footwear/hbx_men_footwear_a35538e5_20260618T055716.avif",
+      "first_seen_timestamp": "2026-06-18T05:57:16.193Z"
+    },
+    "6995a83fb72574f49f3ca83990e03e7079fd35579169bae671396149c03c06cc": {
+      "image_id": "6995a83fb72574f49f3ca83990e03e7079fd35579169bae671396149c03c06cc",
+      "sha256": "6995a83fb72574f49f3ca83990e03e7079fd35579169bae671396149c03c06cc",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2Fe6%2F43%2Fumi-band-ring-medium-silver-model-2-e643da32.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=men\\position=accessories\\hbx_men_accessories_6995a83f_20260618T055735.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=men/position=accessories/hbx_men_accessories_6995a83f_20260618T055735.avif",
+      "first_seen_timestamp": "2026-06-18T05:57:35.608Z"
+    },
+    "81ab7a18ada83fb8f357f4dd42798dce2c3730ea9fec858d6b576f46c4208166": {
+      "image_id": "81ab7a18ada83fb8f357f4dd42798dce2c3730ea9fec858d6b576f46c4208166",
+      "sha256": "81ab7a18ada83fb8f357f4dd42798dce2c3730ea9fec858d6b576f46c4208166",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2F28%2Ff7%2Flayered-polo-mini-dress-with-reconstructed-denim-skirt-grey-aged-washed-black-alternate-model-2-28f7f8c8.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=women\\position=upper_garment\\hbx_women_upper_garment_81ab7a18_20260618T055757.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=women/position=upper_garment/hbx_women_upper_garment_81ab7a18_20260618T055757.avif",
+      "first_seen_timestamp": "2026-06-18T05:57:57.801Z"
+    },
+    "71c20430700aef142359c7479275ab9b3e41800d76a375237900e830bb53abd3": {
+      "image_id": "71c20430700aef142359c7479275ab9b3e41800d76a375237900e830bb53abd3",
+      "sha256": "71c20430700aef142359c7479275ab9b3e41800d76a375237900e830bb53abd3",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2F93%2Fa6%2Fcollina-strada-x-converse-chuck-70-hi-mellow-rose-fir-green-spinach-model-5-93a618d4.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=women\\position=footwear\\hbx_women_footwear_71c20430_20260618T055841.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=women/position=footwear/hbx_women_footwear_71c20430_20260618T055841.avif",
+      "first_seen_timestamp": "2026-06-18T05:58:41.168Z"
+    },
+    "20129ee4a3b92543b56d3ded79ffcdb182a655099ec8600497427311ffc9469e": {
+      "image_id": "20129ee4a3b92543b56d3ded79ffcdb182a655099ec8600497427311ffc9469e",
+      "sha256": "20129ee4a3b92543b56d3ded79ffcdb182a655099ec8600497427311ffc9469e",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2F51%2F8a%2Fumi-band-ring-medium-silver-alternate-model-3-518aa515.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=women\\position=accessories\\hbx_women_accessories_20129ee4_20260618T055855.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=women/position=accessories/hbx_women_accessories_20129ee4_20260618T055855.avif",
+      "first_seen_timestamp": "2026-06-18T05:58:55.462Z"
+    },
+    "d6fe77854ba7d6137d234ced9ef30d4e662376a2fb588f6bbfcbcbe0d2c9f8db": {
+      "image_id": "d6fe77854ba7d6137d234ced9ef30d4e662376a2fb588f6bbfcbcbe0d2c9f8db",
+      "sha256": "d6fe77854ba7d6137d234ced9ef30d4e662376a2fb588f6bbfcbcbe0d2c9f8db",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2Fee%2Fb5%2Frepair-everyday-denim-jeans-broken-washed-indigo-product-1-eeb5f93b.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=men\\position=upper_garment\\hbx_men_upper_garment_d6fe7785_20260618T060007.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=men/position=upper_garment/hbx_men_upper_garment_d6fe7785_20260618T060007.avif",
+      "first_seen_timestamp": "2026-06-18T06:00:07.325Z"
+    },
+    "4319f3ad69bce473029c04343e2aeda0fa0fa14d542fa5c6893ed46cfb25db71": {
+      "image_id": "4319f3ad69bce473029c04343e2aeda0fa0fa14d542fa5c6893ed46cfb25db71",
+      "sha256": "4319f3ad69bce473029c04343e2aeda0fa0fa14d542fa5c6893ed46cfb25db71",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2Fb3%2Fb6%2Ffoot-square-derby-black-product-1-b3b68795.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=men\\position=footwear\\hbx_men_footwear_4319f3ad_20260618T060059.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=men/position=footwear/hbx_men_footwear_4319f3ad_20260618T060059.avif",
+      "first_seen_timestamp": "2026-06-18T06:00:59.100Z"
+    },
+    "3e4dd2d8684ac9a04247876dbdf3923e42fff6b8fa5cd229b6246c4ad3e15663": {
+      "image_id": "3e4dd2d8684ac9a04247876dbdf3923e42fff6b8fa5cd229b6246c4ad3e15663",
+      "sha256": "3e4dd2d8684ac9a04247876dbdf3923e42fff6b8fa5cd229b6246c4ad3e15663",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2F73%2Fcc%2Fcable-bracelet-silver-1-product-1-73cccf32.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=men\\position=accessories\\hbx_men_accessories_3e4dd2d8_20260618T060122.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=men/position=accessories/hbx_men_accessories_3e4dd2d8_20260618T060122.avif",
+      "first_seen_timestamp": "2026-06-18T06:01:22.071Z"
+    },
+    "7870a57d2dd6f88085890d6e3447c41d7e029a6285a283a7c6d6f13051d42562": {
+      "image_id": "7870a57d2dd6f88085890d6e3447c41d7e029a6285a283a7c6d6f13051d42562",
+      "sha256": "7870a57d2dd6f88085890d6e3447c41d7e029a6285a283a7c6d6f13051d42562",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2Fa8%2F47%2Fmid-rise-mini-boxer-skort-light-blue-stripe-alternate-product-1-a8471fdb.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=women\\position=upper_garment\\hbx_women_upper_garment_7870a57d_20260618T060142.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=women/position=upper_garment/hbx_women_upper_garment_7870a57d_20260618T060142.avif",
+      "first_seen_timestamp": "2026-06-18T06:01:42.629Z"
+    },
+    "a6a359efd371624987d610da79089d0e18c456f3707bbc192709827a43040b71": {
+      "image_id": "a6a359efd371624987d610da79089d0e18c456f3707bbc192709827a43040b71",
+      "sha256": "a6a359efd371624987d610da79089d0e18c456f3707bbc192709827a43040b71",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2F50%2F93%2Fcollina-strada-x-converse-chuck-70-xxhi-black-product-1-5093615b.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=women\\position=footwear\\hbx_women_footwear_a6a359ef_20260618T060227.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=women/position=footwear/hbx_women_footwear_a6a359ef_20260618T060227.avif",
+      "first_seen_timestamp": "2026-06-18T06:02:27.816Z"
+    },
+    "667cdcddee1814239266c3b9e6f8686c9aa9e7886bcbbd4336683c63a761fe79": {
+      "image_id": "667cdcddee1814239266c3b9e6f8686c9aa9e7886bcbbd4336683c63a761fe79",
+      "sha256": "667cdcddee1814239266c3b9e6f8686c9aa9e7886bcbbd4336683c63a761fe79",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2Fca%2Fcc%2Fcable-bracelet-silver-1-alternate-model-3-cacc6448.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=women\\position=accessories\\hbx_women_accessories_667cdcdd_20260618T060244.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=women/position=accessories/hbx_women_accessories_667cdcdd_20260618T060244.avif",
+      "first_seen_timestamp": "2026-06-18T06:02:44.542Z"
+    },
+    "c51c3a4c370776b870e6c5db28ee7ad6fd4be5984f94e016bb0410c1bad23cef": {
+      "image_id": "c51c3a4c370776b870e6c5db28ee7ad6fd4be5984f94e016bb0410c1bad23cef",
+      "sha256": "c51c3a4c370776b870e6c5db28ee7ad6fd4be5984f94e016bb0410c1bad23cef",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2F5d%2F9d%2Frepair-everyday-denim-jeans-broken-washed-indigo-model-2-5d9d834b.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=men\\position=upper_garment\\hbx_men_upper_garment_c51c3a4c_20260618T060552.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=men/position=upper_garment/hbx_men_upper_garment_c51c3a4c_20260618T060552.avif",
+      "first_seen_timestamp": "2026-06-18T06:05:52.202Z"
+    },
+    "12f474cd5d4dc85b97a78326c7d0887c166e1150409f5d9a134463b05ecf419c": {
+      "image_id": "12f474cd5d4dc85b97a78326c7d0887c166e1150409f5d9a134463b05ecf419c",
+      "sha256": "12f474cd5d4dc85b97a78326c7d0887c166e1150409f5d9a134463b05ecf419c",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2F79%2F4a%2Ffoot-square-derby-black-model-4-794aeb2a.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=men\\position=footwear\\hbx_men_footwear_12f474cd_20260618T060644.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=men/position=footwear/hbx_men_footwear_12f474cd_20260618T060644.avif",
+      "first_seen_timestamp": "2026-06-18T06:06:44.345Z"
+    },
+    "88889957e10fced482c12395357209fc21f123fb35e54ba2f99cee0da0f16f35": {
+      "image_id": "88889957e10fced482c12395357209fc21f123fb35e54ba2f99cee0da0f16f35",
+      "sha256": "88889957e10fced482c12395357209fc21f123fb35e54ba2f99cee0da0f16f35",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2Feb%2F90%2Fcable-bracelet-silver-1-model-2-eb90018b.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=men\\position=accessories\\hbx_men_accessories_88889957_20260618T060708.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=men/position=accessories/hbx_men_accessories_88889957_20260618T060708.avif",
+      "first_seen_timestamp": "2026-06-18T06:07:08.404Z"
+    },
+    "e68fb0d5554ea1f9fda2cc1e56b52fcbd1fe67bd94876036e41d4474f144aca0": {
+      "image_id": "e68fb0d5554ea1f9fda2cc1e56b52fcbd1fe67bd94876036e41d4474f144aca0",
+      "sha256": "e68fb0d5554ea1f9fda2cc1e56b52fcbd1fe67bd94876036e41d4474f144aca0",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2F15%2F48%2Fmid-rise-mini-boxer-skort-light-blue-stripe-alternate-model-2-154809db.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=women\\position=upper_garment\\hbx_women_upper_garment_e68fb0d5_20260618T060733.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=women/position=upper_garment/hbx_women_upper_garment_e68fb0d5_20260618T060733.avif",
+      "first_seen_timestamp": "2026-06-18T06:07:33.693Z"
+    },
+    "b159982a46025c7f78c74ba298aa68cf53d461f20fc95525bbee63433c21e3be": {
+      "image_id": "b159982a46025c7f78c74ba298aa68cf53d461f20fc95525bbee63433c21e3be",
+      "sha256": "b159982a46025c7f78c74ba298aa68cf53d461f20fc95525bbee63433c21e3be",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2F98%2Fbb%2Fcollina-strada-x-converse-chuck-70-xxhi-black-product-5-98bb3cca.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=women\\position=footwear\\hbx_women_footwear_b159982a_20260618T060822.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=women/position=footwear/hbx_women_footwear_b159982a_20260618T060822.avif",
+      "first_seen_timestamp": "2026-06-18T06:08:22.132Z"
+    },
+    "c76894da6023b1ba51d2d130c5945fa3caf0fecd0cbd10f52592865469234703": {
+      "image_id": "c76894da6023b1ba51d2d130c5945fa3caf0fecd0cbd10f52592865469234703",
+      "sha256": "c76894da6023b1ba51d2d130c5945fa3caf0fecd0cbd10f52592865469234703",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2Fd1%2F4b%2Fid-pendant-silver-alternate-model-4-d14b21f6.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=women\\position=accessories\\hbx_women_accessories_c76894da_20260618T060839.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=women/position=accessories/hbx_women_accessories_c76894da_20260618T060839.avif",
+      "first_seen_timestamp": "2026-06-18T06:08:39.848Z"
+    },
+    "ecff513731a458ea4184bbfec03efdce6365c44617764a657c85a8cf819421c2": {
+      "image_id": "ecff513731a458ea4184bbfec03efdce6365c44617764a657c85a8cf819421c2",
+      "sha256": "ecff513731a458ea4184bbfec03efdce6365c44617764a657c85a8cf819421c2",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2F88%2Fda%2Fjapanese-tulip-raw-denim-jeans-raw-indigo-product-1-88da6b70.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=men\\position=upper_garment\\hbx_men_upper_garment_ecff5137_20260618T062057.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=men/position=upper_garment/hbx_men_upper_garment_ecff5137_20260618T062057.avif",
+      "first_seen_timestamp": "2026-06-18T06:20:57.748Z"
+    },
+    "bd4b7745a6f2b6a6eba409379fad05315aa58fdecb3e7510d7550c13f1ca168b": {
+      "image_id": "bd4b7745a6f2b6a6eba409379fad05315aa58fdecb3e7510d7550c13f1ca168b",
+      "sha256": "bd4b7745a6f2b6a6eba409379fad05315aa58fdecb3e7510d7550c13f1ca168b",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2Fd1%2F5f%2Fjapanese-tulip-raw-denim-jeans-raw-indigo-model-2-d15fde64.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=men\\position=upper_garment\\hbx_men_upper_garment_bd4b7745_20260618T062100.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=men/position=upper_garment/hbx_men_upper_garment_bd4b7745_20260618T062100.avif",
+      "first_seen_timestamp": "2026-06-18T06:21:00.625Z"
+    },
+    "84cbf4e95afd3dc1dca4c0690a68730652659f38fc878ef420e00673ac0a4851": {
+      "image_id": "84cbf4e95afd3dc1dca4c0690a68730652659f38fc878ef420e00673ac0a4851",
+      "sha256": "84cbf4e95afd3dc1dca4c0690a68730652659f38fc878ef420e00673ac0a4851",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2F6a%2F39%2Frepair-everyday-denim-jeans-black-product-1-6a399276.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=men\\position=upper_garment\\hbx_men_upper_garment_84cbf4e9_20260618T062102.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=men/position=upper_garment/hbx_men_upper_garment_84cbf4e9_20260618T062102.avif",
+      "first_seen_timestamp": "2026-06-18T06:21:02.987Z"
+    },
+    "678564cb9261448917de6713387ae982e34ee867f54496181a25c98ec5097808": {
+      "image_id": "678564cb9261448917de6713387ae982e34ee867f54496181a25c98ec5097808",
+      "sha256": "678564cb9261448917de6713387ae982e34ee867f54496181a25c98ec5097808",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2F42%2F10%2Frepair-everyday-denim-jeans-black-model-2-42102e27.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=men\\position=upper_garment\\hbx_men_upper_garment_678564cb_20260618T062104.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=men/position=upper_garment/hbx_men_upper_garment_678564cb_20260618T062104.avif",
+      "first_seen_timestamp": "2026-06-18T06:21:04.641Z"
+    },
+    "ef44e2a1f51603145c7700b4fe78dbe0d9d0a1c5eb2204397cd45afecbcfcce4": {
+      "image_id": "ef44e2a1f51603145c7700b4fe78dbe0d9d0a1c5eb2204397cd45afecbcfcce4",
+      "sha256": "ef44e2a1f51603145c7700b4fe78dbe0d9d0a1c5eb2204397cd45afecbcfcce4",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2F01%2Fc3%2Faged-racer-suede-leather-jacket-black-product-1-01c38448.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=men\\position=upper_garment\\hbx_men_upper_garment_ef44e2a1_20260618T062107.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=men/position=upper_garment/hbx_men_upper_garment_ef44e2a1_20260618T062107.avif",
+      "first_seen_timestamp": "2026-06-18T06:21:07.454Z"
+    },
+    "2626e6e4ab17db9e27de2dbdf515c5c6ce0413a6ed56318cfc0d009c4a7f64f4": {
+      "image_id": "2626e6e4ab17db9e27de2dbdf515c5c6ce0413a6ed56318cfc0d009c4a7f64f4",
+      "sha256": "2626e6e4ab17db9e27de2dbdf515c5c6ce0413a6ed56318cfc0d009c4a7f64f4",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2F1d%2F08%2Faged-racer-suede-leather-jacket-black-model-2-1d0854eb.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=men\\position=upper_garment\\hbx_men_upper_garment_2626e6e4_20260618T062109.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=men/position=upper_garment/hbx_men_upper_garment_2626e6e4_20260618T062109.avif",
+      "first_seen_timestamp": "2026-06-18T06:21:09.402Z"
+    },
+    "bb1b5b8f24aff2cacb5926707fbbf50fb0c7682e056049ad22af77e5f7b014f7": {
+      "image_id": "bb1b5b8f24aff2cacb5926707fbbf50fb0c7682e056049ad22af77e5f7b014f7",
+      "sha256": "bb1b5b8f24aff2cacb5926707fbbf50fb0c7682e056049ad22af77e5f7b014f7",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2Ffb%2F51%2Ftshirt-1-1-64258.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=men\\position=upper_garment\\hbx_men_upper_garment_bb1b5b8f_20260618T062111.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=men/position=upper_garment/hbx_men_upper_garment_bb1b5b8f_20260618T062111.avif",
+      "first_seen_timestamp": "2026-06-18T06:21:11.812Z"
+    },
+    "6e6a8250e055c58a1563b642cad70274b89529e2022dbe47232be56a2e57d676": {
+      "image_id": "6e6a8250e055c58a1563b642cad70274b89529e2022dbe47232be56a2e57d676",
+      "sha256": "6e6a8250e055c58a1563b642cad70274b89529e2022dbe47232be56a2e57d676",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2F77%2Fc8%2Ftshirt-1-3h-2d884.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=men\\position=upper_garment\\hbx_men_upper_garment_6e6a8250_20260618T062114.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=men/position=upper_garment/hbx_men_upper_garment_6e6a8250_20260618T062114.avif",
+      "first_seen_timestamp": "2026-06-18T06:21:14.764Z"
+    },
+    "014907e668cfabf1562df83985f7b30fd128f6e2a8c326555f065fc3e3d8df44": {
+      "image_id": "014907e668cfabf1562df83985f7b30fd128f6e2a8c326555f065fc3e3d8df44",
+      "sha256": "014907e668cfabf1562df83985f7b30fd128f6e2a8c326555f065fc3e3d8df44",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2F2e%2Fbb%2Fhoodie-1-1-f6fa5.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=men\\position=upper_garment\\hbx_men_upper_garment_014907e6_20260618T062117.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=men/position=upper_garment/hbx_men_upper_garment_014907e6_20260618T062117.avif",
+      "first_seen_timestamp": "2026-06-18T06:21:17.626Z"
+    },
+    "219d53f9a344b51b727aa7618cf323399521881aa8896afc0974492eca7ac354": {
+      "image_id": "219d53f9a344b51b727aa7618cf323399521881aa8896afc0974492eca7ac354",
+      "sha256": "219d53f9a344b51b727aa7618cf323399521881aa8896afc0974492eca7ac354",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2F96%2F0e%2Fbig-foot-2-lace-up-derby-black-product-1-960e42f7.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=men\\position=footwear\\hbx_men_footwear_219d53f9_20260618T062233.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=men/position=footwear/hbx_men_footwear_219d53f9_20260618T062233.avif",
+      "first_seen_timestamp": "2026-06-18T06:22:33.959Z"
+    },
+    "a8e79b1f0ffe7890be4fa64cb0e47208344515612297e7e9d95f1374c2fbee29": {
+      "image_id": "a8e79b1f0ffe7890be4fa64cb0e47208344515612297e7e9d95f1374c2fbee29",
+      "sha256": "a8e79b1f0ffe7890be4fa64cb0e47208344515612297e7e9d95f1374c2fbee29",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2Fb9%2Fb5%2Fbig-foot-2-lace-up-derby-black-model-4-b9b56480.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=men\\position=footwear\\hbx_men_footwear_a8e79b1f_20260618T062236.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=men/position=footwear/hbx_men_footwear_a8e79b1f_20260618T062236.avif",
+      "first_seen_timestamp": "2026-06-18T06:22:36.332Z"
+    },
+    "3c8d84db238f2c3706e55b8c66b527c18ba1234691e8b77795dbceda8f55573a": {
+      "image_id": "3c8d84db238f2c3706e55b8c66b527c18ba1234691e8b77795dbceda8f55573a",
+      "sha256": "3c8d84db238f2c3706e55b8c66b527c18ba1234691e8b77795dbceda8f55573a",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2Ff7%2F10%2Ffoot-document-envelope-derby-black-paper-product-1-f710a8ee.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=men\\position=footwear\\hbx_men_footwear_3c8d84db_20260618T062239.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=men/position=footwear/hbx_men_footwear_3c8d84db_20260618T062239.avif",
+      "first_seen_timestamp": "2026-06-18T06:22:39.179Z"
+    },
+    "bf596da5a84b1095c82998467ecf622a38bd1beb06e24275b3c76417b9d35c10": {
+      "image_id": "bf596da5a84b1095c82998467ecf622a38bd1beb06e24275b3c76417b9d35c10",
+      "sha256": "bf596da5a84b1095c82998467ecf622a38bd1beb06e24275b3c76417b9d35c10",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2Ff4%2F4f%2Ffoot-document-envelope-derby-black-paper-model-4-f44f7f92.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=men\\position=footwear\\hbx_men_footwear_bf596da5_20260618T062241.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=men/position=footwear/hbx_men_footwear_bf596da5_20260618T062241.avif",
+      "first_seen_timestamp": "2026-06-18T06:22:41.411Z"
+    },
+    "1013ee3996ccf5761a7b92c4a5f806e5c8ceb620e86b7575f0d6b0e889212ce2": {
+      "image_id": "1013ee3996ccf5761a7b92c4a5f806e5c8ceb620e86b7575f0d6b0e889212ce2",
+      "sha256": "1013ee3996ccf5761a7b92c4a5f806e5c8ceb620e86b7575f0d6b0e889212ce2",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2F00%2F18%2Ffoot-curved-wingtip-derby-black-raw-leather-sole-product-1-00182d0a.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=men\\position=footwear\\hbx_men_footwear_1013ee39_20260618T062243.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=men/position=footwear/hbx_men_footwear_1013ee39_20260618T062243.avif",
+      "first_seen_timestamp": "2026-06-18T06:22:43.883Z"
+    },
+    "ed3b90438438e33950e640eff622a42c75f0f09e4eb1a223e401d6b482fcf8cc": {
+      "image_id": "ed3b90438438e33950e640eff622a42c75f0f09e4eb1a223e401d6b482fcf8cc",
+      "sha256": "ed3b90438438e33950e640eff622a42c75f0f09e4eb1a223e401d6b482fcf8cc",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2Fb9%2F31%2Ffoot-curved-wingtip-derby-black-raw-leather-sole-model-4-b93152bf.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=men\\position=footwear\\hbx_men_footwear_ed3b9043_20260618T062246.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=men/position=footwear/hbx_men_footwear_ed3b9043_20260618T062246.avif",
+      "first_seen_timestamp": "2026-06-18T06:22:46.348Z"
+    },
+    "9aa143ad07b6802e70f4344db497af78ad23a97658c4fa2c6e9d8b2444447fa2": {
+      "image_id": "9aa143ad07b6802e70f4344db497af78ad23a97658c4fa2c6e9d8b2444447fa2",
+      "sha256": "9aa143ad07b6802e70f4344db497af78ad23a97658c4fa2c6e9d8b2444447fa2",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2F82%2F90%2Fbig-foot-symmetrical-derby-black-product-1-82907599.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=men\\position=footwear\\hbx_men_footwear_9aa143ad_20260618T062248.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=men/position=footwear/hbx_men_footwear_9aa143ad_20260618T062248.avif",
+      "first_seen_timestamp": "2026-06-18T06:22:48.606Z"
+    },
+    "35995ace7c99a526be19ec56ad57aa0a5ed7cf3f55cf695cdf6b09ffa4e2867b": {
+      "image_id": "35995ace7c99a526be19ec56ad57aa0a5ed7cf3f55cf695cdf6b09ffa4e2867b",
+      "sha256": "35995ace7c99a526be19ec56ad57aa0a5ed7cf3f55cf695cdf6b09ffa4e2867b",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2F8a%2Fe5%2Fbig-foot-symmetrical-derby-black-model-4-8ae5f960.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=men\\position=footwear\\hbx_men_footwear_35995ace_20260618T062251.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=men/position=footwear/hbx_men_footwear_35995ace_20260618T062251.avif",
+      "first_seen_timestamp": "2026-06-18T06:22:51.314Z"
+    },
+    "dfae10ce594502a539ccf20ec9bd7a7cb7ffcf4e62279c97ed0838dc1e3f2811": {
+      "image_id": "dfae10ce594502a539ccf20ec9bd7a7cb7ffcf4e62279c97ed0838dc1e3f2811",
+      "sha256": "dfae10ce594502a539ccf20ec9bd7a7cb7ffcf4e62279c97ed0838dc1e3f2811",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2F54%2F9b%2F5030-black-silver-metallic-product-1-549b1ba4.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=men\\position=footwear\\hbx_men_footwear_dfae10ce_20260618T062253.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=men/position=footwear/hbx_men_footwear_dfae10ce_20260618T062253.avif",
+      "first_seen_timestamp": "2026-06-18T06:22:53.249Z"
+    },
+    "fe53ecc48bccfa0a28d160ff1efbfedb233a9b0314411fc54d2eb0f6574a8a7b": {
+      "image_id": "fe53ecc48bccfa0a28d160ff1efbfedb233a9b0314411fc54d2eb0f6574a8a7b",
+      "sha256": "fe53ecc48bccfa0a28d160ff1efbfedb233a9b0314411fc54d2eb0f6574a8a7b",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2F90%2F30%2Fcalifornia-emblem-soft-ringer-tee-white-ruby-alternate-product-1-90305eaa.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=women\\position=upper_garment\\hbx_women_upper_garment_fe53ecc4_20260618T062323.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=women/position=upper_garment/hbx_women_upper_garment_fe53ecc4_20260618T062323.avif",
+      "first_seen_timestamp": "2026-06-18T06:23:23.743Z"
+    },
+    "44ce9522e89f60923fe06cd505cc9e01742d33e78116b4d846b0866a6b2c86b4": {
+      "image_id": "44ce9522e89f60923fe06cd505cc9e01742d33e78116b4d846b0866a6b2c86b4",
+      "sha256": "44ce9522e89f60923fe06cd505cc9e01742d33e78116b4d846b0866a6b2c86b4",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2F00%2Ffa%2Fcalifornia-emblem-soft-ringer-tee-white-ruby-alternate-model-2-00fa9c61.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=women\\position=upper_garment\\hbx_women_upper_garment_44ce9522_20260618T062325.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=women/position=upper_garment/hbx_women_upper_garment_44ce9522_20260618T062325.avif",
+      "first_seen_timestamp": "2026-06-18T06:23:25.750Z"
+    },
+    "dbba4dde99d8b0fd5e40f782325ab74942557fe41541cae84699b778e659de5e": {
+      "image_id": "dbba4dde99d8b0fd5e40f782325ab74942557fe41541cae84699b778e659de5e",
+      "sha256": "dbba4dde99d8b0fd5e40f782325ab74942557fe41541cae84699b778e659de5e",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2Fc6%2F5f%2Fmodern-disco-short-ruby-alternate-product-1-c65f44dc.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=women\\position=upper_garment\\hbx_women_upper_garment_dbba4dde_20260618T062327.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=women/position=upper_garment/hbx_women_upper_garment_dbba4dde_20260618T062327.avif",
+      "first_seen_timestamp": "2026-06-18T06:23:27.818Z"
+    },
+    "14316fae37f617c820e106048eb7bce0a435570e826d8110ad51a01ec5050854": {
+      "image_id": "14316fae37f617c820e106048eb7bce0a435570e826d8110ad51a01ec5050854",
+      "sha256": "14316fae37f617c820e106048eb7bce0a435570e826d8110ad51a01ec5050854",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2F7f%2Fb8%2Fmodern-disco-short-ruby-alternate-model-2-7fb89ba5.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=women\\position=upper_garment\\hbx_women_upper_garment_14316fae_20260618T062331.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=women/position=upper_garment/hbx_women_upper_garment_14316fae_20260618T062331.avif",
+      "first_seen_timestamp": "2026-06-18T06:23:31.136Z"
+    },
+    "73fc8f904decf12a14bf557a9db94e31ec5ee42d7fbd9c732256eb8603ca37ad": {
+      "image_id": "73fc8f904decf12a14bf557a9db94e31ec5ee42d7fbd9c732256eb8603ca37ad",
+      "sha256": "73fc8f904decf12a14bf557a9db94e31ec5ee42d7fbd9c732256eb8603ca37ad",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2Fa0%2F50%2Fadidas-x-coca-cola-3-stripes-tee-core-white-alternate-product-1-a0501aaf.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=women\\position=upper_garment\\hbx_women_upper_garment_73fc8f90_20260618T062333.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=women/position=upper_garment/hbx_women_upper_garment_73fc8f90_20260618T062333.avif",
+      "first_seen_timestamp": "2026-06-18T06:23:33.080Z"
+    },
+    "545f804c14910d082a3c7946031a7efb3ba2d4bf6cc1cbbb514d8a95b8cb2371": {
+      "image_id": "545f804c14910d082a3c7946031a7efb3ba2d4bf6cc1cbbb514d8a95b8cb2371",
+      "sha256": "545f804c14910d082a3c7946031a7efb3ba2d4bf6cc1cbbb514d8a95b8cb2371",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2Fe6%2F9b%2Fadidas-x-coca-cola-3-stripes-tee-core-white-alternate-model-2-e69be4e3.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=women\\position=upper_garment\\hbx_women_upper_garment_545f804c_20260618T062334.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=women/position=upper_garment/hbx_women_upper_garment_545f804c_20260618T062334.avif",
+      "first_seen_timestamp": "2026-06-18T06:23:34.883Z"
+    },
+    "c668e600b6a3ea3fe0ad7ee8b579f235efa6b8b14d9fed704e0970f43aa9b4bf": {
+      "image_id": "c668e600b6a3ea3fe0ad7ee8b579f235efa6b8b14d9fed704e0970f43aa9b4bf",
+      "sha256": "c668e600b6a3ea3fe0ad7ee8b579f235efa6b8b14d9fed704e0970f43aa9b4bf",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2F15%2Fc8%2Fadidas-x-coca-cola-3-stripes-tee-vivid-red-alternate-product-1-15c8f10b.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=women\\position=upper_garment\\hbx_women_upper_garment_c668e600_20260618T062338.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=women/position=upper_garment/hbx_women_upper_garment_c668e600_20260618T062338.avif",
+      "first_seen_timestamp": "2026-06-18T06:23:38.249Z"
+    },
+    "07f12334bb1ec3d298fef9c16d06138dc4d0b28b7b348905b2c87e3c3d83f8d3": {
+      "image_id": "07f12334bb1ec3d298fef9c16d06138dc4d0b28b7b348905b2c87e3c3d83f8d3",
+      "sha256": "07f12334bb1ec3d298fef9c16d06138dc4d0b28b7b348905b2c87e3c3d83f8d3",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2F40%2F27%2Fadidas-x-coca-cola-3-stripes-tee-vivid-red-alternate-model-2-4027d705.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=women\\position=upper_garment\\hbx_women_upper_garment_07f12334_20260618T062340.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=women/position=upper_garment/hbx_women_upper_garment_07f12334_20260618T062340.avif",
+      "first_seen_timestamp": "2026-06-18T06:23:40.283Z"
+    },
+    "326679946dd80f016ed4c4e9262211caaf2bb8465093e56ae0293703a9a3ac79": {
+      "image_id": "326679946dd80f016ed4c4e9262211caaf2bb8465093e56ae0293703a9a3ac79",
+      "sha256": "326679946dd80f016ed4c4e9262211caaf2bb8465093e56ae0293703a9a3ac79",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2Fe7%2F25%2Fadidas-x-coca-cola-cropped-jersey-core-white-alternate-product-1-e725d634.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=women\\position=upper_garment\\hbx_women_upper_garment_32667994_20260618T062343.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=women/position=upper_garment/hbx_women_upper_garment_32667994_20260618T062343.avif",
+      "first_seen_timestamp": "2026-06-18T06:23:43.403Z"
+    },
+    "8631eca40bcc5e730077b0fb5a5f451a98cf2075e5da287658a83bb5a9dca2fb": {
+      "image_id": "8631eca40bcc5e730077b0fb5a5f451a98cf2075e5da287658a83bb5a9dca2fb",
+      "sha256": "8631eca40bcc5e730077b0fb5a5f451a98cf2075e5da287658a83bb5a9dca2fb",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2Fc2%2Fe7%2Fadidas-pixar-toy-story-samba-jane-shoes-off-white-core-black-gum-product-1-c2e7b12d.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=women\\position=footwear\\hbx_women_footwear_8631eca4_20260618T062455.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=women/position=footwear/hbx_women_footwear_8631eca4_20260618T062455.avif",
+      "first_seen_timestamp": "2026-06-18T06:24:55.365Z"
+    },
+    "cb0b26a08072f206c8af1284c6bb6e75a77721240a530445ee476948115d23d9": {
+      "image_id": "cb0b26a08072f206c8af1284c6bb6e75a77721240a530445ee476948115d23d9",
+      "sha256": "cb0b26a08072f206c8af1284c6bb6e75a77721240a530445ee476948115d23d9",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2Fa9%2F3c%2Fadidas-pixar-toy-story-samba-jane-shoes-off-white-core-black-gum-model-4-a93c8971.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=women\\position=footwear\\hbx_women_footwear_cb0b26a0_20260618T062457.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=women/position=footwear/hbx_women_footwear_cb0b26a0_20260618T062457.avif",
+      "first_seen_timestamp": "2026-06-18T06:24:57.466Z"
+    },
+    "cbf9d53db61371584402a14400aafda08c9b1328b3ac3f4417c87dbdb245d11c": {
+      "image_id": "cbf9d53db61371584402a14400aafda08c9b1328b3ac3f4417c87dbdb245d11c",
+      "sha256": "cbf9d53db61371584402a14400aafda08c9b1328b3ac3f4417c87dbdb245d11c",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2Ff8%2Fba%2F204l-sea-salt-red-rock-product-1-f8ba3656.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=women\\position=footwear\\hbx_women_footwear_cbf9d53d_20260618T062505.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=women/position=footwear/hbx_women_footwear_cbf9d53d_20260618T062505.avif",
+      "first_seen_timestamp": "2026-06-18T06:25:05.226Z"
+    },
+    "387dc758dd721ada87cc1aaeec24ff8a216ed2a7b46ca22137575643f09a8d03": {
+      "image_id": "387dc758dd721ada87cc1aaeec24ff8a216ed2a7b46ca22137575643f09a8d03",
+      "sha256": "387dc758dd721ada87cc1aaeec24ff8a216ed2a7b46ca22137575643f09a8d03",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2F2a%2Ff7%2F204l-sea-salt-red-rock-model-4-2af7ef17.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=women\\position=footwear\\hbx_women_footwear_387dc758_20260618T062508.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=women/position=footwear/hbx_women_footwear_387dc758_20260618T062508.avif",
+      "first_seen_timestamp": "2026-06-18T06:25:08.278Z"
+    },
+    "44eb42b6edbd9602f71a9b3a99ecc92e359157b6ebb880dcb60a1d91fb96cfba": {
+      "image_id": "44eb42b6edbd9602f71a9b3a99ecc92e359157b6ebb880dcb60a1d91fb96cfba",
+      "sha256": "44eb42b6edbd9602f71a9b3a99ecc92e359157b6ebb880dcb60a1d91fb96cfba",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2F9d%2F31%2F204l-cortad-stone-pink-w-product-1-9d3151ca.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=women\\position=footwear\\hbx_women_footwear_44eb42b6_20260618T062510.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=women/position=footwear/hbx_women_footwear_44eb42b6_20260618T062510.avif",
+      "first_seen_timestamp": "2026-06-18T06:25:10.864Z"
+    },
+    "9e16e8df4e9568be222d92187a7bef181593a94e687bbf454cba1caba7edb813": {
+      "image_id": "9e16e8df4e9568be222d92187a7bef181593a94e687bbf454cba1caba7edb813",
+      "sha256": "9e16e8df4e9568be222d92187a7bef181593a94e687bbf454cba1caba7edb813",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2F5e%2F54%2F204l-cortad-stone-pink-w-model-4-5e5429ea.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=women\\position=footwear\\hbx_women_footwear_9e16e8df_20260618T062514.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=women/position=footwear/hbx_women_footwear_9e16e8df_20260618T062514.avif",
+      "first_seen_timestamp": "2026-06-18T06:25:14.179Z"
+    },
+    "7f87c70ec15525486d3414a65ce69b97025d9aa728e8801b11601d840440ad9c": {
+      "image_id": "7f87c70ec15525486d3414a65ce69b97025d9aa728e8801b11601d840440ad9c",
+      "sha256": "7f87c70ec15525486d3414a65ce69b97025d9aa728e8801b11601d840440ad9c",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2F88%2F02%2Fmt10t-raincloud-concrete-w-product-1-88021915.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=women\\position=footwear\\hbx_women_footwear_7f87c70e_20260618T062515.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=women/position=footwear/hbx_women_footwear_7f87c70e_20260618T062515.avif",
+      "first_seen_timestamp": "2026-06-18T06:25:15.638Z"
+    },
+    "8cb92cfd30f1b16bb870f85e5824137bedd5b74c258642b93e1064b8ff68d365": {
+      "image_id": "8cb92cfd30f1b16bb870f85e5824137bedd5b74c258642b93e1064b8ff68d365",
+      "sha256": "8cb92cfd30f1b16bb870f85e5824137bedd5b74c258642b93e1064b8ff68d365",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2F02%2F08%2Fmt10t-raincloud-concrete-w-model-4-0208c728.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=women\\position=footwear\\hbx_women_footwear_8cb92cfd_20260618T062517.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=women/position=footwear/hbx_women_footwear_8cb92cfd_20260618T062517.avif",
+      "first_seen_timestamp": "2026-06-18T06:25:17.438Z"
+    },
+    "7cc7406016a21eccd6698cd77ad7138c34d6f9a0cf6b4da136787ca66c0e3ae5": {
+      "image_id": "7cc7406016a21eccd6698cd77ad7138c34d6f9a0cf6b4da136787ca66c0e3ae5",
+      "sha256": "7cc7406016a21eccd6698cd77ad7138c34d6f9a0cf6b4da136787ca66c0e3ae5",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2F45%2Fc3%2F958708-1-c0094.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=women\\position=footwear\\hbx_women_footwear_7cc74060_20260618T062520.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=women/position=footwear/hbx_women_footwear_7cc74060_20260618T062520.avif",
+      "first_seen_timestamp": "2026-06-18T06:25:20.153Z"
+    },
+    "fb7c3b8313c4e0bf1aef1c13fdaa3f6a4694dc49c57f5cd70ef2e31ae72517a0": {
+      "image_id": "fb7c3b8313c4e0bf1aef1c13fdaa3f6a4694dc49c57f5cd70ef2e31ae72517a0",
+      "sha256": "fb7c3b8313c4e0bf1aef1c13fdaa3f6a4694dc49c57f5cd70ef2e31ae72517a0",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/adidas-originals-floral-embroidered-oversized-t-shirt-in-maroon/210173217-2?%24n_320w%24=",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=women\\position=upper_garment\\asos_women_upper_garment_fb7c3b83_20260618T062706.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=women/position=upper_garment/asos_women_upper_garment_fb7c3b83_20260618T062706.avif",
+      "first_seen_timestamp": "2026-06-18T06:27:06.752Z"
+    },
+    "593792b06b92b44c4717bd2e25588bee897b470bcd966d85cd7ed618e2ba2782": {
+      "image_id": "593792b06b92b44c4717bd2e25588bee897b470bcd966d85cd7ed618e2ba2782",
+      "sha256": "593792b06b92b44c4717bd2e25588bee897b470bcd966d85cd7ed618e2ba2782",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/hollister-ruffle-front-short-sleeve-shirt-in-navy/211152943-1-navy?%24n_320w%24=",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=women\\position=upper_garment\\asos_women_upper_garment_593792b0_20260618T062718.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=women/position=upper_garment/asos_women_upper_garment_593792b0_20260618T062718.avif",
+      "first_seen_timestamp": "2026-06-18T06:27:18.262Z"
+    },
+    "e591f187d10bdb717a07983294dd150f607334cbf20a5164ef1518f8e909334d": {
+      "image_id": "e591f187d10bdb717a07983294dd150f607334cbf20a5164ef1518f8e909334d",
+      "sha256": "e591f187d10bdb717a07983294dd150f607334cbf20a5164ef1518f8e909334d",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/hollister-ruffle-front-short-sleeve-shirt-in-navy/211152943-2?%24n_320w%24=",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=women\\position=upper_garment\\asos_women_upper_garment_e591f187_20260618T062730.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=women/position=upper_garment/asos_women_upper_garment_e591f187_20260618T062730.avif",
+      "first_seen_timestamp": "2026-06-18T06:27:30.997Z"
+    },
+    "d13788517c813a6f1a17e804ea7952e31a182d70cb15a76835cea8e0c700774c": {
+      "image_id": "d13788517c813a6f1a17e804ea7952e31a182d70cb15a76835cea8e0c700774c",
+      "sha256": "d13788517c813a6f1a17e804ea7952e31a182d70cb15a76835cea8e0c700774c",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/topshop-sheer-cape-detail-top-in-mocha/210371107-1-mocha?%24n_320w%24=",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=women\\position=upper_garment\\asos_women_upper_garment_d1378851_20260618T062744.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=women/position=upper_garment/asos_women_upper_garment_d1378851_20260618T062744.avif",
+      "first_seen_timestamp": "2026-06-18T06:27:44.263Z"
+    },
+    "1559ed29867bc73c6bc319317855c13477b1d79763b9fc0ec7e35585e8e9b7fa": {
+      "image_id": "1559ed29867bc73c6bc319317855c13477b1d79763b9fc0ec7e35585e8e9b7fa",
+      "sha256": "1559ed29867bc73c6bc319317855c13477b1d79763b9fc0ec7e35585e8e9b7fa",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/topshop-sheer-cape-detail-top-in-mocha/210371107-2?%24n_320w%24=",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=women\\position=upper_garment\\asos_women_upper_garment_1559ed29_20260618T062758.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=women/position=upper_garment/asos_women_upper_garment_1559ed29_20260618T062758.avif",
+      "first_seen_timestamp": "2026-06-18T06:27:58.510Z"
+    },
+    "a877983916cd768837d129ecf87c0b80c734d03bb20b0009e1cdfbb4b8041d66": {
+      "image_id": "a877983916cd768837d129ecf87c0b80c734d03bb20b0009e1cdfbb4b8041d66",
+      "sha256": "a877983916cd768837d129ecf87c0b80c734d03bb20b0009e1cdfbb4b8041d66",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/new-look-beaded-long-sleeve-shirt-in-mid-blue/210421687-1-midblue?%24n_320w%24=",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=women\\position=upper_garment\\asos_women_upper_garment_a8779839_20260618T062813.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=women/position=upper_garment/asos_women_upper_garment_a8779839_20260618T062813.avif",
+      "first_seen_timestamp": "2026-06-18T06:28:13.795Z"
+    },
+    "2a9fb7cc45be0e8d738a890881eb6b0e9c6eb4bf534960ef161b234179841669": {
+      "image_id": "2a9fb7cc45be0e8d738a890881eb6b0e9c6eb4bf534960ef161b234179841669",
+      "sha256": "2a9fb7cc45be0e8d738a890881eb6b0e9c6eb4bf534960ef161b234179841669",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/new-look-beaded-long-sleeve-shirt-in-mid-blue/210421687-2?%24n_320w%24=",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=women\\position=upper_garment\\asos_women_upper_garment_2a9fb7cc_20260618T062828.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=women/position=upper_garment/asos_women_upper_garment_2a9fb7cc_20260618T062828.avif",
+      "first_seen_timestamp": "2026-06-18T06:28:28.024Z"
+    },
+    "1d620088a0e1dfe7cb4a4660113adb8ec170ea764a688cd2a2764d68bd1a3087": {
+      "image_id": "1d620088a0e1dfe7cb4a4660113adb8ec170ea764a688cd2a2764d68bd1a3087",
+      "sha256": "1d620088a0e1dfe7cb4a4660113adb8ec170ea764a688cd2a2764d68bd1a3087",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/hollister-ruffle-front-short-sleeve-shirt-in-brown/211020086-1-brown?%24n_320w%24=",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=women\\position=upper_garment\\asos_women_upper_garment_1d620088_20260618T062840.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=women/position=upper_garment/asos_women_upper_garment_1d620088_20260618T062840.avif",
+      "first_seen_timestamp": "2026-06-18T06:28:40.864Z"
+    },
+    "118cc8497a94d031fe91865045e79711a4d740c05d603b2d88e27d739d6315fb": {
+      "image_id": "118cc8497a94d031fe91865045e79711a4d740c05d603b2d88e27d739d6315fb",
+      "sha256": "118cc8497a94d031fe91865045e79711a4d740c05d603b2d88e27d739d6315fb",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/hollister-ruffle-front-short-sleeve-shirt-in-brown/211020086-2?%24n_320w%24=",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=women\\position=upper_garment\\asos_women_upper_garment_118cc849_20260618T062853.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=women/position=upper_garment/asos_women_upper_garment_118cc849_20260618T062853.avif",
+      "first_seen_timestamp": "2026-06-18T06:28:53.663Z"
+    },
+    "d2868ebfd2343cc600982f3bd5b783feda10fb8d6f57178260d8cb96a6be315e": {
+      "image_id": "d2868ebfd2343cc600982f3bd5b783feda10fb8d6f57178260d8cb96a6be315e",
+      "sha256": "d2868ebfd2343cc600982f3bd5b783feda10fb8d6f57178260d8cb96a6be315e",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/adidas-originals-wide-leg-satin-track-pants-in-dark-brown-snake/210173273-2?%24n_320w%24=",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=women\\position=lower_garment\\asos_women_lower_garment_d2868ebf_20260618T062925.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=women/position=lower_garment/asos_women_lower_garment_d2868ebf_20260618T062925.avif",
+      "first_seen_timestamp": "2026-06-18T06:29:25.177Z"
+    },
+    "52a0106736a56df414736e08426ec922e00a3d6dbf02978ee083ce574187c54a": {
+      "image_id": "52a0106736a56df414736e08426ec922e00a3d6dbf02978ee083ce574187c54a",
+      "sha256": "52a0106736a56df414736e08426ec922e00a3d6dbf02978ee083ce574187c54a",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/adidas-originals-crochet-track-pants-in-brown/209482412-1-brown?%24n_320w%24=",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=women\\position=lower_garment\\asos_women_lower_garment_52a01067_20260618T062936.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=women/position=lower_garment/asos_women_lower_garment_52a01067_20260618T062936.avif",
+      "first_seen_timestamp": "2026-06-18T06:29:36.131Z"
+    },
+    "1e40cb465f1732f6f72e95f480055f65e63235a40b23bb76ad513f59a2399533": {
+      "image_id": "1e40cb465f1732f6f72e95f480055f65e63235a40b23bb76ad513f59a2399533",
+      "sha256": "1e40cb465f1732f6f72e95f480055f65e63235a40b23bb76ad513f59a2399533",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/adidas-originals-crochet-track-pants-in-brown/209482412-2?%24n_320w%24=",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=women\\position=lower_garment\\asos_women_lower_garment_1e40cb46_20260618T062945.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=women/position=lower_garment/asos_women_lower_garment_1e40cb46_20260618T062945.avif",
+      "first_seen_timestamp": "2026-06-18T06:29:45.553Z"
+    },
+    "d085c22a5b6feaf18ce0acaa2def8b097206575c6399665bfa717c738057d5fe": {
+      "image_id": "d085c22a5b6feaf18ce0acaa2def8b097206575c6399665bfa717c738057d5fe",
+      "sha256": "d085c22a5b6feaf18ce0acaa2def8b097206575c6399665bfa717c738057d5fe",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/adidas-originals-wide-leg-satin-joggers-in-brown/207980850-1-auburncreamwhite?%24n_320w%24=",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=women\\position=lower_garment\\asos_women_lower_garment_d085c22a_20260618T062959.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=women/position=lower_garment/asos_women_lower_garment_d085c22a_20260618T062959.avif",
+      "first_seen_timestamp": "2026-06-18T06:29:59.896Z"
+    },
+    "c0fc5a6f1e18294b6cd8759740a8c53c0d8ef65e0a09a600b7cc2d70ca6f335b": {
+      "image_id": "c0fc5a6f1e18294b6cd8759740a8c53c0d8ef65e0a09a600b7cc2d70ca6f335b",
+      "sha256": "c0fc5a6f1e18294b6cd8759740a8c53c0d8ef65e0a09a600b7cc2d70ca6f335b",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/adidas-originals-wide-leg-satin-joggers-in-brown/207980850-2?%24n_320w%24=",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=women\\position=lower_garment\\asos_women_lower_garment_c0fc5a6f_20260618T063011.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=women/position=lower_garment/asos_women_lower_garment_c0fc5a6f_20260618T063011.avif",
+      "first_seen_timestamp": "2026-06-18T06:30:11.711Z"
+    },
+    "cee4ed74652625f25ddd257d7d83fee0335c7f55f97e506b986e3e7d92e14f04": {
+      "image_id": "cee4ed74652625f25ddd257d7d83fee0335c7f55f97e506b986e3e7d92e14f04",
+      "sha256": "cee4ed74652625f25ddd257d7d83fee0335c7f55f97e506b986e3e7d92e14f04",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/adidas-originals-wide-leg-satin-track-pants-in-light-brown-snake/210173290-1-beige?%24n_320w%24=",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=women\\position=lower_garment\\asos_women_lower_garment_cee4ed74_20260618T063024.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=women/position=lower_garment/asos_women_lower_garment_cee4ed74_20260618T063024.avif",
+      "first_seen_timestamp": "2026-06-18T06:30:24.677Z"
+    },
+    "af933c5acf929ccf3fb8a1e726bf86f9468eb3c59ff6d913f75caf63d7ca3dc9": {
+      "image_id": "af933c5acf929ccf3fb8a1e726bf86f9468eb3c59ff6d913f75caf63d7ca3dc9",
+      "sha256": "af933c5acf929ccf3fb8a1e726bf86f9468eb3c59ff6d913f75caf63d7ca3dc9",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/adidas-originals-wide-leg-satin-track-pants-in-light-brown-snake/210173290-2?%24n_320w%24=",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=women\\position=lower_garment\\asos_women_lower_garment_af933c5a_20260618T063036.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=women/position=lower_garment/asos_women_lower_garment_af933c5a_20260618T063036.avif",
+      "first_seen_timestamp": "2026-06-18T06:30:36.002Z"
+    },
+    "e18f2d53b59ff5bfbd05afc319bd949053ea9a366ca4b6dbf327c776b754c0cd": {
+      "image_id": "e18f2d53b59ff5bfbd05afc319bd949053ea9a366ca4b6dbf327c776b754c0cd",
+      "sha256": "e18f2d53b59ff5bfbd05afc319bd949053ea9a366ca4b6dbf327c776b754c0cd",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/topshop-jersey-capri-leggings-in-black/211232208-1-black?%24n_320w%24=",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=women\\position=lower_garment\\asos_women_lower_garment_e18f2d53_20260618T063047.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=women/position=lower_garment/asos_women_lower_garment_e18f2d53_20260618T063047.avif",
+      "first_seen_timestamp": "2026-06-18T06:30:47.820Z"
+    },
+    "8adbfbc6129227553bb2fbb0a5aba5dba3cedbd60d8483431fa29128fba32e8e": {
+      "image_id": "8adbfbc6129227553bb2fbb0a5aba5dba3cedbd60d8483431fa29128fba32e8e",
+      "sha256": "8adbfbc6129227553bb2fbb0a5aba5dba3cedbd60d8483431fa29128fba32e8e",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/topshop-jersey-capri-leggings-in-black/211232208-2?%24n_320w%24=",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=women\\position=lower_garment\\asos_women_lower_garment_8adbfbc6_20260618T063100.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=women/position=lower_garment/asos_women_lower_garment_8adbfbc6_20260618T063100.avif",
+      "first_seen_timestamp": "2026-06-18T06:31:00.133Z"
+    },
+    "c396f7d153a5f8858fd8c0531be88cc1e32e57b52e42d3ad44c6350ae831b22c": {
+      "image_id": "c396f7d153a5f8858fd8c0531be88cc1e32e57b52e42d3ad44c6350ae831b22c",
+      "sha256": "c396f7d153a5f8858fd8c0531be88cc1e32e57b52e42d3ad44c6350ae831b22c",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/adidas-originals-samba-trainers-in-deer-print/210255336-2?%24n_320w%24=",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=women\\position=footwear\\asos_women_footwear_c396f7d1_20260618T063132.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=women/position=footwear/asos_women_footwear_c396f7d1_20260618T063132.avif",
+      "first_seen_timestamp": "2026-06-18T06:31:32.943Z"
+    },
+    "e9db9c0e8cd6cba9a7a574c1f00359c9c61c7934d87d7f78aa4de439cd426dc5": {
+      "image_id": "e9db9c0e8cd6cba9a7a574c1f00359c9c61c7934d87d7f78aa4de439cd426dc5",
+      "sha256": "e9db9c0e8cd6cba9a7a574c1f00359c9c61c7934d87d7f78aa4de439cd426dc5",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/adidas-originals-tokyo-trainers-in-brown-with-white-stitching/209138242-1-brown?%24n_320w%24=",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=women\\position=footwear\\asos_women_footwear_e9db9c0e_20260618T063145.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=women/position=footwear/asos_women_footwear_e9db9c0e_20260618T063145.avif",
+      "first_seen_timestamp": "2026-06-18T06:31:45.070Z"
+    },
+    "9bad0250f8b5eb46d5396663f7a58e71ec5e13bd7a866fde422e2aa75a3472ef": {
+      "image_id": "9bad0250f8b5eb46d5396663f7a58e71ec5e13bd7a866fde422e2aa75a3472ef",
+      "sha256": "9bad0250f8b5eb46d5396663f7a58e71ec5e13bd7a866fde422e2aa75a3472ef",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/adidas-originals-tokyo-trainers-in-brown-with-white-stitching/209138242-2?%24n_320w%24=",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=women\\position=footwear\\asos_women_footwear_9bad0250_20260618T063157.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=women/position=footwear/asos_women_footwear_9bad0250_20260618T063157.avif",
+      "first_seen_timestamp": "2026-06-18T06:31:57.884Z"
+    },
+    "cb42a67702332ab2f22399c52a3fd2ad77bfcb4fd1ea7e668244355651ee4133": {
+      "image_id": "cb42a67702332ab2f22399c52a3fd2ad77bfcb4fd1ea7e668244355651ee4133",
+      "sha256": "cb42a67702332ab2f22399c52a3fd2ad77bfcb4fd1ea7e668244355651ee4133",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/new-balance-530-unisex-trainers-in-off-white-and-beige/204936689-1-offwhite?%24n_320w%24=",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=women\\position=footwear\\asos_women_footwear_cb42a677_20260618T063210.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=women/position=footwear/asos_women_footwear_cb42a677_20260618T063210.avif",
+      "first_seen_timestamp": "2026-06-18T06:32:10.923Z"
+    },
+    "a501463bc57b3058b4686744c0ebb4cba6fdd741ee990d7e5e6c4c9a3c2e70a4": {
+      "image_id": "a501463bc57b3058b4686744c0ebb4cba6fdd741ee990d7e5e6c4c9a3c2e70a4",
+      "sha256": "a501463bc57b3058b4686744c0ebb4cba6fdd741ee990d7e5e6c4c9a3c2e70a4",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/new-balance-530-unisex-trainers-in-off-white-and-beige/204936689-2?%24n_320w%24=",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=women\\position=footwear\\asos_women_footwear_a501463b_20260618T063225.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=women/position=footwear/asos_women_footwear_a501463b_20260618T063225.avif",
+      "first_seen_timestamp": "2026-06-18T06:32:25.948Z"
+    },
+    "a514d0ee3be5aaf16e545617b97de9d7f45a5aa840d1d1215ae7385ad4dc701d": {
+      "image_id": "a514d0ee3be5aaf16e545617b97de9d7f45a5aa840d1d1215ae7385ad4dc701d",
+      "sha256": "a514d0ee3be5aaf16e545617b97de9d7f45a5aa840d1d1215ae7385ad4dc701d",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/asics-gel-nimbus-28-sunny-sizzle-running-trainers-in-sky-blue-and-peach/209837065-1-lightblue?%24n_320w%24=",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=women\\position=footwear\\asos_women_footwear_a514d0ee_20260618T063241.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=women/position=footwear/asos_women_footwear_a514d0ee_20260618T063241.avif",
+      "first_seen_timestamp": "2026-06-18T06:32:41.315Z"
+    },
+    "7a524d0d04bff86d7726e502ee85a94f86259a0a5a00db36a7fcd6afd86b2222": {
+      "image_id": "7a524d0d04bff86d7726e502ee85a94f86259a0a5a00db36a7fcd6afd86b2222",
+      "sha256": "7a524d0d04bff86d7726e502ee85a94f86259a0a5a00db36a7fcd6afd86b2222",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/asics-gel-nimbus-28-sunny-sizzle-running-trainers-in-sky-blue-and-peach/209837065-2?%24n_320w%24=",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=women\\position=footwear\\asos_women_footwear_7a524d0d_20260618T063254.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=women/position=footwear/asos_women_footwear_7a524d0d_20260618T063254.avif",
+      "first_seen_timestamp": "2026-06-18T06:32:54.676Z"
+    },
+    "9b8d65850164332ea14c05e39b30ac028801a29fa269de858d33b06af50f7e52": {
+      "image_id": "9b8d65850164332ea14c05e39b30ac028801a29fa269de858d33b06af50f7e52",
+      "sha256": "9b8d65850164332ea14c05e39b30ac028801a29fa269de858d33b06af50f7e52",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/glamorous-western-fringe-knee-boots-in-black/209875904-1-black?%24n_320w%24=",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=women\\position=footwear\\asos_women_footwear_9b8d6585_20260618T063306.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=women/position=footwear/asos_women_footwear_9b8d6585_20260618T063306.avif",
+      "first_seen_timestamp": "2026-06-18T06:33:06.662Z"
+    },
+    "35b3a9f6d7804318a8b46a7c4a53c56a58fe6b520a905cf247770397896e9bf1": {
+      "image_id": "35b3a9f6d7804318a8b46a7c4a53c56a58fe6b520a905cf247770397896e9bf1",
+      "sha256": "35b3a9f6d7804318a8b46a7c4a53c56a58fe6b520a905cf247770397896e9bf1",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/glamorous-western-fringe-knee-boots-in-black/209875904-2?%24n_320w%24=",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=women\\position=footwear\\asos_women_footwear_35b3a9f6_20260618T063318.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=women/position=footwear/asos_women_footwear_35b3a9f6_20260618T063318.avif",
+      "first_seen_timestamp": "2026-06-18T06:33:18.947Z"
+    },
+    "8553d92c5ebfa25cbb09f075f9463ded5263048d9abb1cbe0b174a1a3940a9ec": {
+      "image_id": "8553d92c5ebfa25cbb09f075f9463ded5263048d9abb1cbe0b174a1a3940a9ec",
+      "sha256": "8553d92c5ebfa25cbb09f075f9463ded5263048d9abb1cbe0b174a1a3940a9ec",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/jack-jones-linen-blend-regular-shirt-in-light-blue/210017525-2?%24n_320w%24=",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=men\\position=upper_garment\\asos_men_upper_garment_8553d92c_20260618T063738.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=men/position=upper_garment/asos_men_upper_garment_8553d92c_20260618T063738.avif",
+      "first_seen_timestamp": "2026-06-18T06:37:38.547Z"
+    },
+    "3a3a77bd7f9ff502a93953a3c0e3254b224256727a610168f57e5874e6229e0c": {
+      "image_id": "3a3a77bd7f9ff502a93953a3c0e3254b224256727a610168f57e5874e6229e0c",
+      "sha256": "3a3a77bd7f9ff502a93953a3c0e3254b224256727a610168f57e5874e6229e0c",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/aray-palm-tree-back-print-beach-shirt-in-beige/209808328-1-beige?%24n_320w%24=",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=men\\position=upper_garment\\asos_men_upper_garment_3a3a77bd_20260618T063749.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=men/position=upper_garment/asos_men_upper_garment_3a3a77bd_20260618T063749.avif",
+      "first_seen_timestamp": "2026-06-18T06:37:49.114Z"
+    },
+    "0d1e3af4458d3bd45bbe9e533ab9050e1ef42e8c5082c6da8386ac84fc6336be": {
+      "image_id": "0d1e3af4458d3bd45bbe9e533ab9050e1ef42e8c5082c6da8386ac84fc6336be",
+      "sha256": "0d1e3af4458d3bd45bbe9e533ab9050e1ef42e8c5082c6da8386ac84fc6336be",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/aray-palm-tree-back-print-beach-shirt-in-beige/209808328-2?%24n_320w%24=",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=men\\position=upper_garment\\asos_men_upper_garment_0d1e3af4_20260618T063801.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=men/position=upper_garment/asos_men_upper_garment_0d1e3af4_20260618T063801.avif",
+      "first_seen_timestamp": "2026-06-18T06:38:01.407Z"
+    },
+    "83780f9adfb2bc421dbba0a8135b9048522a762a1ac19fd805bd7b2d7f0df37a": {
+      "image_id": "83780f9adfb2bc421dbba0a8135b9048522a762a1ac19fd805bd7b2d7f0df37a",
+      "sha256": "83780f9adfb2bc421dbba0a8135b9048522a762a1ac19fd805bd7b2d7f0df37a",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/jack-jones-linen-blend-regular-shirt-in-khaki/210017565-1-dustyolive?%24n_320w%24=",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=men\\position=upper_garment\\asos_men_upper_garment_83780f9a_20260618T063814.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=men/position=upper_garment/asos_men_upper_garment_83780f9a_20260618T063814.avif",
+      "first_seen_timestamp": "2026-06-18T06:38:14.533Z"
+    },
+    "a5521e6ae34d4c09b02563294e78dc57e1b5a38342f37255d78379f4c084038c": {
+      "image_id": "a5521e6ae34d4c09b02563294e78dc57e1b5a38342f37255d78379f4c084038c",
+      "sha256": "a5521e6ae34d4c09b02563294e78dc57e1b5a38342f37255d78379f4c084038c",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/jack-jones-linen-blend-regular-shirt-in-khaki/210017565-2?%24n_320w%24=",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=men\\position=upper_garment\\asos_men_upper_garment_a5521e6a_20260618T063825.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=men/position=upper_garment/asos_men_upper_garment_a5521e6a_20260618T063825.avif",
+      "first_seen_timestamp": "2026-06-18T06:38:25.670Z"
+    },
+    "695791e98a254afe0610f5984c3b01ad1fe82e8c734d075e03fd3dcb31ed9607": {
+      "image_id": "695791e98a254afe0610f5984c3b01ad1fe82e8c734d075e03fd3dcb31ed9607",
+      "sha256": "695791e98a254afe0610f5984c3b01ad1fe82e8c734d075e03fd3dcb31ed9607",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/jack-jones-long-sleeve-cotton-shirt-in-yellow-check/210764623-1-odysseygray?%24n_320w%24=",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=men\\position=upper_garment\\asos_men_upper_garment_695791e9_20260618T063839.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=men/position=upper_garment/asos_men_upper_garment_695791e9_20260618T063839.avif",
+      "first_seen_timestamp": "2026-06-18T06:38:39.073Z"
+    },
+    "91bfb5b971b7ce1cb19a36dee85296ba1f9944780c4e6ecccb17f577cc28f5db": {
+      "image_id": "91bfb5b971b7ce1cb19a36dee85296ba1f9944780c4e6ecccb17f577cc28f5db",
+      "sha256": "91bfb5b971b7ce1cb19a36dee85296ba1f9944780c4e6ecccb17f577cc28f5db",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/jack-jones-long-sleeve-cotton-shirt-in-yellow-check/210764623-2?%24n_320w%24=",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=men\\position=upper_garment\\asos_men_upper_garment_91bfb5b9_20260618T063850.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=men/position=upper_garment/asos_men_upper_garment_91bfb5b9_20260618T063850.avif",
+      "first_seen_timestamp": "2026-06-18T06:38:50.684Z"
+    },
+    "21d6df831f61b11fcf3350902dc9e1f8b57479e477c6beba477207848ffafdee": {
+      "image_id": "21d6df831f61b11fcf3350902dc9e1f8b57479e477c6beba477207848ffafdee",
+      "sha256": "21d6df831f61b11fcf3350902dc9e1f8b57479e477c6beba477207848ffafdee",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/topman-slim-fit-long-sleeve-formal-stretch-shirt-in-light-blue/210008809-1-lightblue?%24n_320w%24=",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=men\\position=upper_garment\\asos_men_upper_garment_21d6df83_20260618T063903.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=men/position=upper_garment/asos_men_upper_garment_21d6df83_20260618T063903.avif",
+      "first_seen_timestamp": "2026-06-18T06:39:03.492Z"
+    },
+    "bef854e1ee281832d13a58f9acf3d4960d487f7fab4801f5bc03ed9ab01bcad8": {
+      "image_id": "bef854e1ee281832d13a58f9acf3d4960d487f7fab4801f5bc03ed9ab01bcad8",
+      "sha256": "bef854e1ee281832d13a58f9acf3d4960d487f7fab4801f5bc03ed9ab01bcad8",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/topman-slim-fit-long-sleeve-formal-stretch-shirt-in-light-blue/210008809-2?%24n_320w%24=",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=men\\position=upper_garment\\asos_men_upper_garment_bef854e1_20260618T063914.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=men/position=upper_garment/asos_men_upper_garment_bef854e1_20260618T063914.avif",
+      "first_seen_timestamp": "2026-06-18T06:39:14.989Z"
+    },
+    "816c79504b745576476a0e87a46bd93f860b15513b775e1cc144656449ac4df6": {
+      "image_id": "816c79504b745576476a0e87a46bd93f860b15513b775e1cc144656449ac4df6",
+      "sha256": "816c79504b745576476a0e87a46bd93f860b15513b775e1cc144656449ac4df6",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/jack-jones-loose-tech-cargo-trousers-in-grey/209320662-2?%24n_320w%24=",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=men\\position=lower_garment\\asos_men_lower_garment_816c7950_20260618T063944.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=men/position=lower_garment/asos_men_lower_garment_816c7950_20260618T063944.avif",
+      "first_seen_timestamp": "2026-06-18T06:39:44.191Z"
+    },
+    "8286b6ff5ded19800d6d5ac6a65d45c5dbf01f4b3db62ea1bc48c860100c60a2": {
+      "image_id": "8286b6ff5ded19800d6d5ac6a65d45c5dbf01f4b3db62ea1bc48c860100c60a2",
+      "sha256": "8286b6ff5ded19800d6d5ac6a65d45c5dbf01f4b3db62ea1bc48c860100c60a2",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/adidas-originals-firebird-track-pants-in-maroon-and-off-white/209110446-1-maroonoffwhite?%24n_320w%24=",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=men\\position=lower_garment\\asos_men_lower_garment_8286b6ff_20260618T063958.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=men/position=lower_garment/asos_men_lower_garment_8286b6ff_20260618T063958.avif",
+      "first_seen_timestamp": "2026-06-18T06:39:58.974Z"
+    },
+    "cf68a415add3a39f92e978d8b8f61d2c1569fb2bb1d9e77dc694c249a2045bf0": {
+      "image_id": "cf68a415add3a39f92e978d8b8f61d2c1569fb2bb1d9e77dc694c249a2045bf0",
+      "sha256": "cf68a415add3a39f92e978d8b8f61d2c1569fb2bb1d9e77dc694c249a2045bf0",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/adidas-originals-firebird-track-pants-in-maroon-and-off-white/209110446-2?%24n_320w%24=",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=men\\position=lower_garment\\asos_men_lower_garment_cf68a415_20260618T064011.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=men/position=lower_garment/asos_men_lower_garment_cf68a415_20260618T064011.avif",
+      "first_seen_timestamp": "2026-06-18T06:40:11.294Z"
+    },
+    "cd9c8c844ff22e018824cbbb1d1ba2cf7fb986283d21cd3931d9561a30537499": {
+      "image_id": "cd9c8c844ff22e018824cbbb1d1ba2cf7fb986283d21cd3931d9561a30537499",
+      "sha256": "cd9c8c844ff22e018824cbbb1d1ba2cf7fb986283d21cd3931d9561a30537499",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/jack-jones-intelligence-2-pack-chinos-in-beige-navy/200962016-1-beigenavy?%24n_320w%24=",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=men\\position=lower_garment\\asos_men_lower_garment_cd9c8c84_20260618T064023.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=men/position=lower_garment/asos_men_lower_garment_cd9c8c84_20260618T064023.avif",
+      "first_seen_timestamp": "2026-06-18T06:40:23.412Z"
+    },
+    "95ef0e740321e355eaa6c64e6d91af691affc29e9d82a191fcbd4c899fa84349": {
+      "image_id": "95ef0e740321e355eaa6c64e6d91af691affc29e9d82a191fcbd4c899fa84349",
+      "sha256": "95ef0e740321e355eaa6c64e6d91af691affc29e9d82a191fcbd4c899fa84349",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/jack-jones-intelligence-2-pack-chinos-in-beige-navy/200962016-2?%24n_320w%24=",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=men\\position=lower_garment\\asos_men_lower_garment_95ef0e74_20260618T064038.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=men/position=lower_garment/asos_men_lower_garment_95ef0e74_20260618T064038.avif",
+      "first_seen_timestamp": "2026-06-18T06:40:38.005Z"
+    },
+    "f1a5f33f65821a9c109004644919ca0a6f3c0e0dea3c0cd1fd24d43fdde2a1c2": {
+      "image_id": "f1a5f33f65821a9c109004644919ca0a6f3c0e0dea3c0cd1fd24d43fdde2a1c2",
+      "sha256": "f1a5f33f65821a9c109004644919ca0a6f3c0e0dea3c0cd1fd24d43fdde2a1c2",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/carhartt-wip-cole-cargo-relaxed-fit-trousers-in-khaki/210348634-1-khaki?%24n_320w%24=",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=men\\position=lower_garment\\asos_men_lower_garment_f1a5f33f_20260618T064050.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=men/position=lower_garment/asos_men_lower_garment_f1a5f33f_20260618T064050.avif",
+      "first_seen_timestamp": "2026-06-18T06:40:50.050Z"
+    },
+    "a87e557259307f1ce3ba7c6c0db99b9be35972d1d7920467389a4f51d6b04d41": {
+      "image_id": "a87e557259307f1ce3ba7c6c0db99b9be35972d1d7920467389a4f51d6b04d41",
+      "sha256": "a87e557259307f1ce3ba7c6c0db99b9be35972d1d7920467389a4f51d6b04d41",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/carhartt-wip-cole-cargo-relaxed-fit-trousers-in-khaki/210348634-2?%24n_320w%24=",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=men\\position=lower_garment\\asos_men_lower_garment_a87e5572_20260618T064102.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=men/position=lower_garment/asos_men_lower_garment_a87e5572_20260618T064102.avif",
+      "first_seen_timestamp": "2026-06-18T06:41:02.589Z"
+    },
+    "13fb3696645ec949b47f38230219950172376e5d1135dc163cf96d0b058b1455": {
+      "image_id": "13fb3696645ec949b47f38230219950172376e5d1135dc163cf96d0b058b1455",
+      "sha256": "13fb3696645ec949b47f38230219950172376e5d1135dc163cf96d0b058b1455",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/mango-100-linen-pin-stripe-trousers-in-ecru/211061798-1-ecru?%24n_320w%24=",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=men\\position=lower_garment\\asos_men_lower_garment_13fb3696_20260618T064116.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=men/position=lower_garment/asos_men_lower_garment_13fb3696_20260618T064116.avif",
+      "first_seen_timestamp": "2026-06-18T06:41:16.938Z"
+    },
+    "b680d88d8569dc0b91ff83757571caf85b44f561ec9fc65bc9470befefc23bd0": {
+      "image_id": "b680d88d8569dc0b91ff83757571caf85b44f561ec9fc65bc9470befefc23bd0",
+      "sha256": "b680d88d8569dc0b91ff83757571caf85b44f561ec9fc65bc9470befefc23bd0",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/crocs-umbro-classic-clogs/211005681-2?%24n_320w%24=",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=men\\position=footwear\\asos_men_footwear_b680d88d_20260618T064145.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=men/position=footwear/asos_men_footwear_b680d88d_20260618T064145.avif",
+      "first_seen_timestamp": "2026-06-18T06:41:45.594Z"
+    },
+    "7323348be7eaa72060133673bcea1c2ca2be47fb6b687d2109817832d95e1831": {
+      "image_id": "7323348be7eaa72060133673bcea1c2ca2be47fb6b687d2109817832d95e1831",
+      "sha256": "7323348be7eaa72060133673bcea1c2ca2be47fb6b687d2109817832d95e1831",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/reebok-club-c-85-vintage-trainers-in-off-white/210361299-1-ivory?%24n_320w%24=",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=men\\position=footwear\\asos_men_footwear_7323348b_20260618T064155.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=men/position=footwear/asos_men_footwear_7323348b_20260618T064155.avif",
+      "first_seen_timestamp": "2026-06-18T06:41:55.874Z"
+    },
+    "79907ee2c1a1b605fdf832962d0b62b958c6523e595a7276e1c4b35dab6826b4": {
+      "image_id": "79907ee2c1a1b605fdf832962d0b62b958c6523e595a7276e1c4b35dab6826b4",
+      "sha256": "79907ee2c1a1b605fdf832962d0b62b958c6523e595a7276e1c4b35dab6826b4",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/reebok-club-c-85-vintage-trainers-in-off-white/210361299-2?%24n_320w%24=",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=men\\position=footwear\\asos_men_footwear_79907ee2_20260618T064208.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=men/position=footwear/asos_men_footwear_79907ee2_20260618T064208.avif",
+      "first_seen_timestamp": "2026-06-18T06:42:08.380Z"
+    },
+    "f73ec593a7ed891386645ab887fcc8ab505118d0c48308486c5fbee538c48f9a": {
+      "image_id": "f73ec593a7ed891386645ab887fcc8ab505118d0c48308486c5fbee538c48f9a",
+      "sha256": "f73ec593a7ed891386645ab887fcc8ab505118d0c48308486c5fbee538c48f9a",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/crocs-classic-clog-in-taupe/210633592-1-taupe?%24n_320w%24=",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=men\\position=footwear\\asos_men_footwear_f73ec593_20260618T064220.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=men/position=footwear/asos_men_footwear_f73ec593_20260618T064220.avif",
+      "first_seen_timestamp": "2026-06-18T06:42:20.249Z"
+    },
+    "d5e5bac3f5204a08915a564c36162fc06ee555e47ba5adbc7c083fbb7bd259b6": {
+      "image_id": "d5e5bac3f5204a08915a564c36162fc06ee555e47ba5adbc7c083fbb7bd259b6",
+      "sha256": "d5e5bac3f5204a08915a564c36162fc06ee555e47ba5adbc7c083fbb7bd259b6",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/crocs-classic-clog-in-taupe/210633592-2?%24n_320w%24=",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=men\\position=footwear\\asos_men_footwear_d5e5bac3_20260618T064235.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=men/position=footwear/asos_men_footwear_d5e5bac3_20260618T064235.avif",
+      "first_seen_timestamp": "2026-06-18T06:42:35.743Z"
+    },
+    "9172b8895e31cc80df0d06e1ad04717e73d26f8279022c88945515d4e1d95fcb": {
+      "image_id": "9172b8895e31cc80df0d06e1ad04717e73d26f8279022c88945515d4e1d95fcb",
+      "sha256": "9172b8895e31cc80df0d06e1ad04717e73d26f8279022c88945515d4e1d95fcb",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/new-balance-530-trainers-in-white-and-burgundy/207470353-1-white?%24n_320w%24=",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=men\\position=footwear\\asos_men_footwear_9172b889_20260618T064249.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=men/position=footwear/asos_men_footwear_9172b889_20260618T064249.avif",
+      "first_seen_timestamp": "2026-06-18T06:42:49.169Z"
+    },
+    "134333a6982d7b340a4d8669032036fc4fda76d9d3cd724cb6bd0a76a8e726a1": {
+      "image_id": "134333a6982d7b340a4d8669032036fc4fda76d9d3cd724cb6bd0a76a8e726a1",
+      "sha256": "134333a6982d7b340a4d8669032036fc4fda76d9d3cd724cb6bd0a76a8e726a1",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/new-balance-530-trainers-in-white-and-burgundy/207470353-2?%24n_320w%24=",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=men\\position=footwear\\asos_men_footwear_134333a6_20260618T064301.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=men/position=footwear/asos_men_footwear_134333a6_20260618T064301.avif",
+      "first_seen_timestamp": "2026-06-18T06:43:01.615Z"
+    },
+    "c5b678a00ee747a5b224f8880bb134bdcd32998354aa98e9f8271eee6ba054d0": {
+      "image_id": "c5b678a00ee747a5b224f8880bb134bdcd32998354aa98e9f8271eee6ba054d0",
+      "sha256": "c5b678a00ee747a5b224f8880bb134bdcd32998354aa98e9f8271eee6ba054d0",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/adidas-originals-ghostsprint-trainers-in-brown/210251744-1-brown?%24n_320w%24=",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=men\\position=footwear\\asos_men_footwear_c5b678a0_20260618T064315.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=men/position=footwear/asos_men_footwear_c5b678a0_20260618T064315.avif",
+      "first_seen_timestamp": "2026-06-18T06:43:15.222Z"
+    },
+    "81203263182ae3fa42cbd3495360e5e9faf384f3e9c6f7a7df1890d1ab39481c": {
+      "image_id": "81203263182ae3fa42cbd3495360e5e9faf384f3e9c6f7a7df1890d1ab39481c",
+      "sha256": "81203263182ae3fa42cbd3495360e5e9faf384f3e9c6f7a7df1890d1ab39481c",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "mango",
+      "first_seen_image_url": "https://media.mango.com/is/image/punto/37091357-02-002?wid=600&hei=840&fit=crop",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=mango\\category=women\\position=upper_garment\\mango_women_upper_garment_81203263_20260618T123228.webp",
+      "original_s3_key": "raw-images/week=2026-W25/portal=mango/category=women/position=upper_garment/mango_women_upper_garment_81203263_20260618T123228.webp",
+      "first_seen_timestamp": "2026-06-18T12:32:28.179Z"
+    },
+    "256b6c8b31b39d19849fe01b43c9e77e5725b7c74c7b93580c7550ba99d903fa": {
+      "image_id": "256b6c8b31b39d19849fe01b43c9e77e5725b7c74c7b93580c7550ba99d903fa",
+      "sha256": "256b6c8b31b39d19849fe01b43c9e77e5725b7c74c7b93580c7550ba99d903fa",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "mango",
+      "first_seen_image_url": "https://media.mango.com/is/image/punto/37051376-01-002?wid=600&hei=840&fit=crop",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=mango\\category=women\\position=lower_garment\\mango_women_lower_garment_256b6c8b_20260618T123233.webp",
+      "original_s3_key": "raw-images/week=2026-W25/portal=mango/category=women/position=lower_garment/mango_women_lower_garment_256b6c8b_20260618T123233.webp",
+      "first_seen_timestamp": "2026-06-18T12:32:33.816Z"
+    },
+    "4976dc60494dcf2cde9517d4b5b0fc7933d11653312e75b86bbd2878e8789372": {
+      "image_id": "4976dc60494dcf2cde9517d4b5b0fc7933d11653312e75b86bbd2878e8789372",
+      "sha256": "4976dc60494dcf2cde9517d4b5b0fc7933d11653312e75b86bbd2878e8789372",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "mango",
+      "first_seen_image_url": "https://media.mango.com/is/image/punto/37031400-51-002?wid=600&hei=840&fit=crop",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=mango\\category=men\\position=upper_garment\\mango_men_upper_garment_4976dc60_20260618T123329.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=mango/category=men/position=upper_garment/mango_men_upper_garment_4976dc60_20260618T123329.avif",
+      "first_seen_timestamp": "2026-06-18T12:33:29.424Z"
+    },
+    "a374065b48413a42fb97017ec83b1139af89b8e6d1f32abc14be6dac42242d70": {
+      "image_id": "a374065b48413a42fb97017ec83b1139af89b8e6d1f32abc14be6dac42242d70",
+      "sha256": "a374065b48413a42fb97017ec83b1139af89b8e6d1f32abc14be6dac42242d70",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "mango",
+      "first_seen_image_url": "https://media.mango.com/is/image/punto/27041187-07-002?wid=600&hei=840&fit=crop",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=mango\\category=men\\position=lower_garment\\mango_men_lower_garment_a374065b_20260618T123431.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=mango/category=men/position=lower_garment/mango_men_lower_garment_a374065b_20260618T123431.avif",
+      "first_seen_timestamp": "2026-06-18T12:34:31.844Z"
+    },
+    "3a922e3b396f4e9ffad79e46df07878e2588c1152cf4842539286032558f6bb5": {
+      "image_id": "3a922e3b396f4e9ffad79e46df07878e2588c1152cf4842539286032558f6bb5",
+      "sha256": "3a922e3b396f4e9ffad79e46df07878e2588c1152cf4842539286032558f6bb5",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "mango",
+      "first_seen_image_url": "https://media.mango.com/is/image/punto/37051455-01-002?wid=600&hei=840&fit=crop",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=mango\\category=kids\\position=upper_garment\\mango_kids_upper_garment_3a922e3b_20260618T123530.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=mango/category=kids/position=upper_garment/mango_kids_upper_garment_3a922e3b_20260618T123530.avif",
+      "first_seen_timestamp": "2026-06-18T12:35:30.070Z"
+    },
+    "3eca3d9109dbc041eef7d302ee3591b6c2a37746cfaffcea544ff2e5a38435da": {
+      "image_id": "3eca3d9109dbc041eef7d302ee3591b6c2a37746cfaffcea544ff2e5a38435da",
+      "sha256": "3eca3d9109dbc041eef7d302ee3591b6c2a37746cfaffcea544ff2e5a38435da",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "mango",
+      "first_seen_image_url": "https://media.mango.com/is/image/punto/37091357-02-030?wid=600&hei=840&fit=crop",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=mango\\category=women\\position=upper_garment\\mango_women_upper_garment_3eca3d91_20260618T124248.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=mango/category=women/position=upper_garment/mango_women_upper_garment_3eca3d91_20260618T124248.avif",
+      "first_seen_timestamp": "2026-06-18T12:42:48.500Z"
+    },
+    "69e61183d1af3af90952ca333f2eb84676ea59e2bbe920366bf5f37645cd127a": {
+      "image_id": "69e61183d1af3af90952ca333f2eb84676ea59e2bbe920366bf5f37645cd127a",
+      "sha256": "69e61183d1af3af90952ca333f2eb84676ea59e2bbe920366bf5f37645cd127a",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "mango",
+      "first_seen_image_url": "https://media.mango.com/is/image/punto/37051376-01-030?wid=600&hei=840&fit=crop",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=mango\\category=women\\position=lower_garment\\mango_women_lower_garment_69e61183_20260618T124253.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=mango/category=women/position=lower_garment/mango_women_lower_garment_69e61183_20260618T124253.avif",
+      "first_seen_timestamp": "2026-06-18T12:42:53.682Z"
+    },
+    "a23d586451fc4a73d80483d36a5746be8eb508a8e87c4d6ed6f8e6b496aec63a": {
+      "image_id": "a23d586451fc4a73d80483d36a5746be8eb508a8e87c4d6ed6f8e6b496aec63a",
+      "sha256": "a23d586451fc4a73d80483d36a5746be8eb508a8e87c4d6ed6f8e6b496aec63a",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "mango",
+      "first_seen_image_url": "https://media.mango.com/is/image/punto/37021347-07-055?wid=600&hei=840&fit=crop",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=mango\\category=women\\position=footwear\\mango_women_footwear_a23d5864_20260618T124258.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=mango/category=women/position=footwear/mango_women_footwear_a23d5864_20260618T124258.avif",
+      "first_seen_timestamp": "2026-06-18T12:42:58.493Z"
+    },
+    "4868f35363b145ddc7325bd507767e57ff3dc0727b22a60188a58b99a01aa09f": {
+      "image_id": "4868f35363b145ddc7325bd507767e57ff3dc0727b22a60188a58b99a01aa09f",
+      "sha256": "4868f35363b145ddc7325bd507767e57ff3dc0727b22a60188a58b99a01aa09f",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "mango",
+      "first_seen_image_url": "https://media.mango.com/is/image/punto/37031400-51-030?wid=600&hei=840&fit=crop",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=mango\\category=men\\position=upper_garment\\mango_men_upper_garment_4868f353_20260618T124303.webp",
+      "original_s3_key": "raw-images/week=2026-W25/portal=mango/category=men/position=upper_garment/mango_men_upper_garment_4868f353_20260618T124303.webp",
+      "first_seen_timestamp": "2026-06-18T12:43:03.404Z"
+    },
+    "55737d136f81aa5422493dd8a3ef0d52455ffcbeb38f48631265e62f1a7ec830": {
+      "image_id": "55737d136f81aa5422493dd8a3ef0d52455ffcbeb38f48631265e62f1a7ec830",
+      "sha256": "55737d136f81aa5422493dd8a3ef0d52455ffcbeb38f48631265e62f1a7ec830",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "mango",
+      "first_seen_image_url": "https://media.mango.com/is/image/punto/37001491-56-030?wid=600&hei=840&fit=crop",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=mango\\category=men\\position=lower_garment\\mango_men_lower_garment_55737d13_20260618T124309.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=mango/category=men/position=lower_garment/mango_men_lower_garment_55737d13_20260618T124309.avif",
+      "first_seen_timestamp": "2026-06-18T12:43:09.104Z"
+    },
+    "cd82494d9d47d46ef7603da2492dee3603caefd12f64120d9c4588f3acf76db1": {
+      "image_id": "cd82494d9d47d46ef7603da2492dee3603caefd12f64120d9c4588f3acf76db1",
+      "sha256": "cd82494d9d47d46ef7603da2492dee3603caefd12f64120d9c4588f3acf76db1",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "mango",
+      "first_seen_image_url": "https://media.mango.com/is/image/punto/27041187-07-030?wid=600&hei=840&fit=crop",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=mango\\category=men\\position=lower_garment\\mango_men_lower_garment_cd82494d_20260618T124314.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=mango/category=men/position=lower_garment/mango_men_lower_garment_cd82494d_20260618T124314.avif",
+      "first_seen_timestamp": "2026-06-18T12:43:14.408Z"
+    },
+    "fe36ae2bb2cafa9c4eda09ebbd4691eabba5b52289172613a666c0d02208c8c2": {
+      "image_id": "fe36ae2bb2cafa9c4eda09ebbd4691eabba5b52289172613a666c0d02208c8c2",
+      "sha256": "fe36ae2bb2cafa9c4eda09ebbd4691eabba5b52289172613a666c0d02208c8c2",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "mango",
+      "first_seen_image_url": "https://media.mango.com/is/image/punto/27041259-01-058?wid=600&hei=840&fit=crop",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=mango\\category=men\\position=footwear\\mango_men_footwear_fe36ae2b_20260618T124320.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=mango/category=men/position=footwear/mango_men_footwear_fe36ae2b_20260618T124320.avif",
+      "first_seen_timestamp": "2026-06-18T12:43:20.198Z"
+    },
+    "c2f269cd0b000d76b6d27f3bada922ad3f6484bcef144bfa7cf04ef0463575ef": {
+      "image_id": "c2f269cd0b000d76b6d27f3bada922ad3f6484bcef144bfa7cf04ef0463575ef",
+      "sha256": "c2f269cd0b000d76b6d27f3bada922ad3f6484bcef144bfa7cf04ef0463575ef",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "mango",
+      "first_seen_image_url": "https://media.mango.com/is/image/punto/37051455-01-030?wid=600&hei=840&fit=crop",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=mango\\category=kids\\position=upper_garment\\mango_kids_upper_garment_c2f269cd_20260618T124324.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=mango/category=kids/position=upper_garment/mango_kids_upper_garment_c2f269cd_20260618T124324.avif",
+      "first_seen_timestamp": "2026-06-18T12:43:24.880Z"
+    },
+    "0b46c780cdb23a828574b124430013f9572460606a7398305871ac583c732a31": {
+      "image_id": "0b46c780cdb23a828574b124430013f9572460606a7398305871ac583c732a31",
+      "sha256": "0b46c780cdb23a828574b124430013f9572460606a7398305871ac583c732a31",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "mango",
+      "first_seen_image_url": "https://media.mango.com/is/image/punto/27086338-56-030?wid=600&hei=840&fit=crop",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=mango\\category=kids\\position=lower_garment\\mango_kids_lower_garment_0b46c780_20260618T124331.jpg",
+      "original_s3_key": "raw-images/week=2026-W25/portal=mango/category=kids/position=lower_garment/mango_kids_lower_garment_0b46c780_20260618T124331.jpg",
+      "first_seen_timestamp": "2026-06-18T12:43:31.402Z"
+    },
+    "8ec0d03819fe638897c5c08c82f9981a8cb0d4800ce06935bf32d970ffd7b9bf": {
+      "image_id": "8ec0d03819fe638897c5c08c82f9981a8cb0d4800ce06935bf32d970ffd7b9bf",
+      "sha256": "8ec0d03819fe638897c5c08c82f9981a8cb0d4800ce06935bf32d970ffd7b9bf",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "mango",
+      "first_seen_image_url": "https://media.mango.com/is/image/punto/27033714-07-055?wid=600&hei=840&fit=crop",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=mango\\category=kids\\position=footwear\\mango_kids_footwear_8ec0d038_20260618T124338.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=mango/category=kids/position=footwear/mango_kids_footwear_8ec0d038_20260618T124338.avif",
+      "first_seen_timestamp": "2026-06-18T12:43:38.102Z"
     }
   }
 }

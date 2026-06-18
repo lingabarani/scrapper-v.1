@@ -21,6 +21,7 @@
     "cleanup:legacy-data": "node dist/cleanupLegacyData.js",
     "cleanup:current-week": "node dist/cleanupCurrentWeek.js",
     "analysis:prepare": "tsx src/analysis/imageAnalysisPreparer.ts",
+    "analysis:rejection-report": "tsx src/analysis/rejectionSummary.ts",
     "report:ingestion": "tsx src/reports/ingestionSummary.ts",
     "report:coverage": "tsx src/reports/coverageAudit.ts"
   },

@@ -1,4 +1,5 @@
 import type { MetadataRecord } from '../types/metadata.js';
+import { inScopeForTrendAnalysis, targetBucketFor } from './targetTracker.js';
 
 export type AiIneligibilityReason =
   | ''
@@ -15,9 +16,17 @@ export type AiIneligibilityReason =
 export type AiExclusionReason = AiIneligibilityReason;
 
 export function applyAiEligibility(record: MetadataRecord): MetadataRecord {
-  const reason = aiIneligibilityReason(record);
-  return {
+  const inScopeForTrend = inScopeForTrendAnalysis(record.category, record.position, record.subcategory);
+  const enrichedRecord = {
     ...record,
+    target_bucket: targetBucketFor(record.category, record.position, record.subcategory),
+    in_scope_for_trend_analysis: inScopeForTrend,
+    counted_toward_portal_target: record.download_status === 'success' && inScopeForTrend && Boolean(record.local_file_path),
+    out_of_scope_for_ai_analysis: record.out_of_scope_for_ai_analysis || !inScopeForTrend,
+  };
+  const reason = aiIneligibilityReason(enrichedRecord);
+  return {
+    ...enrichedRecord,
     ai_eligible: reason === '',
     ai_ineligibility_reason: reason,
     ai_exclusion_reason: reason,
@@ -28,6 +37,7 @@ export function aiIneligibilityReason(record: MetadataRecord): AiIneligibilityRe
   if (record.download_status === 'failed') return 'download_failed';
   if (record.blocked_status && record.blocked_status !== 'none') return 'blocked';
   if (record.out_of_scope_for_ai_analysis || record.position === 'accessories') return 'accessories';
+  if (!record.in_scope_for_trend_analysis) return 'unknown_position';
   if (!record.category || record.category === 'unknown') return 'unknown_category';
   if (!record.position || record.position === 'unknown') return 'unknown_position';
   if (!record.image_url) return 'missing_image_url';
