@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+.crawlee/
+storage/
+data/*/images/*
+data/*/metadata.xlsx
+*.log
+debug*.png

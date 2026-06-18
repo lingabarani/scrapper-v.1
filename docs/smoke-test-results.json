@@ -1,0 +1,74 @@
+[
+  {
+    "portal": "asos",
+    "imagesFound": 32,
+    "imagesDownloaded": 32,
+    "metadataRows": 32,
+    "failures": 0,
+    "status": "PASS",
+    "errorMessage": ""
+  },
+  {
+    "portal": "hbx",
+    "imagesFound": 424,
+    "imagesDownloaded": 50,
+    "metadataRows": 50,
+    "failures": 0,
+    "status": "PASS",
+    "errorMessage": ""
+  },
+  {
+    "portal": "revolve",
+    "imagesFound": 148,
+    "imagesDownloaded": 50,
+    "metadataRows": 50,
+    "failures": 0,
+    "status": "PASS",
+    "errorMessage": ""
+  },
+  {
+    "portal": "zara",
+    "imagesFound": 9,
+    "imagesDownloaded": 6,
+    "metadataRows": 6,
+    "failures": 3,
+    "status": "PARTIAL",
+    "errorMessage": ""
+  },
+  {
+    "portal": "hm",
+    "imagesFound": 0,
+    "imagesDownloaded": 0,
+    "metadataRows": 0,
+    "failures": 1,
+    "status": "FAIL",
+    "errorMessage": "no images downloaded"
+  },
+  {
+    "portal": "vogue",
+    "imagesFound": 516,
+    "imagesDownloaded": 38,
+    "metadataRows": 38,
+    "failures": 96,
+    "status": "PARTIAL",
+    "errorMessage": ""
+  },
+  {
+    "portal": "mango",
+    "imagesFound": 31,
+    "imagesDownloaded": 31,
+    "metadataRows": 31,
+    "failures": 0,
+    "status": "PASS",
+    "errorMessage": ""
+  },
+  {
+    "portal": "shein",
+    "imagesFound": 0,
+    "imagesDownloaded": 0,
+    "metadataRows": 0,
+    "failures": 1,
+    "status": "FAIL",
+    "errorMessage": "no images downloaded"
+  }
+]

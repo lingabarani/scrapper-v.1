@@ -1,0 +1,41 @@
+{
+  "name": "fashion-trends-project",
+  "version": "1.0.0",
+  "description": "Reusable Fashion Trends Image and Metadata Scraper for Blacksmith Research.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/main.js",
+    "scrape:asos": "node dist/main.js --portal=asos",
+    "scrape:hbx": "node dist/main.js --portal=hbx",
+    "scrape:revolve": "node dist/main.js --portal=revolve",
+    "scrape:zara": "node dist/main.js --portal=zara",
+    "scrape:zara:selenium": "tsx src/fallbacks/zaraSeleniumScraper.ts",
+    "scrape:hm": "node dist/main.js --portal=hm",
+    "scrape:vogue": "node dist/main.js --portal=vogue",
+    "scrape:mango": "node dist/main.js --portal=mango",
+    "scrape:shein": "node dist/main.js --portal=shein",
+    "scrape:all": "node dist/main.js --portal=all",
+    "smoke:all": "node dist/smokeTest.js",
+    "cleanup:legacy-data": "node dist/cleanupLegacyData.js",
+    "cleanup:current-week": "node dist/cleanupCurrentWeek.js",
+    "analysis:prepare": "tsx src/analysis/imageAnalysisPreparer.ts",
+    "report:ingestion": "tsx src/reports/ingestionSummary.ts",
+    "report:coverage": "tsx src/reports/coverageAudit.ts"
+  },
+  "dependencies": {
+    "chromedriver": "^149.0.3",
+    "crawlee": "^3.14.1",
+    "dotenv": "^16.4.7",
+    "exceljs": "^4.4.0",
+    "playwright": "^1.52.0",
+    "selenium-webdriver": "^4.45.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.30",
+    "@types/selenium-webdriver": "^4.35.6",
+    "tsx": "^4.20.6",
+    "typescript": "^5.8.3"
+  }
+}

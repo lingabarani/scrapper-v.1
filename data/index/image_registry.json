@@ -1,0 +1,2105 @@
+{
+  "version": 1,
+  "images": {
+    "872c7c8a3d782c4fd5954838a38c480211c0c9bc0e24c0fe94303c402a005a43": {
+      "image_id": "872c7c8a3d782c4fd5954838a38c480211c0c9bc0e24c0fe94303c402a005a43",
+      "sha256": "872c7c8a3d782c4fd5954838a38c480211c0c9bc0e24c0fe94303c402a005a43",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2F10%2F57%2Fmono-origami-linen-shirt-product-1-10570501.jpg?fit=max&w=460&q=60",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=men\\position=upper_garment\\hbx_men_upper_garment_872c7c8a_20260617T062449.jpg",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=men/position=upper_garment/hbx_men_upper_garment_872c7c8a_20260617T062449.jpg",
+      "first_seen_timestamp": "2026-06-17T06:24:49.416Z"
+    },
+    "8defe63e60e8798b96c0cedd82c30aad465dd2b2c7fb31d46ca6f9a274ed9775": {
+      "image_id": "8defe63e60e8798b96c0cedd82c30aad465dd2b2c7fb31d46ca6f9a274ed9775",
+      "sha256": "8defe63e60e8798b96c0cedd82c30aad465dd2b2c7fb31d46ca6f9a274ed9775",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2F0e%2F9c%2Fmono-origami-linen-shirt-model-2-0e9c9483.jpg?fit=max&w=460&q=60",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=men\\position=upper_garment\\hbx_men_upper_garment_8defe63e_20260617T062451.jpg",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=men/position=upper_garment/hbx_men_upper_garment_8defe63e_20260617T062451.jpg",
+      "first_seen_timestamp": "2026-06-17T06:24:51.469Z"
+    },
+    "d88121a21b572dd199b8c716ca9e179c6c373af450a6f61d82dce3250d949ea0": {
+      "image_id": "d88121a21b572dd199b8c716ca9e179c6c373af450a6f61d82dce3250d949ea0",
+      "sha256": "d88121a21b572dd199b8c716ca9e179c6c373af450a6f61d82dce3250d949ea0",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2Ff3%2Fc1%2Fdouble-hem-pinstripe-shirt-white-product-1-f3c1a8e1.jpg?fit=max&w=460&q=60",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=men\\position=upper_garment\\hbx_men_upper_garment_d88121a2_20260617T062453.jpg",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=men/position=upper_garment/hbx_men_upper_garment_d88121a2_20260617T062453.jpg",
+      "first_seen_timestamp": "2026-06-17T06:24:53.053Z"
+    },
+    "70995a60578538bd49d07f5d1491b2f8755a83be57e1f3fdc968bcfdb21ef7a3": {
+      "image_id": "70995a60578538bd49d07f5d1491b2f8755a83be57e1f3fdc968bcfdb21ef7a3",
+      "sha256": "70995a60578538bd49d07f5d1491b2f8755a83be57e1f3fdc968bcfdb21ef7a3",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2F10%2F90%2Fdouble-hem-pinstripe-shirt-white-model-2-10906a1f.jpg?fit=max&w=460&q=60",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=men\\position=upper_garment\\hbx_men_upper_garment_70995a60_20260617T062454.jpg",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=men/position=upper_garment/hbx_men_upper_garment_70995a60_20260617T062454.jpg",
+      "first_seen_timestamp": "2026-06-17T06:24:54.452Z"
+    },
+    "a9db818ad6016c73e9d199dd99b49bb936920260792f918e4f1dfcde2afa4b30": {
+      "image_id": "a9db818ad6016c73e9d199dd99b49bb936920260792f918e4f1dfcde2afa4b30",
+      "sha256": "a9db818ad6016c73e9d199dd99b49bb936920260792f918e4f1dfcde2afa4b30",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2F50%2Fa9%2Flinen-mono-origami-trousers-faded-black-product-1-50a99232.jpg?fit=max&w=460&q=60",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=men\\position=lower_garment\\hbx_men_lower_garment_a9db818a_20260617T062456.jpg",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=men/position=lower_garment/hbx_men_lower_garment_a9db818a_20260617T062456.jpg",
+      "first_seen_timestamp": "2026-06-17T06:24:56.875Z"
+    },
+    "f14d53849be0a783df9426f75e2f4a966ec6c3555bf7c4646350744ee502b168": {
+      "image_id": "f14d53849be0a783df9426f75e2f4a966ec6c3555bf7c4646350744ee502b168",
+      "sha256": "f14d53849be0a783df9426f75e2f4a966ec6c3555bf7c4646350744ee502b168",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2F50%2Fce%2Flinen-mono-origami-trousers-faded-black-model-2-50ce645d.jpg?fit=max&w=460&q=60",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=men\\position=lower_garment\\hbx_men_lower_garment_f14d5384_20260617T062457.jpg",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=men/position=lower_garment/hbx_men_lower_garment_f14d5384_20260617T062457.jpg",
+      "first_seen_timestamp": "2026-06-17T06:24:57.760Z"
+    },
+    "dadde22ee2278180a5e2bdeabeff7d0d2773946f07143d27a9f6d995ef371ef9": {
+      "image_id": "dadde22ee2278180a5e2bdeabeff7d0d2773946f07143d27a9f6d995ef371ef9",
+      "sha256": "dadde22ee2278180a5e2bdeabeff7d0d2773946f07143d27a9f6d995ef371ef9",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2Fee%2Fb5%2Frepair-everyday-denim-jeans-broken-washed-indigo-product-1-eeb5f93b.jpg?fit=max&w=460&q=60",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=men\\position=lower_garment\\hbx_men_lower_garment_dadde22e_20260617T062459.jpg",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=men/position=lower_garment/hbx_men_lower_garment_dadde22e_20260617T062459.jpg",
+      "first_seen_timestamp": "2026-06-17T06:24:59.028Z"
+    },
+    "bb8d18a608dc313b4ade64bf93d68f83bcb597aa07b33dd444a939660b1f30eb": {
+      "image_id": "bb8d18a608dc313b4ade64bf93d68f83bcb597aa07b33dd444a939660b1f30eb",
+      "sha256": "bb8d18a608dc313b4ade64bf93d68f83bcb597aa07b33dd444a939660b1f30eb",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2F5d%2F9d%2Frepair-everyday-denim-jeans-broken-washed-indigo-model-2-5d9d834b.jpg?fit=max&w=460&q=60",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=men\\position=lower_garment\\hbx_men_lower_garment_bb8d18a6_20260617T062459.jpg",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=men/position=lower_garment/hbx_men_lower_garment_bb8d18a6_20260617T062459.jpg",
+      "first_seen_timestamp": "2026-06-17T06:24:59.932Z"
+    },
+    "140106dfc04a275954d87d6cd9af36f0a267998bee2cd289256f7cb028561c47": {
+      "image_id": "140106dfc04a275954d87d6cd9af36f0a267998bee2cd289256f7cb028561c47",
+      "sha256": "140106dfc04a275954d87d6cd9af36f0a267998bee2cd289256f7cb028561c47",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2F88%2Fda%2Fjapanese-tulip-raw-denim-jeans-raw-indigo-product-1-88da6b70.jpg?fit=max&w=460&q=60",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=men\\position=lower_garment\\hbx_men_lower_garment_140106df_20260617T062501.jpg",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=men/position=lower_garment/hbx_men_lower_garment_140106df_20260617T062501.jpg",
+      "first_seen_timestamp": "2026-06-17T06:25:01.300Z"
+    },
+    "534d2d191932ce16626561edce8f7cac4cbb42aaf75e4860f2826040fe0a4550": {
+      "image_id": "534d2d191932ce16626561edce8f7cac4cbb42aaf75e4860f2826040fe0a4550",
+      "sha256": "534d2d191932ce16626561edce8f7cac4cbb42aaf75e4860f2826040fe0a4550",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2Fd1%2F5f%2Fjapanese-tulip-raw-denim-jeans-raw-indigo-model-2-d15fde64.jpg?fit=max&w=460&q=60",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=men\\position=lower_garment\\hbx_men_lower_garment_534d2d19_20260617T062502.jpg",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=men/position=lower_garment/hbx_men_lower_garment_534d2d19_20260617T062502.jpg",
+      "first_seen_timestamp": "2026-06-17T06:25:02.823Z"
+    },
+    "59ada4ba6733bc304bc86e54db67d33c455f8e53c2961a8e2b5a4032f936ac77": {
+      "image_id": "59ada4ba6733bc304bc86e54db67d33c455f8e53c2961a8e2b5a4032f936ac77",
+      "sha256": "59ada4ba6733bc304bc86e54db67d33c455f8e53c2961a8e2b5a4032f936ac77",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/dr-martens-josef-slide-sandal-in-dark-brown/209977670-1-darkbrown?$n_640w$&wid=513&fit=constrain",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=women\\position=accessories\\asos_women_accessories_59ada4ba_20260617T071916.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=women/position=accessories/asos_women_accessories_59ada4ba_20260617T071916.avif",
+      "first_seen_timestamp": "2026-06-17T07:19:16.526Z"
+    },
+    "e09111f55b952ecffc133472c9dd8ddf5b0ff241c0627022eb20604d9d4fbca3": {
+      "image_id": "e09111f55b952ecffc133472c9dd8ddf5b0ff241c0627022eb20604d9d4fbca3",
+      "sha256": "e09111f55b952ecffc133472c9dd8ddf5b0ff241c0627022eb20604d9d4fbca3",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/dr-martens-gryphon-quad-sandals-in-brown/207782475-1-brown?$n_640w$&wid=513&fit=constrain",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=women\\position=accessories\\asos_women_accessories_e09111f5_20260617T071918.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=women/position=accessories/asos_women_accessories_e09111f5_20260617T071918.avif",
+      "first_seen_timestamp": "2026-06-17T07:19:18.619Z"
+    },
+    "2333c5b3486995b3f73a17940a6137b4619127829a12cf08419f6e73e31ca1e0": {
+      "image_id": "2333c5b3486995b3f73a17940a6137b4619127829a12cf08419f6e73e31ca1e0",
+      "sha256": "2333c5b3486995b3f73a17940a6137b4619127829a12cf08419f6e73e31ca1e0",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/dr-martens-josef-slide-sandal-in-dark-brown/209974247-1-darkbrown?$n_640w$&wid=513&fit=constrain",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=women\\position=accessories\\asos_women_accessories_2333c5b3_20260617T071920.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=women/position=accessories/asos_women_accessories_2333c5b3_20260617T071920.avif",
+      "first_seen_timestamp": "2026-06-17T07:19:20.442Z"
+    },
+    "e57308c8063bf61d74471d826924dc9bc7197c9c7c30bd17863be75e6e6fcc94": {
+      "image_id": "e57308c8063bf61d74471d826924dc9bc7197c9c7c30bd17863be75e6e6fcc94",
+      "sha256": "e57308c8063bf61d74471d826924dc9bc7197c9c7c30bd17863be75e6e6fcc94",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/dr-martens-mattison-slide-sandal-in-scarlet-red-patent/209974239-1-red?$n_640w$&wid=513&fit=constrain",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=women\\position=accessories\\asos_women_accessories_e57308c8_20260617T071923.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=women/position=accessories/asos_women_accessories_e57308c8_20260617T071923.avif",
+      "first_seen_timestamp": "2026-06-17T07:19:23.041Z"
+    },
+    "7e982a859e8ccae1311020b62925e0127bea28f34b8601f84063e419a5ffd404": {
+      "image_id": "7e982a859e8ccae1311020b62925e0127bea28f34b8601f84063e419a5ffd404",
+      "sha256": "7e982a859e8ccae1311020b62925e0127bea28f34b8601f84063e419a5ffd404",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/seqwl-storke-flat-sandals-in-brown-raffia/209725537-1-brownraffia?$n_640w$&wid=513&fit=constrain",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=women\\position=accessories\\asos_women_accessories_7e982a85_20260617T071925.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=women/position=accessories/asos_women_accessories_7e982a85_20260617T071925.avif",
+      "first_seen_timestamp": "2026-06-17T07:19:25.324Z"
+    },
+    "00e0200bb523672092ba366ebd63422ad09e4bcd4037f283d8467092b5b70a58": {
+      "image_id": "00e0200bb523672092ba366ebd63422ad09e4bcd4037f283d8467092b5b70a58",
+      "sha256": "00e0200bb523672092ba366ebd63422ad09e4bcd4037f283d8467092b5b70a58",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/london-rebel-reese-flat-sandals-with-gold-emblished-straps-in-brown-matte-jelly/209756940-1-brownmattejelly?$n_640w$&wid=513&fit=constrain",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=women\\position=accessories\\asos_women_accessories_00e0200b_20260617T071927.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=women/position=accessories/asos_women_accessories_00e0200b_20260617T071927.avif",
+      "first_seen_timestamp": "2026-06-17T07:19:27.109Z"
+    },
+    "22c919a7e038cfef5bf91a1f6dfee246034bc9db81703b0d35a6846cb0dcabeb": {
+      "image_id": "22c919a7e038cfef5bf91a1f6dfee246034bc9db81703b0d35a6846cb0dcabeb",
+      "sha256": "22c919a7e038cfef5bf91a1f6dfee246034bc9db81703b0d35a6846cb0dcabeb",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/new-look-cutout-sandal-in-white/209890776-1-white?$n_640w$&wid=513&fit=constrain",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=women\\position=accessories\\asos_women_accessories_22c919a7_20260617T071928.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=women/position=accessories/asos_women_accessories_22c919a7_20260617T071928.avif",
+      "first_seen_timestamp": "2026-06-17T07:19:28.569Z"
+    },
+    "689541cf96e138e770e8bc7ba8ba54390db1290d2ef07cb1e307b280f7df317e": {
+      "image_id": "689541cf96e138e770e8bc7ba8ba54390db1290d2ef07cb1e307b280f7df317e",
+      "sha256": "689541cf96e138e770e8bc7ba8ba54390db1290d2ef07cb1e307b280f7df317e",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/simmi-london-luna-woven-flat-sandals-in-tan/210125117-1-tanpu?$n_640w$&wid=513&fit=constrain",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=women\\position=accessories\\asos_women_accessories_689541cf_20260617T071930.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=women/position=accessories/asos_women_accessories_689541cf_20260617T071930.avif",
+      "first_seen_timestamp": "2026-06-17T07:19:30.789Z"
+    },
+    "84a9e9ba09dea2fc3777eb69ba7e8301dbdc46db32f9a75e45ecf65ab5bd5208": {
+      "image_id": "84a9e9ba09dea2fc3777eb69ba7e8301dbdc46db32f9a75e45ecf65ab5bd5208",
+      "sha256": "84a9e9ba09dea2fc3777eb69ba7e8301dbdc46db32f9a75e45ecf65ab5bd5208",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/south-beach-platform-sandals-in-chocolate/209873920-1-brown?$n_640w$&wid=513&fit=constrain",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=women\\position=accessories\\asos_women_accessories_84a9e9ba_20260617T071931.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=women/position=accessories/asos_women_accessories_84a9e9ba_20260617T071931.avif",
+      "first_seen_timestamp": "2026-06-17T07:19:31.773Z"
+    },
+    "e0e55b95db54bd0068b6cbfe4d5a40bcfabad8551bcdb7b8735ec18e9fbe05aa": {
+      "image_id": "e0e55b95db54bd0068b6cbfe4d5a40bcfabad8551bcdb7b8735ec18e9fbe05aa",
+      "sha256": "e0e55b95db54bd0068b6cbfe4d5a40bcfabad8551bcdb7b8735ec18e9fbe05aa",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/raid-callen-espadrille-wedge-sandals-in-gold/209768074-1-goldpu?$n_640w$&wid=513&fit=constrain",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=women\\position=accessories\\asos_women_accessories_e0e55b95_20260617T071933.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=women/position=accessories/asos_women_accessories_e0e55b95_20260617T071933.avif",
+      "first_seen_timestamp": "2026-06-17T07:19:33.631Z"
+    },
+    "540bcb5c3136d536c910273a606afa9d25b3ac5b6099413184b4d973e1f5836e": {
+      "image_id": "540bcb5c3136d536c910273a606afa9d25b3ac5b6099413184b4d973e1f5836e",
+      "sha256": "540bcb5c3136d536c910273a606afa9d25b3ac5b6099413184b4d973e1f5836e",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "revolve",
+      "first_seen_image_url": "https://is4.revolveassets.com/images/up/2026/June/061526_RW_Nav_NewToday_RedWhiteCute.jpg",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=revolve\\category=women\\position=accessories\\revolve_women_accessories_540bcb5c_20260617T072041.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=revolve/category=women/position=accessories/revolve_women_accessories_540bcb5c_20260617T072041.avif",
+      "first_seen_timestamp": "2026-06-17T07:20:41.618Z"
+    },
+    "f11c8f110e06802c806b3b545237ab09d8184593ebefa1c8bddf288e0aee91fe": {
+      "image_id": "f11c8f110e06802c806b3b545237ab09d8184593ebefa1c8bddf288e0aee91fe",
+      "sha256": "f11c8f110e06802c806b3b545237ab09d8184593ebefa1c8bddf288e0aee91fe",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "revolve",
+      "first_seen_image_url": "https://is4.revolveassets.com/images/up/2026/June/061526_RW_Nav_NewToday_RedWhiteCute_2x.jpg",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=revolve\\category=women\\position=accessories\\revolve_women_accessories_f11c8f11_20260617T072043.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=revolve/category=women/position=accessories/revolve_women_accessories_f11c8f11_20260617T072043.avif",
+      "first_seen_timestamp": "2026-06-17T07:20:43.877Z"
+    },
+    "e896326df2933d936388f9a3e7bf7fd2e18afbe5cf977f2f8cf5b92e8e0951f2": {
+      "image_id": "e896326df2933d936388f9a3e7bf7fd2e18afbe5cf977f2f8cf5b92e8e0951f2",
+      "sha256": "e896326df2933d936388f9a3e7bf7fd2e18afbe5cf977f2f8cf5b92e8e0951f2",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "revolve",
+      "first_seen_image_url": "https://is4.revolveassets.com/images/up/2026/June/061526_RW_Nav_NewToday_RichGirlSummer.jpg",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=revolve\\category=women\\position=accessories\\revolve_women_accessories_e896326d_20260617T072046.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=revolve/category=women/position=accessories/revolve_women_accessories_e896326d_20260617T072046.avif",
+      "first_seen_timestamp": "2026-06-17T07:20:46.309Z"
+    },
+    "75eda1bc80d3942a4785d605454cf85c0c79dcc0c5ea53db81af057a18820656": {
+      "image_id": "75eda1bc80d3942a4785d605454cf85c0c79dcc0c5ea53db81af057a18820656",
+      "sha256": "75eda1bc80d3942a4785d605454cf85c0c79dcc0c5ea53db81af057a18820656",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "revolve",
+      "first_seen_image_url": "https://is4.revolveassets.com/images/up/2026/June/061526_RW_Nav_NewToday_WorldSoccerSZN_1x.jpg",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=revolve\\category=women\\position=accessories\\revolve_women_accessories_75eda1bc_20260617T072047.webp",
+      "original_s3_key": "raw-images/week=2026-W25/portal=revolve/category=women/position=accessories/revolve_women_accessories_75eda1bc_20260617T072047.webp",
+      "first_seen_timestamp": "2026-06-17T07:20:47.726Z"
+    },
+    "c397a359cf9ce61f95a04b9024720fa9895ce102f7d42bcaea09b0ea90656ad4": {
+      "image_id": "c397a359cf9ce61f95a04b9024720fa9895ce102f7d42bcaea09b0ea90656ad4",
+      "sha256": "c397a359cf9ce61f95a04b9024720fa9895ce102f7d42bcaea09b0ea90656ad4",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "revolve",
+      "first_seen_image_url": "https://is4.revolveassets.com/images/up/2026/June/061526_RW_Nav_NewToday_WorldSoccerSZN_2x.jpg",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=revolve\\category=women\\position=accessories\\revolve_women_accessories_c397a359_20260617T072049.jpg",
+      "original_s3_key": "raw-images/week=2026-W25/portal=revolve/category=women/position=accessories/revolve_women_accessories_c397a359_20260617T072049.jpg",
+      "first_seen_timestamp": "2026-06-17T07:20:49.699Z"
+    },
+    "ec7cf657bc779da59b26070785cccc6cceb18614edeed5d9ce11d3b3cff2fbc8": {
+      "image_id": "ec7cf657bc779da59b26070785cccc6cceb18614edeed5d9ce11d3b3cff2fbc8",
+      "sha256": "ec7cf657bc779da59b26070785cccc6cceb18614edeed5d9ce11d3b3cff2fbc8",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "revolve",
+      "first_seen_image_url": "https://is4.revolveassets.com/images/up/2026/June/061526_RW_Nav_Clothing_EuroChicVibes.jpg",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=revolve\\category=women\\position=accessories\\revolve_women_accessories_ec7cf657_20260617T072051.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=revolve/category=women/position=accessories/revolve_women_accessories_ec7cf657_20260617T072051.avif",
+      "first_seen_timestamp": "2026-06-17T07:20:51.230Z"
+    },
+    "fb57cee227bcbaf5cd8bac2a877676ec95d06e0783a66428833b2161a2fedf31": {
+      "image_id": "fb57cee227bcbaf5cd8bac2a877676ec95d06e0783a66428833b2161a2fedf31",
+      "sha256": "fb57cee227bcbaf5cd8bac2a877676ec95d06e0783a66428833b2161a2fedf31",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "revolve",
+      "first_seen_image_url": "https://is4.revolveassets.com/images/up/2026/June/061526_RW_Nav_Clothing_EuroChicVibes_2x.jpg",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=revolve\\category=women\\position=accessories\\revolve_women_accessories_fb57cee2_20260617T072052.webp",
+      "original_s3_key": "raw-images/week=2026-W25/portal=revolve/category=women/position=accessories/revolve_women_accessories_fb57cee2_20260617T072052.webp",
+      "first_seen_timestamp": "2026-06-17T07:20:52.787Z"
+    },
+    "19b45680de6ca571ff94c070b0b2077eeb70d0e44080461e49500f89ea601160": {
+      "image_id": "19b45680de6ca571ff94c070b0b2077eeb70d0e44080461e49500f89ea601160",
+      "sha256": "19b45680de6ca571ff94c070b0b2077eeb70d0e44080461e49500f89ea601160",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "revolve",
+      "first_seen_image_url": "https://is4.revolveassets.com/images/up/2026/June/061526_RW_Nav_Clothing_WeekInOutfits.jpg",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=revolve\\category=women\\position=accessories\\revolve_women_accessories_19b45680_20260617T072054.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=revolve/category=women/position=accessories/revolve_women_accessories_19b45680_20260617T072054.avif",
+      "first_seen_timestamp": "2026-06-17T07:20:54.174Z"
+    },
+    "aa47f5c9a1094b8c9ad29d0d8b0de9f466049c7958dc8718b87a7147d2ddb70b": {
+      "image_id": "aa47f5c9a1094b8c9ad29d0d8b0de9f466049c7958dc8718b87a7147d2ddb70b",
+      "sha256": "aa47f5c9a1094b8c9ad29d0d8b0de9f466049c7958dc8718b87a7147d2ddb70b",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "revolve",
+      "first_seen_image_url": "https://is4.revolveassets.com/images/up/2026/June/061526_RW_Nav_Clothing_WeekInOutfits_2x.jpg",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=revolve\\category=women\\position=accessories\\revolve_women_accessories_aa47f5c9_20260617T072056.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=revolve/category=women/position=accessories/revolve_women_accessories_aa47f5c9_20260617T072056.avif",
+      "first_seen_timestamp": "2026-06-17T07:20:56.518Z"
+    },
+    "eb2d2d104880bd5d2c0273aab24a863c9b04bb7f90c7cd5fefdeadc34f6a11a0": {
+      "image_id": "eb2d2d104880bd5d2c0273aab24a863c9b04bb7f90c7cd5fefdeadc34f6a11a0",
+      "sha256": "eb2d2d104880bd5d2c0273aab24a863c9b04bb7f90c7cd5fefdeadc34f6a11a0",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "revolve",
+      "first_seen_image_url": "https://is4.revolveassets.com/images/up/2026/June/061526_RW_Nav_Dresses_NewSummerDresses.jpg",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=revolve\\category=women\\position=accessories\\revolve_women_accessories_eb2d2d10_20260617T072058.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=revolve/category=women/position=accessories/revolve_women_accessories_eb2d2d10_20260617T072058.avif",
+      "first_seen_timestamp": "2026-06-17T07:20:58.983Z"
+    },
+    "e62789da7a6c2c058d13615a47de500c0dceb5140ab3274063add9d8a8c4fc72": {
+      "image_id": "e62789da7a6c2c058d13615a47de500c0dceb5140ab3274063add9d8a8c4fc72",
+      "sha256": "e62789da7a6c2c058d13615a47de500c0dceb5140ab3274063add9d8a8c4fc72",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hm",
+      "first_seen_image_url": "https://image.hm.com/assets/hm/9c/70/9c706b1f4ff9dc85d017be68db4bb01d391b8265.jpg?imwidth=128",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hm\\category=women\\position=accessories\\hm_women_accessories_e62789da_20260617T072753.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hm/category=women/position=accessories/hm_women_accessories_e62789da_20260617T072753.avif",
+      "first_seen_timestamp": "2026-06-17T07:27:53.682Z"
+    },
+    "3c6c8a4019c7a612f53dec3b9ea485b43281f518a6649f65376f0b587f75d22e": {
+      "image_id": "3c6c8a4019c7a612f53dec3b9ea485b43281f518a6649f65376f0b587f75d22e",
+      "sha256": "3c6c8a4019c7a612f53dec3b9ea485b43281f518a6649f65376f0b587f75d22e",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hm",
+      "first_seen_image_url": "https://image.hm.com/assets/hm/9c/70/9c706b1f4ff9dc85d017be68db4bb01d391b8265.jpg?imwidth=1536",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hm\\category=women\\position=accessories\\hm_women_accessories_3c6c8a40_20260617T072755.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hm/category=women/position=accessories/hm_women_accessories_3c6c8a40_20260617T072755.avif",
+      "first_seen_timestamp": "2026-06-17T07:27:55.750Z"
+    },
+    "92d31b3a69da38b2c3dbc1fb7fad2de1b38a6991b118726a3358a515dd38975a": {
+      "image_id": "92d31b3a69da38b2c3dbc1fb7fad2de1b38a6991b118726a3358a515dd38975a",
+      "sha256": "92d31b3a69da38b2c3dbc1fb7fad2de1b38a6991b118726a3358a515dd38975a",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hm",
+      "first_seen_image_url": "https://image.hm.com/assets/hm/9c/70/9c706b1f4ff9dc85d017be68db4bb01d391b8265.jpg?imwidth=48",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hm\\category=women\\position=accessories\\hm_women_accessories_92d31b3a_20260617T072757.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hm/category=women/position=accessories/hm_women_accessories_92d31b3a_20260617T072757.avif",
+      "first_seen_timestamp": "2026-06-17T07:27:57.106Z"
+    },
+    "ac2d8c4e46197cdd6b4bf0b268d8d406953f3b553c907ad5d79324ac1e0b48f0": {
+      "image_id": "ac2d8c4e46197cdd6b4bf0b268d8d406953f3b553c907ad5d79324ac1e0b48f0",
+      "sha256": "ac2d8c4e46197cdd6b4bf0b268d8d406953f3b553c907ad5d79324ac1e0b48f0",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hm",
+      "first_seen_image_url": "https://image.hm.com/assets/hm/9c/70/9c706b1f4ff9dc85d017be68db4bb01d391b8265.jpg?imwidth=64",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hm\\category=women\\position=accessories\\hm_women_accessories_ac2d8c4e_20260617T072759.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hm/category=women/position=accessories/hm_women_accessories_ac2d8c4e_20260617T072759.avif",
+      "first_seen_timestamp": "2026-06-17T07:27:59.320Z"
+    },
+    "0c7ad02b5f348bd44a5b61b76aa0d4ffbfe9c82518b925d7e6f3797e88b84901": {
+      "image_id": "0c7ad02b5f348bd44a5b61b76aa0d4ffbfe9c82518b925d7e6f3797e88b84901",
+      "sha256": "0c7ad02b5f348bd44a5b61b76aa0d4ffbfe9c82518b925d7e6f3797e88b84901",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hm",
+      "first_seen_image_url": "https://image.hm.com/assets/hm/9c/70/9c706b1f4ff9dc85d017be68db4bb01d391b8265.jpg?imwidth=256",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hm\\category=women\\position=accessories\\hm_women_accessories_0c7ad02b_20260617T072803.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hm/category=women/position=accessories/hm_women_accessories_0c7ad02b_20260617T072803.avif",
+      "first_seen_timestamp": "2026-06-17T07:28:03.436Z"
+    },
+    "6fa9a9ed678d6a0a0eacf8a42b28c54d4722c098c4d12dcbbc7d8c31d9ae9a73": {
+      "image_id": "6fa9a9ed678d6a0a0eacf8a42b28c54d4722c098c4d12dcbbc7d8c31d9ae9a73",
+      "sha256": "6fa9a9ed678d6a0a0eacf8a42b28c54d4722c098c4d12dcbbc7d8c31d9ae9a73",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hm",
+      "first_seen_image_url": "https://image.hm.com/assets/hm/9c/70/9c706b1f4ff9dc85d017be68db4bb01d391b8265.jpg?imwidth=384",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hm\\category=women\\position=accessories\\hm_women_accessories_6fa9a9ed_20260617T072806.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hm/category=women/position=accessories/hm_women_accessories_6fa9a9ed_20260617T072806.avif",
+      "first_seen_timestamp": "2026-06-17T07:28:06.354Z"
+    },
+    "8c0f23f1decc7a06b2f687de4ea4afc12821e4fcb15b0d6251b7314413d99f48": {
+      "image_id": "8c0f23f1decc7a06b2f687de4ea4afc12821e4fcb15b0d6251b7314413d99f48",
+      "sha256": "8c0f23f1decc7a06b2f687de4ea4afc12821e4fcb15b0d6251b7314413d99f48",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hm",
+      "first_seen_image_url": "https://image.hm.com/assets/hm/9c/70/9c706b1f4ff9dc85d017be68db4bb01d391b8265.jpg?imwidth=564",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hm\\category=women\\position=accessories\\hm_women_accessories_8c0f23f1_20260617T072810.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hm/category=women/position=accessories/hm_women_accessories_8c0f23f1_20260617T072810.avif",
+      "first_seen_timestamp": "2026-06-17T07:28:10.599Z"
+    },
+    "0141be99f482a41578fc669108d3af2518dab992c54a8dfd6e0bf93892e82da7": {
+      "image_id": "0141be99f482a41578fc669108d3af2518dab992c54a8dfd6e0bf93892e82da7",
+      "sha256": "0141be99f482a41578fc669108d3af2518dab992c54a8dfd6e0bf93892e82da7",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "vogue",
+      "first_seen_image_url": "https://assets.vogue.com/photos/68b06b08dad02a736593201e/original/pass/ROS%20Panel%20A_Rollover_Site_O&O_Desktop_Mobile_2x.gif?format=original",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=vogue\\category=women\\position=unknown\\vogue_women_unknown_0141be99_20260617T072855.gif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=vogue/category=women/position=unknown/vogue_women_unknown_0141be99_20260617T072855.gif",
+      "first_seen_timestamp": "2026-06-17T07:28:55.711Z"
+    },
+    "f089ef1c05c8ab279b76a7eda3f2972c3ccaa9bba698f206cafff179b94c364e": {
+      "image_id": "f089ef1c05c8ab279b76a7eda3f2972c3ccaa9bba698f206cafff179b94c364e",
+      "sha256": "f089ef1c05c8ab279b76a7eda3f2972c3ccaa9bba698f206cafff179b94c364e",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "vogue",
+      "first_seen_image_url": "https://assets.vogue.com/photos/69a08d63d79e681c7640784f/3:4/w_640,c_limit/CSG_VOGUE_SS26_007_sRGB.jpeg",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=vogue\\category=women\\position=unknown\\vogue_women_unknown_f089ef1c_20260617T072856.webp",
+      "original_s3_key": "raw-images/week=2026-W25/portal=vogue/category=women/position=unknown/vogue_women_unknown_f089ef1c_20260617T072856.webp",
+      "first_seen_timestamp": "2026-06-17T07:28:56.571Z"
+    },
+    "7b5872090ae8ed0ae0eec461aab106820fd7f4fe362651f902776902ed275970": {
+      "image_id": "7b5872090ae8ed0ae0eec461aab106820fd7f4fe362651f902776902ed275970",
+      "sha256": "7b5872090ae8ed0ae0eec461aab106820fd7f4fe362651f902776902ed275970",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "vogue",
+      "first_seen_image_url": "https://assets.vogue.com/photos/69a08d63d79e681c7640784f/3:4/w_748%2Cc_limit/CSG_VOGUE_SS26_007_sRGB.jpeg",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=vogue\\category=women\\position=unknown\\vogue_women_unknown_7b587209_20260617T072858.webp",
+      "original_s3_key": "raw-images/week=2026-W25/portal=vogue/category=women/position=unknown/vogue_women_unknown_7b587209_20260617T072858.webp",
+      "first_seen_timestamp": "2026-06-17T07:28:58.104Z"
+    },
+    "743f60af007403ba415c22a0efec0df090eb2065ce2ac44982f53ef96057f51d": {
+      "image_id": "743f60af007403ba415c22a0efec0df090eb2065ce2ac44982f53ef96057f51d",
+      "sha256": "743f60af007403ba415c22a0efec0df090eb2065ce2ac44982f53ef96057f51d",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "vogue",
+      "first_seen_image_url": "https://assets.vogue.com/photos/68d43507fac80c2cdf188041/3:4/w_640,c_limit/skirts.jpg",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=vogue\\category=women\\position=unknown\\vogue_women_unknown_743f60af_20260617T072859.webp",
+      "original_s3_key": "raw-images/week=2026-W25/portal=vogue/category=women/position=unknown/vogue_women_unknown_743f60af_20260617T072859.webp",
+      "first_seen_timestamp": "2026-06-17T07:28:59.233Z"
+    },
+    "efefee5fb896e1078635bc16e971a3f42eb2dfba98f62c4ccfe9234c5a6c3912": {
+      "image_id": "efefee5fb896e1078635bc16e971a3f42eb2dfba98f62c4ccfe9234c5a6c3912",
+      "sha256": "efefee5fb896e1078635bc16e971a3f42eb2dfba98f62c4ccfe9234c5a6c3912",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "vogue",
+      "first_seen_image_url": "https://assets.vogue.com/photos/68d43507fac80c2cdf188041/3:4/w_748%2Cc_limit/skirts.jpg",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=vogue\\category=women\\position=unknown\\vogue_women_unknown_efefee5f_20260617T072900.webp",
+      "original_s3_key": "raw-images/week=2026-W25/portal=vogue/category=women/position=unknown/vogue_women_unknown_efefee5f_20260617T072900.webp",
+      "first_seen_timestamp": "2026-06-17T07:29:00.896Z"
+    },
+    "dcefb3afff35b63c2afc4ac53f4a47cb985620ca4fbd731fd5108db970c49853": {
+      "image_id": "dcefb3afff35b63c2afc4ac53f4a47cb985620ca4fbd731fd5108db970c49853",
+      "sha256": "dcefb3afff35b63c2afc4ac53f4a47cb985620ca4fbd731fd5108db970c49853",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "vogue",
+      "first_seen_image_url": "https://assets.vogue.com/photos/69f38065505c96205ff2ba7c/3:4/w_640,c_limit/260416_VOGUE_SV_049.jpg",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=vogue\\category=women\\position=unknown\\vogue_women_unknown_dcefb3af_20260617T072903.webp",
+      "original_s3_key": "raw-images/week=2026-W25/portal=vogue/category=women/position=unknown/vogue_women_unknown_dcefb3af_20260617T072903.webp",
+      "first_seen_timestamp": "2026-06-17T07:29:03.101Z"
+    },
+    "f4b77e8a00d02f770734979ec6b6021428d638ece0e6348db27ca71a16abb723": {
+      "image_id": "f4b77e8a00d02f770734979ec6b6021428d638ece0e6348db27ca71a16abb723",
+      "sha256": "f4b77e8a00d02f770734979ec6b6021428d638ece0e6348db27ca71a16abb723",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "vogue",
+      "first_seen_image_url": "https://assets.vogue.com/photos/69f38065505c96205ff2ba7c/3:4/w_748%2Cc_limit/260416_VOGUE_SV_049.jpg",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=vogue\\category=women\\position=unknown\\vogue_women_unknown_f4b77e8a_20260617T072904.webp",
+      "original_s3_key": "raw-images/week=2026-W25/portal=vogue/category=women/position=unknown/vogue_women_unknown_f4b77e8a_20260617T072904.webp",
+      "first_seen_timestamp": "2026-06-17T07:29:04.552Z"
+    },
+    "b2891b14341174f998369686c21aeedebd7fd0cbd7093361b82defefb5908e1f": {
+      "image_id": "b2891b14341174f998369686c21aeedebd7fd0cbd7093361b82defefb5908e1f",
+      "sha256": "b2891b14341174f998369686c21aeedebd7fd0cbd7093361b82defefb5908e1f",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "vogue",
+      "first_seen_image_url": "https://assets.vogue.com/photos/69f3d5c25dc6c8071efd3f56/3:4/w_640,c_limit/260416_VOGUE_SV_571.jpg",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=vogue\\category=women\\position=footwear\\vogue_women_footwear_b2891b14_20260617T072905.webp",
+      "original_s3_key": "raw-images/week=2026-W25/portal=vogue/category=women/position=footwear/vogue_women_footwear_b2891b14_20260617T072905.webp",
+      "first_seen_timestamp": "2026-06-17T07:29:05.654Z"
+    },
+    "ba18725b0ac71464da6d0973f88bc5224204585828da87043e6345a7edf0a558": {
+      "image_id": "ba18725b0ac71464da6d0973f88bc5224204585828da87043e6345a7edf0a558",
+      "sha256": "ba18725b0ac71464da6d0973f88bc5224204585828da87043e6345a7edf0a558",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "vogue",
+      "first_seen_image_url": "https://assets.vogue.com/photos/69f3d5c25dc6c8071efd3f56/3:4/w_748%2Cc_limit/260416_VOGUE_SV_571.jpg",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=vogue\\category=women\\position=footwear\\vogue_women_footwear_ba18725b_20260617T072907.webp",
+      "original_s3_key": "raw-images/week=2026-W25/portal=vogue/category=women/position=footwear/vogue_women_footwear_ba18725b_20260617T072907.webp",
+      "first_seen_timestamp": "2026-06-17T07:29:07.932Z"
+    },
+    "77ec82f7db5b749364a12bebfec351f6f4449e192f12f5ec7ed09efb93814bc9": {
+      "image_id": "77ec82f7db5b749364a12bebfec351f6f4449e192f12f5ec7ed09efb93814bc9",
+      "sha256": "77ec82f7db5b749364a12bebfec351f6f4449e192f12f5ec7ed09efb93814bc9",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "vogue",
+      "first_seen_image_url": "https://assets.vogue.com/photos/69f4abbf19394e3b59f1bffa/3:4/w_640,c_limit/260416_VOGUE_SV_556_UPD.jpg",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=vogue\\category=women\\position=unknown\\vogue_women_unknown_77ec82f7_20260617T072909.webp",
+      "original_s3_key": "raw-images/week=2026-W25/portal=vogue/category=women/position=unknown/vogue_women_unknown_77ec82f7_20260617T072909.webp",
+      "first_seen_timestamp": "2026-06-17T07:29:09.573Z"
+    },
+    "afba48a77a76d462edffda96b169df75eba2f21c05e34b557c4694a756b3ea5e": {
+      "image_id": "afba48a77a76d462edffda96b169df75eba2f21c05e34b557c4694a756b3ea5e",
+      "sha256": "afba48a77a76d462edffda96b169df75eba2f21c05e34b557c4694a756b3ea5e",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "mango",
+      "first_seen_image_url": "https://media.mango.com/is/image/punto/37071449-20-900?wid=368&hei=515&fit=crop",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=mango\\category=women\\position=unknown\\mango_women_unknown_afba48a7_20260617T072918.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=mango/category=women/position=unknown/mango_women_unknown_afba48a7_20260617T072918.avif",
+      "first_seen_timestamp": "2026-06-17T07:29:18.682Z"
+    },
+    "08c4ee6846bdb119557df9948dfef87f179ac66156099b63d72ebdb33395de90": {
+      "image_id": "08c4ee6846bdb119557df9948dfef87f179ac66156099b63d72ebdb33395de90",
+      "sha256": "08c4ee6846bdb119557df9948dfef87f179ac66156099b63d72ebdb33395de90",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "mango",
+      "first_seen_image_url": "https://media.mango.com/is/image/punto/37071449-20-900?wid=2048&hei=2867&fit=crop",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=mango\\category=women\\position=unknown\\mango_women_unknown_08c4ee68_20260617T072921.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=mango/category=women/position=unknown/mango_women_unknown_08c4ee68_20260617T072921.avif",
+      "first_seen_timestamp": "2026-06-17T07:29:21.332Z"
+    },
+    "3516e9e756e21db7a189f1aa5a6cd96c6078d1bdcea3a3e968b18fa585b48874": {
+      "image_id": "3516e9e756e21db7a189f1aa5a6cd96c6078d1bdcea3a3e968b18fa585b48874",
+      "sha256": "3516e9e756e21db7a189f1aa5a6cd96c6078d1bdcea3a3e968b18fa585b48874",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "mango",
+      "first_seen_image_url": "https://media.mango.com/is/image/punto/37071449-20-900?wid=70&hei=98&fit=crop",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=mango\\category=women\\position=unknown\\mango_women_unknown_3516e9e7_20260617T072923.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=mango/category=women/position=unknown/mango_women_unknown_3516e9e7_20260617T072923.avif",
+      "first_seen_timestamp": "2026-06-17T07:29:23.984Z"
+    },
+    "b4a4a517a89a56414cdcd596abf76649058d4079dbaf2e8fb529a20bc76f9cff": {
+      "image_id": "b4a4a517a89a56414cdcd596abf76649058d4079dbaf2e8fb529a20bc76f9cff",
+      "sha256": "b4a4a517a89a56414cdcd596abf76649058d4079dbaf2e8fb529a20bc76f9cff",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "mango",
+      "first_seen_image_url": "https://media.mango.com/is/image/punto/37071449-20-900?wid=100&hei=140&fit=crop",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=mango\\category=women\\position=unknown\\mango_women_unknown_b4a4a517_20260617T072926.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=mango/category=women/position=unknown/mango_women_unknown_b4a4a517_20260617T072926.avif",
+      "first_seen_timestamp": "2026-06-17T07:29:26.388Z"
+    },
+    "edf2a911c035985fe79055f3549415cecab35c843ef3e8eeb01b5eea018f4e1e": {
+      "image_id": "edf2a911c035985fe79055f3549415cecab35c843ef3e8eeb01b5eea018f4e1e",
+      "sha256": "edf2a911c035985fe79055f3549415cecab35c843ef3e8eeb01b5eea018f4e1e",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "mango",
+      "first_seen_image_url": "https://media.mango.com/is/image/punto/37071449-20-900?wid=172&hei=240&fit=crop",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=mango\\category=women\\position=unknown\\mango_women_unknown_edf2a911_20260617T072928.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=mango/category=women/position=unknown/mango_women_unknown_edf2a911_20260617T072928.avif",
+      "first_seen_timestamp": "2026-06-17T07:29:28.743Z"
+    },
+    "b03c6617d881a7e2f970d0999aca8c4cf2dc8659caace8cd979c7c0982d1ccbd": {
+      "image_id": "b03c6617d881a7e2f970d0999aca8c4cf2dc8659caace8cd979c7c0982d1ccbd",
+      "sha256": "b03c6617d881a7e2f970d0999aca8c4cf2dc8659caace8cd979c7c0982d1ccbd",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "mango",
+      "first_seen_image_url": "https://media.mango.com/is/image/punto/37071449-20-900?wid=280&hei=392&fit=crop",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=mango\\category=women\\position=unknown\\mango_women_unknown_b03c6617_20260617T072930.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=mango/category=women/position=unknown/mango_women_unknown_b03c6617_20260617T072930.avif",
+      "first_seen_timestamp": "2026-06-17T07:29:30.427Z"
+    },
+    "34d358a8f2d9c15decaaf2c20d567094636f51dce50b2cdad9794ad442366acd": {
+      "image_id": "34d358a8f2d9c15decaaf2c20d567094636f51dce50b2cdad9794ad442366acd",
+      "sha256": "34d358a8f2d9c15decaaf2c20d567094636f51dce50b2cdad9794ad442366acd",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "mango",
+      "first_seen_image_url": "https://media.mango.com/is/image/punto/37071449-20-900?wid=320&hei=448&fit=crop",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=mango\\category=women\\position=unknown\\mango_women_unknown_34d358a8_20260617T072931.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=mango/category=women/position=unknown/mango_women_unknown_34d358a8_20260617T072931.avif",
+      "first_seen_timestamp": "2026-06-17T07:29:31.748Z"
+    },
+    "3043717071e211cdeec20427936a76463b43a4979d6dc390cdb52f6c2215fc72": {
+      "image_id": "3043717071e211cdeec20427936a76463b43a4979d6dc390cdb52f6c2215fc72",
+      "sha256": "3043717071e211cdeec20427936a76463b43a4979d6dc390cdb52f6c2215fc72",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "mango",
+      "first_seen_image_url": "https://media.mango.com/is/image/punto/37071449-20-900?wid=429&hei=600&fit=crop",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=mango\\category=women\\position=unknown\\mango_women_unknown_30437170_20260617T072933.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=mango/category=women/position=unknown/mango_women_unknown_30437170_20260617T072933.avif",
+      "first_seen_timestamp": "2026-06-17T07:29:33.599Z"
+    },
+    "69f87dcbdfdd9271de91670968ff245c69c6d551f69488a34aec38b8a9d73123": {
+      "image_id": "69f87dcbdfdd9271de91670968ff245c69c6d551f69488a34aec38b8a9d73123",
+      "sha256": "69f87dcbdfdd9271de91670968ff245c69c6d551f69488a34aec38b8a9d73123",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "mango",
+      "first_seen_image_url": "https://media.mango.com/is/image/punto/37071449-20-900?wid=480&hei=672&fit=crop",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=mango\\category=women\\position=unknown\\mango_women_unknown_69f87dcb_20260617T072934.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=mango/category=women/position=unknown/mango_women_unknown_69f87dcb_20260617T072934.avif",
+      "first_seen_timestamp": "2026-06-17T07:29:34.906Z"
+    },
+    "f9b39a07285007a38cf8b32989b375f1fe6e110184fa786b6e5dc38a6b684019": {
+      "image_id": "f9b39a07285007a38cf8b32989b375f1fe6e110184fa786b6e5dc38a6b684019",
+      "sha256": "f9b39a07285007a38cf8b32989b375f1fe6e110184fa786b6e5dc38a6b684019",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "mango",
+      "first_seen_image_url": "https://media.mango.com/is/image/punto/37071449-20-900?wid=600&hei=840&fit=crop",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=mango\\category=women\\position=unknown\\mango_women_unknown_f9b39a07_20260617T072937.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=mango/category=women/position=unknown/mango_women_unknown_f9b39a07_20260617T072937.avif",
+      "first_seen_timestamp": "2026-06-17T07:29:37.519Z"
+    },
+    "6ff60eea1ffddbd10db35d8cff08310f5992f0b0d7b4de9799285edb37603a2d": {
+      "image_id": "6ff60eea1ffddbd10db35d8cff08310f5992f0b0d7b4de9799285edb37603a2d",
+      "sha256": "6ff60eea1ffddbd10db35d8cff08310f5992f0b0d7b4de9799285edb37603a2d",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "zara",
+      "first_seen_image_url": "https://static.zara.net/assets/public/d721/fe32/51fd4b7fade4/4fdad6baacea/image-landscape-4-web-fill-7776ecfd-5d71-4e2f-9fc9-951797450c02-default_0/image-landscape-4-web-fill-7776ecfd-5d71-4e2f-9fc9-951797450c02-default_0.jpg?ts=1781280051312&w=1349",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=zara\\category=women\\position=unknown\\zara_women_unknown_6ff60eea_20260617T085826.jpg",
+      "original_s3_key": "raw-images/week=2026-W25/portal=zara/category=women/position=unknown/zara_women_unknown_6ff60eea_20260617T085826.jpg",
+      "first_seen_timestamp": "2026-06-17T08:58:26.950Z"
+    },
+    "1b62a7fb7ff23d17071b618e2b99f24934bcb6dfbd754546c948bca18a1a7fbb": {
+      "image_id": "1b62a7fb7ff23d17071b618e2b99f24934bcb6dfbd754546c948bca18a1a7fbb",
+      "sha256": "1b62a7fb7ff23d17071b618e2b99f24934bcb6dfbd754546c948bca18a1a7fbb",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "zara",
+      "first_seen_image_url": "https://static.zara.net/stdstatic/8.24.1/images/transparent-background.png",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=zara\\category=women\\position=unknown\\zara_women_unknown_1b62a7fb_20260617T085841.png",
+      "original_s3_key": "raw-images/week=2026-W25/portal=zara/category=women/position=unknown/zara_women_unknown_1b62a7fb_20260617T085841.png",
+      "first_seen_timestamp": "2026-06-17T08:58:41.812Z"
+    },
+    "2e4a5c075c0b07652cf9b20981189817400185e46ffb726f6cd035cbe041999f": {
+      "image_id": "2e4a5c075c0b07652cf9b20981189817400185e46ffb726f6cd035cbe041999f",
+      "sha256": "2e4a5c075c0b07652cf9b20981189817400185e46ffb726f6cd035cbe041999f",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "zara",
+      "first_seen_image_url": "https://cdn.cookielaw.org/logos/5435e8e3-1f77-4efd-bb7e-591b5a6e876e/d7899571-c1e4-4d71-8e87-09246e838e5d/d5b1d450-62b7-4f62-94ba-f9835c6495ed/Standard.png",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=zara\\category=women\\position=unknown\\zara_women_unknown_2e4a5c07_20260617T085847.png",
+      "original_s3_key": "raw-images/week=2026-W25/portal=zara/category=women/position=unknown/zara_women_unknown_2e4a5c07_20260617T085847.png",
+      "first_seen_timestamp": "2026-06-17T08:58:47.604Z"
+    },
+    "fab413092326f842810feb0e2f27d3a61199d270709c88a9534b94bc90fb8a82": {
+      "image_id": "fab413092326f842810feb0e2f27d3a61199d270709c88a9534b94bc90fb8a82",
+      "sha256": "fab413092326f842810feb0e2f27d3a61199d270709c88a9534b94bc90fb8a82",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "zara",
+      "first_seen_image_url": "https://static.zara.net/assets/public/6b64/f6cf/52cc4dc395b2/bca2799a83ee/05070904052-e1/05070904052-e1.jpg?ts=1766058285794&w=188",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=zara\\category=men\\position=unknown\\zara_men_unknown_fab41309_20260617T085922.jpg",
+      "original_s3_key": "raw-images/week=2026-W25/portal=zara/category=men/position=unknown/zara_men_unknown_fab41309_20260617T085922.jpg",
+      "first_seen_timestamp": "2026-06-17T08:59:22.131Z"
+    },
+    "9e3a661939fbe5f70bcf5c9b7d2745443fc1be9c0e2cfccda01fb65f1ac48758": {
+      "image_id": "9e3a661939fbe5f70bcf5c9b7d2745443fc1be9c0e2cfccda01fb65f1ac48758",
+      "sha256": "9e3a661939fbe5f70bcf5c9b7d2745443fc1be9c0e2cfccda01fb65f1ac48758",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "zara",
+      "first_seen_image_url": "https://static.zara.net/assets/public/384b/81a6/63474c2ba2b7/9195fbbfd308/05070903052-e1/05070903052-e1.jpg?ts=1766392626254&w=188",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=zara\\category=men\\position=unknown\\zara_men_unknown_9e3a6619_20260617T085924.jpg",
+      "original_s3_key": "raw-images/week=2026-W25/portal=zara/category=men/position=unknown/zara_men_unknown_9e3a6619_20260617T085924.jpg",
+      "first_seen_timestamp": "2026-06-17T08:59:24.265Z"
+    },
+    "e6548a2ebed1b799beda6db12b394c4dbb64ce8b749c8b2d03e6676b66031d5f": {
+      "image_id": "e6548a2ebed1b799beda6db12b394c4dbb64ce8b749c8b2d03e6676b66031d5f",
+      "sha256": "e6548a2ebed1b799beda6db12b394c4dbb64ce8b749c8b2d03e6676b66031d5f",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "zara",
+      "first_seen_image_url": "https://static.zara.net/assets/public/9e73/0560/bd5b47558a8d/748c301070d9/01887410250-e1/01887410250-e1.jpg?ts=1765797809122&w=188",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=zara\\category=men\\position=unknown\\zara_men_unknown_e6548a2e_20260617T085926.jpg",
+      "original_s3_key": "raw-images/week=2026-W25/portal=zara/category=men/position=unknown/zara_men_unknown_e6548a2e_20260617T085926.jpg",
+      "first_seen_timestamp": "2026-06-17T08:59:26.869Z"
+    },
+    "a6d557b12dd5f1760720c153749904fe82f249e94dbe79ef627db36e3dc1c40f": {
+      "image_id": "a6d557b12dd5f1760720c153749904fe82f249e94dbe79ef627db36e3dc1c40f",
+      "sha256": "a6d557b12dd5f1760720c153749904fe82f249e94dbe79ef627db36e3dc1c40f",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "zara",
+      "first_seen_image_url": "https://static.zara.net/assets/public/c377/4fac/d3ec4d3ea14e/3b00ae638a2c/04333476070-e1/04333476070-e1.jpg?ts=1771931571396&w=188",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=zara\\category=men\\position=unknown\\zara_men_unknown_a6d557b1_20260617T085928.jpg",
+      "original_s3_key": "raw-images/week=2026-W25/portal=zara/category=men/position=unknown/zara_men_unknown_a6d557b1_20260617T085928.jpg",
+      "first_seen_timestamp": "2026-06-17T08:59:28.598Z"
+    },
+    "ea914c8fa7fcae734b22de358999eb9e8f74e7af815d9729e41e9083366c81bb": {
+      "image_id": "ea914c8fa7fcae734b22de358999eb9e8f74e7af815d9729e41e9083366c81bb",
+      "sha256": "ea914c8fa7fcae734b22de358999eb9e8f74e7af815d9729e41e9083366c81bb",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "zara",
+      "first_seen_image_url": "https://static.zara.net/assets/public/e2fb/5283/e64d4effa1e2/662f248a58a3/05070902052-e1/05070902052-e1.jpg?ts=1766392585818&w=188",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=zara\\category=men\\position=unknown\\zara_men_unknown_ea914c8f_20260617T085930.jpg",
+      "original_s3_key": "raw-images/week=2026-W25/portal=zara/category=men/position=unknown/zara_men_unknown_ea914c8f_20260617T085930.jpg",
+      "first_seen_timestamp": "2026-06-17T08:59:30.604Z"
+    },
+    "83ded4f5ded20f1cfe13157f53b576e60b8ec7a8aa7f1f13b2ad9db381a66a25": {
+      "image_id": "83ded4f5ded20f1cfe13157f53b576e60b8ec7a8aa7f1f13b2ad9db381a66a25",
+      "sha256": "83ded4f5ded20f1cfe13157f53b576e60b8ec7a8aa7f1f13b2ad9db381a66a25",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "zara",
+      "first_seen_image_url": "https://static.zara.net/assets/public/2ca6/9563/2abd411fbcb8/a0443d0a04b3/04087530250-e1/04087530250-e1.jpg?ts=1779174599206&w=188",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=zara\\category=men\\position=unknown\\zara_men_unknown_83ded4f5_20260617T085933.jpg",
+      "original_s3_key": "raw-images/week=2026-W25/portal=zara/category=men/position=unknown/zara_men_unknown_83ded4f5_20260617T085933.jpg",
+      "first_seen_timestamp": "2026-06-17T08:59:33.013Z"
+    },
+    "b55cab56e5afdc988fa3e30b328a49396e7f14f3b77322e4246a5849c8820bfe": {
+      "image_id": "b55cab56e5afdc988fa3e30b328a49396e7f14f3b77322e4246a5849c8820bfe",
+      "sha256": "b55cab56e5afdc988fa3e30b328a49396e7f14f3b77322e4246a5849c8820bfe",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "zara",
+      "first_seen_image_url": "https://static.zara.net/assets/public/30cd/1f97/1cf242bd9004/6afde0b5c9cd/07484391800-e1/07484391800-e1.jpg?ts=1763046678819&w=188",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=zara\\category=men\\position=unknown\\zara_men_unknown_b55cab56_20260617T085935.jpg",
+      "original_s3_key": "raw-images/week=2026-W25/portal=zara/category=men/position=unknown/zara_men_unknown_b55cab56_20260617T085935.jpg",
+      "first_seen_timestamp": "2026-06-17T08:59:35.049Z"
+    },
+    "384a21bbc01e73163e6bf360ffcf3c8c4e48af77a7d596da3a1e423cb78449db": {
+      "image_id": "384a21bbc01e73163e6bf360ffcf3c8c4e48af77a7d596da3a1e423cb78449db",
+      "sha256": "384a21bbc01e73163e6bf360ffcf3c8c4e48af77a7d596da3a1e423cb78449db",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "zara",
+      "first_seen_image_url": "https://static.zara.net/assets/public/04b3/2111/60f748cd8e7c/d127bca60344/05070904250-e1/05070904250-e1.jpg?ts=1773679431532&w=188",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=zara\\category=men\\position=unknown\\zara_men_unknown_384a21bb_20260617T085937.jpg",
+      "original_s3_key": "raw-images/week=2026-W25/portal=zara/category=men/position=unknown/zara_men_unknown_384a21bb_20260617T085937.jpg",
+      "first_seen_timestamp": "2026-06-17T08:59:37.357Z"
+    },
+    "7ab32e415ddd9c53c23fcf84ac40219bf7948ab51c9c0657b4679953d4fb97a6": {
+      "image_id": "7ab32e415ddd9c53c23fcf84ac40219bf7948ab51c9c0657b4679953d4fb97a6",
+      "sha256": "7ab32e415ddd9c53c23fcf84ac40219bf7948ab51c9c0657b4679953d4fb97a6",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "zara",
+      "first_seen_image_url": "https://static.zara.net/assets/public/9f61/922d/416e45c4989e/a6ca879ca591/05070902250-e1/05070902250-e1.jpg?ts=1766392664782&w=188",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=zara\\category=men\\position=unknown\\zara_men_unknown_7ab32e41_20260617T085939.jpg",
+      "original_s3_key": "raw-images/week=2026-W25/portal=zara/category=men/position=unknown/zara_men_unknown_7ab32e41_20260617T085939.jpg",
+      "first_seen_timestamp": "2026-06-17T08:59:39.480Z"
+    },
+    "5df561c6427989f760cd42a3152a25d30bfecf4c9c3541bebbe818beb2a90ee8": {
+      "image_id": "5df561c6427989f760cd42a3152a25d30bfecf4c9c3541bebbe818beb2a90ee8",
+      "sha256": "5df561c6427989f760cd42a3152a25d30bfecf4c9c3541bebbe818beb2a90ee8",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "zara",
+      "first_seen_image_url": "https://static.zara.net/assets/public/24df/05a3/45864464b137/3300e1de28c4/03090904737-e1/03090904737-e1.jpg?ts=1767868290131&w=188",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=zara\\category=men\\position=unknown\\zara_men_unknown_5df561c6_20260617T085941.jpg",
+      "original_s3_key": "raw-images/week=2026-W25/portal=zara/category=men/position=unknown/zara_men_unknown_5df561c6_20260617T085941.jpg",
+      "first_seen_timestamp": "2026-06-17T08:59:41.796Z"
+    },
+    "b79dc315fe01b5f26bf54b3137931f661a7fb21ca618a2222005f2f18be02991": {
+      "image_id": "b79dc315fe01b5f26bf54b3137931f661a7fb21ca618a2222005f2f18be02991",
+      "sha256": "b79dc315fe01b5f26bf54b3137931f661a7fb21ca618a2222005f2f18be02991",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "zara",
+      "first_seen_image_url": "https://static.zara.net/assets/public/222e/84e5/5ba94ef89e7c/b8924b1293e4/00526410251-e1/00526410251-e1.jpg?ts=1766049995905&w=188",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=zara\\category=men\\position=unknown\\zara_men_unknown_b79dc315_20260617T085944.jpg",
+      "original_s3_key": "raw-images/week=2026-W25/portal=zara/category=men/position=unknown/zara_men_unknown_b79dc315_20260617T085944.jpg",
+      "first_seen_timestamp": "2026-06-17T08:59:44.216Z"
+    },
+    "87d6d1749fa6b3ed3c23452c967bde897f05884caa1490dbc4b138fea7ac0478": {
+      "image_id": "87d6d1749fa6b3ed3c23452c967bde897f05884caa1490dbc4b138fea7ac0478",
+      "sha256": "87d6d1749fa6b3ed3c23452c967bde897f05884caa1490dbc4b138fea7ac0478",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "zara",
+      "first_seen_image_url": "https://static.zara.net/assets/public/ca45/9be5/271b43c0b1d0/a1fcbfa90716/06224513251-e1/06224513251-e1.jpg?ts=1779174586644&w=188",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=zara\\category=men\\position=unknown\\zara_men_unknown_87d6d174_20260617T085946.jpg",
+      "original_s3_key": "raw-images/week=2026-W25/portal=zara/category=men/position=unknown/zara_men_unknown_87d6d174_20260617T085946.jpg",
+      "first_seen_timestamp": "2026-06-17T08:59:46.082Z"
+    },
+    "8358cd894ba000c5970a659ec34f05017ec7aea6b2d0701d8c3341bd8985fd3d": {
+      "image_id": "8358cd894ba000c5970a659ec34f05017ec7aea6b2d0701d8c3341bd8985fd3d",
+      "sha256": "8358cd894ba000c5970a659ec34f05017ec7aea6b2d0701d8c3341bd8985fd3d",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "zara",
+      "first_seen_image_url": "https://static.zara.net/assets/public/6123/2012/aa1b423fa564/ea28565b2b28/01887410800-e1/01887410800-e1.jpg?ts=1765797799497&w=188",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=zara\\category=men\\position=unknown\\zara_men_unknown_8358cd89_20260617T085947.jpg",
+      "original_s3_key": "raw-images/week=2026-W25/portal=zara/category=men/position=unknown/zara_men_unknown_8358cd89_20260617T085947.jpg",
+      "first_seen_timestamp": "2026-06-17T08:59:47.236Z"
+    },
+    "1657f5b284216c29d19d986a65375e808bee4694fe02f92b247d09eab118f2f8": {
+      "image_id": "1657f5b284216c29d19d986a65375e808bee4694fe02f92b247d09eab118f2f8",
+      "sha256": "1657f5b284216c29d19d986a65375e808bee4694fe02f92b247d09eab118f2f8",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "zara",
+      "first_seen_image_url": "https://static.zara.net/assets/public/cc12/8d15/9318434188d4/1e58f9ace1da/04410903737-e1/04410903737-e1.jpg?ts=1767089842725&w=188",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=zara\\category=men\\position=unknown\\zara_men_unknown_1657f5b2_20260617T085948.jpg",
+      "original_s3_key": "raw-images/week=2026-W25/portal=zara/category=men/position=unknown/zara_men_unknown_1657f5b2_20260617T085948.jpg",
+      "first_seen_timestamp": "2026-06-17T08:59:48.683Z"
+    },
+    "f0865e7cba2cb7b9a4905d626bf17ecbb0e73498c0f641d3107808eb165ff636": {
+      "image_id": "f0865e7cba2cb7b9a4905d626bf17ecbb0e73498c0f641d3107808eb165ff636",
+      "sha256": "f0865e7cba2cb7b9a4905d626bf17ecbb0e73498c0f641d3107808eb165ff636",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "zara",
+      "first_seen_image_url": "https://static.zara.net/assets/public/83f2/b6bd/55124a108792/7c68c1d90662/00706386800-e1/00706386800-e1.jpg?ts=1779863774442&w=188",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=zara\\category=men\\position=unknown\\zara_men_unknown_f0865e7c_20260617T085950.jpg",
+      "original_s3_key": "raw-images/week=2026-W25/portal=zara/category=men/position=unknown/zara_men_unknown_f0865e7c_20260617T085950.jpg",
+      "first_seen_timestamp": "2026-06-17T08:59:50.829Z"
+    },
+    "084bd89f778c602c1ce79d17aac2f44ea0ef817a171ac445d6abf38b1814b1d1": {
+      "image_id": "084bd89f778c602c1ce79d17aac2f44ea0ef817a171ac445d6abf38b1814b1d1",
+      "sha256": "084bd89f778c602c1ce79d17aac2f44ea0ef817a171ac445d6abf38b1814b1d1",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "zara",
+      "first_seen_image_url": "https://static.zara.net/assets/public/9ffd/810c/f730433c81a1/03519868f4f7/04087536250-e1/04087536250-e1.jpg?ts=1779174598159&w=188",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=zara\\category=men\\position=unknown\\zara_men_unknown_084bd89f_20260617T085952.jpg",
+      "original_s3_key": "raw-images/week=2026-W25/portal=zara/category=men/position=unknown/zara_men_unknown_084bd89f_20260617T085952.jpg",
+      "first_seen_timestamp": "2026-06-17T08:59:52.328Z"
+    },
+    "5ceadd2a2e6f707a2a49c8b0665785064d8e7fb95c3c558b1047ab24cdf6d68e": {
+      "image_id": "5ceadd2a2e6f707a2a49c8b0665785064d8e7fb95c3c558b1047ab24cdf6d68e",
+      "sha256": "5ceadd2a2e6f707a2a49c8b0665785064d8e7fb95c3c558b1047ab24cdf6d68e",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "zara",
+      "first_seen_image_url": "https://static.zara.net/assets/public/8704/7d50/caea4940a0df/f1863a77bc0c/05070903250-e1/05070903250-e1.jpg?ts=1773679430135&w=188",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=zara\\category=men\\position=unknown\\zara_men_unknown_5ceadd2a_20260617T085954.jpg",
+      "original_s3_key": "raw-images/week=2026-W25/portal=zara/category=men/position=unknown/zara_men_unknown_5ceadd2a_20260617T085954.jpg",
+      "first_seen_timestamp": "2026-06-17T08:59:54.992Z"
+    },
+    "e549e631f015410e86f2fe7b57b75ccd96676110a1d30b67ea6733071c587b70": {
+      "image_id": "e549e631f015410e86f2fe7b57b75ccd96676110a1d30b67ea6733071c587b70",
+      "sha256": "e549e631f015410e86f2fe7b57b75ccd96676110a1d30b67ea6733071c587b70",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "zara",
+      "first_seen_image_url": "https://static.zara.net/assets/public/cebb/4de4/41a947fd9fee/a945d289bb2f/04087531401-e1/04087531401-e1.jpg?ts=1779174604169&w=188",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=zara\\category=men\\position=unknown\\zara_men_unknown_e549e631_20260617T085956.jpg",
+      "original_s3_key": "raw-images/week=2026-W25/portal=zara/category=men/position=unknown/zara_men_unknown_e549e631_20260617T085956.jpg",
+      "first_seen_timestamp": "2026-06-17T08:59:56.403Z"
+    },
+    "5c163b516374f53ee5e8c7a1198dbc6ae108752b01bfb2c7dcfb3cf9993fac71": {
+      "image_id": "5c163b516374f53ee5e8c7a1198dbc6ae108752b01bfb2c7dcfb3cf9993fac71",
+      "sha256": "5c163b516374f53ee5e8c7a1198dbc6ae108752b01bfb2c7dcfb3cf9993fac71",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "zara",
+      "first_seen_image_url": "https://static.zara.net/assets/public/ca9b/6110/854a4ffd9d0d/2f341c543e5c/00526410800-e1/00526410800-e1.jpg?ts=1766048931621&w=188",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=zara\\category=men\\position=unknown\\zara_men_unknown_5c163b51_20260617T085957.jpg",
+      "original_s3_key": "raw-images/week=2026-W25/portal=zara/category=men/position=unknown/zara_men_unknown_5c163b51_20260617T085957.jpg",
+      "first_seen_timestamp": "2026-06-17T08:59:57.639Z"
+    },
+    "870d022eb5a35faf0e2e3904b2ce2546dc7e24561353806bb39227853d5b1914": {
+      "image_id": "870d022eb5a35faf0e2e3904b2ce2546dc7e24561353806bb39227853d5b1914",
+      "sha256": "870d022eb5a35faf0e2e3904b2ce2546dc7e24561353806bb39227853d5b1914",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "zara",
+      "first_seen_image_url": "https://static.zara.net/assets/public/c739/be2c/f0b24ad3bd32/ea9360e1645c/05070902800-e1/05070902800-e1.jpg?ts=1766395277679&w=188",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=zara\\category=men\\position=unknown\\zara_men_unknown_870d022e_20260617T085959.jpg",
+      "original_s3_key": "raw-images/week=2026-W25/portal=zara/category=men/position=unknown/zara_men_unknown_870d022e_20260617T085959.jpg",
+      "first_seen_timestamp": "2026-06-17T08:59:59.333Z"
+    },
+    "2f0beafb2cb69ff923bd0fab19ea09cc0d25dafcca555efeaff9a6847e7eb0d0": {
+      "image_id": "2f0beafb2cb69ff923bd0fab19ea09cc0d25dafcca555efeaff9a6847e7eb0d0",
+      "sha256": "2f0beafb2cb69ff923bd0fab19ea09cc0d25dafcca555efeaff9a6847e7eb0d0",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "zara",
+      "first_seen_image_url": "https://static.zara.net/assets/public/525e/7940/eaeb4830bd57/24ea931f6873/03090110250-e1/03090110250-e1.jpg?ts=1765447188667&w=188",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=zara\\category=men\\position=unknown\\zara_men_unknown_2f0beafb_20260617T090001.jpg",
+      "original_s3_key": "raw-images/week=2026-W25/portal=zara/category=men/position=unknown/zara_men_unknown_2f0beafb_20260617T090001.jpg",
+      "first_seen_timestamp": "2026-06-17T09:00:01.491Z"
+    },
+    "e250937ce0b44c6cf7e839afd7645191dc89f90df5c194cb71a8c31e6797cf08": {
+      "image_id": "e250937ce0b44c6cf7e839afd7645191dc89f90df5c194cb71a8c31e6797cf08",
+      "sha256": "e250937ce0b44c6cf7e839afd7645191dc89f90df5c194cb71a8c31e6797cf08",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "zara",
+      "first_seen_image_url": "https://static.zara.net/assets/public/bba5/3fd6/3893424cb606/5cfe02c3f89f/00526410707-e1/00526410707-e1.jpg?ts=1766049879661&w=188",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=zara\\category=men\\position=unknown\\zara_men_unknown_e250937c_20260617T090003.jpg",
+      "original_s3_key": "raw-images/week=2026-W25/portal=zara/category=men/position=unknown/zara_men_unknown_e250937c_20260617T090003.jpg",
+      "first_seen_timestamp": "2026-06-17T09:00:03.670Z"
+    },
+    "985ae21acc51a7e4d9ef25fdab09d82322d1980e6359b18b7f71eba0f29b3ba8": {
+      "image_id": "985ae21acc51a7e4d9ef25fdab09d82322d1980e6359b18b7f71eba0f29b3ba8",
+      "sha256": "985ae21acc51a7e4d9ef25fdab09d82322d1980e6359b18b7f71eba0f29b3ba8",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "zara",
+      "first_seen_image_url": "https://static.zara.net/assets/public/dcc3/5733/5a1c4831b8d5/a1259b434cde/04701872746-e1/04701872746-e1.jpg?ts=1780586836420&w=188",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=zara\\category=men\\position=unknown\\zara_men_unknown_985ae21a_20260617T090005.jpg",
+      "original_s3_key": "raw-images/week=2026-W25/portal=zara/category=men/position=unknown/zara_men_unknown_985ae21a_20260617T090005.jpg",
+      "first_seen_timestamp": "2026-06-17T09:00:05.685Z"
+    },
+    "84ec513e62ed3c71e9ef591d7e1c14e16038edeb220f9719fd9349e35117ced2": {
+      "image_id": "84ec513e62ed3c71e9ef591d7e1c14e16038edeb220f9719fd9349e35117ced2",
+      "sha256": "84ec513e62ed3c71e9ef591d7e1c14e16038edeb220f9719fd9349e35117ced2",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "zara",
+      "first_seen_image_url": "https://static.zara.net/assets/public/3bd2/bcf6/b58f498d9ded/e7baa4aa0540/06987435406-e1/06987435406-e1.jpg?ts=1773388850764&w=188",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=zara\\category=men\\position=unknown\\zara_men_unknown_84ec513e_20260617T090007.jpg",
+      "original_s3_key": "raw-images/week=2026-W25/portal=zara/category=men/position=unknown/zara_men_unknown_84ec513e_20260617T090007.jpg",
+      "first_seen_timestamp": "2026-06-17T09:00:07.974Z"
+    },
+    "a78b1fc1b92941c7b71483851569663af2a4a534391ca5b6bf73232be8d96ca4": {
+      "image_id": "a78b1fc1b92941c7b71483851569663af2a4a534391ca5b6bf73232be8d96ca4",
+      "sha256": "a78b1fc1b92941c7b71483851569663af2a4a534391ca5b6bf73232be8d96ca4",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "zara",
+      "first_seen_image_url": "https://static.zara.net/assets/public/395f/80fb/857149ecaa49/53e136324063/01887401250-e1/01887401250-e1.jpg?ts=1769772881858&w=188",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=zara\\category=men\\position=unknown\\zara_men_unknown_a78b1fc1_20260617T090009.jpg",
+      "original_s3_key": "raw-images/week=2026-W25/portal=zara/category=men/position=unknown/zara_men_unknown_a78b1fc1_20260617T090009.jpg",
+      "first_seen_timestamp": "2026-06-17T09:00:09.464Z"
+    },
+    "e305ccde8d024cbfed0b827f409817a01970ba3951d58756d542231e5d2e8c32": {
+      "image_id": "e305ccde8d024cbfed0b827f409817a01970ba3951d58756d542231e5d2e8c32",
+      "sha256": "e305ccde8d024cbfed0b827f409817a01970ba3951d58756d542231e5d2e8c32",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "zara",
+      "first_seen_image_url": "https://static.zara.net/assets/public/be0b/badd/0e064ebab3ab/faee66604042/04410902737-e1/04410902737-e1.jpg?ts=1767089852507&w=188",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=zara\\category=men\\position=unknown\\zara_men_unknown_e305ccde_20260617T090010.jpg",
+      "original_s3_key": "raw-images/week=2026-W25/portal=zara/category=men/position=unknown/zara_men_unknown_e305ccde_20260617T090010.jpg",
+      "first_seen_timestamp": "2026-06-17T09:00:10.813Z"
+    },
+    "7361c2282026b98419af94ef83629137d06111df2a5dc3a46bc6710324ea5569": {
+      "image_id": "7361c2282026b98419af94ef83629137d06111df2a5dc3a46bc6710324ea5569",
+      "sha256": "7361c2282026b98419af94ef83629137d06111df2a5dc3a46bc6710324ea5569",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "zara",
+      "first_seen_image_url": "https://static.zara.net/assets/public/3b3e/857b/bf274d5c810c/b110f6befe8d/05070012250-e1/05070012250-e1.jpg?ts=1768487869959&w=188",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=zara\\category=men\\position=unknown\\zara_men_unknown_7361c228_20260617T090013.jpg",
+      "original_s3_key": "raw-images/week=2026-W25/portal=zara/category=men/position=unknown/zara_men_unknown_7361c228_20260617T090013.jpg",
+      "first_seen_timestamp": "2026-06-17T09:00:13.466Z"
+    },
+    "c42ca473a5abde6d5e15a5787f2c6f0a6364557004a55d3bc4eeabdd5dec1c77": {
+      "image_id": "c42ca473a5abde6d5e15a5787f2c6f0a6364557004a55d3bc4eeabdd5dec1c77",
+      "sha256": "c42ca473a5abde6d5e15a5787f2c6f0a6364557004a55d3bc4eeabdd5dec1c77",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "zara",
+      "first_seen_image_url": "https://static.zara.net/assets/public/9eb2/4819/fbe34feb9560/a90b834a2f62/04410410052-e1/04410410052-e1.jpg?ts=1770902329239&w=188",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=zara\\category=men\\position=unknown\\zara_men_unknown_c42ca473_20260617T090015.jpg",
+      "original_s3_key": "raw-images/week=2026-W25/portal=zara/category=men/position=unknown/zara_men_unknown_c42ca473_20260617T090015.jpg",
+      "first_seen_timestamp": "2026-06-17T09:00:15.009Z"
+    },
+    "7db41e471dfb975f043ebdfb41eced49664ea810603a18b3875a09e68c686c25": {
+      "image_id": "7db41e471dfb975f043ebdfb41eced49664ea810603a18b3875a09e68c686c25",
+      "sha256": "7db41e471dfb975f043ebdfb41eced49664ea810603a18b3875a09e68c686c25",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "zara",
+      "first_seen_image_url": "https://static.zara.net/assets/public/7d0f/98ce/d0b2428a8953/d6873c2785ac/00761414401-e1/00761414401-e1.jpg?ts=1767962286659&w=188",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=zara\\category=men\\position=unknown\\zara_men_unknown_7db41e47_20260617T090016.jpg",
+      "original_s3_key": "raw-images/week=2026-W25/portal=zara/category=men/position=unknown/zara_men_unknown_7db41e47_20260617T090016.jpg",
+      "first_seen_timestamp": "2026-06-17T09:00:16.247Z"
+    },
+    "b639427f2afef899b88a006bf67524c63079ffb2e4df59c2a1f2db088819cbc2": {
+      "image_id": "b639427f2afef899b88a006bf67524c63079ffb2e4df59c2a1f2db088819cbc2",
+      "sha256": "b639427f2afef899b88a006bf67524c63079ffb2e4df59c2a1f2db088819cbc2",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "zara",
+      "first_seen_image_url": "https://static.zara.net/assets/public/557a/6296/404947aaa628/c4d8d2a0670f/01195265251-e1/01195265251-e1.jpg?ts=1774941512527&w=188",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=zara\\category=men\\position=unknown\\zara_men_unknown_b639427f_20260617T090017.jpg",
+      "original_s3_key": "raw-images/week=2026-W25/portal=zara/category=men/position=unknown/zara_men_unknown_b639427f_20260617T090017.jpg",
+      "first_seen_timestamp": "2026-06-17T09:00:17.514Z"
+    },
+    "e25eaba05d11848e80f9cd6fc82497204c0ddfaeee4423a2871fa041a64a01ad": {
+      "image_id": "e25eaba05d11848e80f9cd6fc82497204c0ddfaeee4423a2871fa041a64a01ad",
+      "sha256": "e25eaba05d11848e80f9cd6fc82497204c0ddfaeee4423a2871fa041a64a01ad",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "zara",
+      "first_seen_image_url": "https://static.zara.net/assets/public/c449/c276/54834bfabea7/2bbe6c92fe0f/06861651250-e1/06861651250-e1.jpg?ts=1773764143110&w=188",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=zara\\category=men\\position=unknown\\zara_men_unknown_e25eaba0_20260617T090019.jpg",
+      "original_s3_key": "raw-images/week=2026-W25/portal=zara/category=men/position=unknown/zara_men_unknown_e25eaba0_20260617T090019.jpg",
+      "first_seen_timestamp": "2026-06-17T09:00:19.379Z"
+    },
+    "2532af28ea50a5847ef2d3df7c385c2d9a98ab57e277147834c0a76f4811fd3a": {
+      "image_id": "2532af28ea50a5847ef2d3df7c385c2d9a98ab57e277147834c0a76f4811fd3a",
+      "sha256": "2532af28ea50a5847ef2d3df7c385c2d9a98ab57e277147834c0a76f4811fd3a",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "zara",
+      "first_seen_image_url": "https://static.zara.net/assets/public/d96f/7a90/858642be8644/9ff9733c6da1/04087535250-e1/04087535250-e1.jpg?ts=1779174596713&w=188",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=zara\\category=men\\position=unknown\\zara_men_unknown_2532af28_20260617T090021.jpg",
+      "original_s3_key": "raw-images/week=2026-W25/portal=zara/category=men/position=unknown/zara_men_unknown_2532af28_20260617T090021.jpg",
+      "first_seen_timestamp": "2026-06-17T09:00:21.347Z"
+    },
+    "4b9e06cfecaf35cf2a7e2714f8ad29e701300c09a4ec0f211feb3151abe9c684": {
+      "image_id": "4b9e06cfecaf35cf2a7e2714f8ad29e701300c09a4ec0f211feb3151abe9c684",
+      "sha256": "4b9e06cfecaf35cf2a7e2714f8ad29e701300c09a4ec0f211feb3151abe9c684",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "zara",
+      "first_seen_image_url": "https://static.zara.net/assets/public/8799/2a29/8c5a4dfc9b51/20f26ecc4a80/06688420822-e1/06688420822-e1.jpg?ts=1778081053745&w=188",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=zara\\category=men\\position=unknown\\zara_men_unknown_4b9e06cf_20260617T090022.jpg",
+      "original_s3_key": "raw-images/week=2026-W25/portal=zara/category=men/position=unknown/zara_men_unknown_4b9e06cf_20260617T090022.jpg",
+      "first_seen_timestamp": "2026-06-17T09:00:22.611Z"
+    },
+    "8b35b757a5827e6042d8dec1888e15c7ff5db7e286360835c625746ee17b5889": {
+      "image_id": "8b35b757a5827e6042d8dec1888e15c7ff5db7e286360835c625746ee17b5889",
+      "sha256": "8b35b757a5827e6042d8dec1888e15c7ff5db7e286360835c625746ee17b5889",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "zara",
+      "first_seen_image_url": "https://static.zara.net/assets/public/fd33/5a76/6ad344cbae31/da57bd5d8928/04470460052-e1/04470460052-e1.jpg?ts=1767947224993&w=188",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=zara\\category=men\\position=unknown\\zara_men_unknown_8b35b757_20260617T090024.jpg",
+      "original_s3_key": "raw-images/week=2026-W25/portal=zara/category=men/position=unknown/zara_men_unknown_8b35b757_20260617T090024.jpg",
+      "first_seen_timestamp": "2026-06-17T09:00:24.242Z"
+    },
+    "4f3c29050bf1383bda3dd68ae0f07edc2d41e83e9afbb3dac72ee08fff9b57c7": {
+      "image_id": "4f3c29050bf1383bda3dd68ae0f07edc2d41e83e9afbb3dac72ee08fff9b57c7",
+      "sha256": "4f3c29050bf1383bda3dd68ae0f07edc2d41e83e9afbb3dac72ee08fff9b57c7",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "zara",
+      "first_seen_image_url": "https://static.zara.net/assets/public/f16f/213a/cd1b477eb3b1/802bf0b00154/00706391251-e1/00706391251-e1.jpg?ts=1770829769422&w=188",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=zara\\category=men\\position=unknown\\zara_men_unknown_4f3c2905_20260617T090025.jpg",
+      "original_s3_key": "raw-images/week=2026-W25/portal=zara/category=men/position=unknown/zara_men_unknown_4f3c2905_20260617T090025.jpg",
+      "first_seen_timestamp": "2026-06-17T09:00:25.481Z"
+    },
+    "fb83ac836a297850f64440edfdb3d52e3d5ae5efd18fa61cb2265b6934965863": {
+      "image_id": "fb83ac836a297850f64440edfdb3d52e3d5ae5efd18fa61cb2265b6934965863",
+      "sha256": "fb83ac836a297850f64440edfdb3d52e3d5ae5efd18fa61cb2265b6934965863",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "zara",
+      "first_seen_image_url": "https://static.zara.net/assets/public/8450/47b1/886245b8a7e6/fca1014ee004/05584361800-e1/05584361800-e1.jpg?ts=1756290169986&w=188",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=zara\\category=men\\position=unknown\\zara_men_unknown_fb83ac83_20260617T090027.jpg",
+      "original_s3_key": "raw-images/week=2026-W25/portal=zara/category=men/position=unknown/zara_men_unknown_fb83ac83_20260617T090027.jpg",
+      "first_seen_timestamp": "2026-06-17T09:00:27.439Z"
+    },
+    "fa5689f4ac18f8eb4b4a2eded842696a4aad2380dad5cd9a5854385962782bc0": {
+      "image_id": "fa5689f4ac18f8eb4b4a2eded842696a4aad2380dad5cd9a5854385962782bc0",
+      "sha256": "fa5689f4ac18f8eb4b4a2eded842696a4aad2380dad5cd9a5854385962782bc0",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "zara",
+      "first_seen_image_url": "https://static.zara.net/assets/public/d626/4ac1/8edb4f75a864/554ce189f5f9/04336999800-e1/04336999800-e1.jpg?ts=1753719375994&w=188",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=zara\\category=men\\position=unknown\\zara_men_unknown_fa5689f4_20260617T090029.jpg",
+      "original_s3_key": "raw-images/week=2026-W25/portal=zara/category=men/position=unknown/zara_men_unknown_fa5689f4_20260617T090029.jpg",
+      "first_seen_timestamp": "2026-06-17T09:00:29.153Z"
+    },
+    "b1a05f6821f9a679314fa750a451cdeea83bd9a4f3ff7470a55338468d55092d": {
+      "image_id": "b1a05f6821f9a679314fa750a451cdeea83bd9a4f3ff7470a55338468d55092d",
+      "sha256": "b1a05f6821f9a679314fa750a451cdeea83bd9a4f3ff7470a55338468d55092d",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "zara",
+      "first_seen_image_url": "https://static.zara.net/assets/public/2ad6/e161/262e432782db/53ee92556250/05070904800-e1/05070904800-e1.jpg?ts=1765447185085&w=188",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=zara\\category=men\\position=unknown\\zara_men_unknown_b1a05f68_20260617T090030.jpg",
+      "original_s3_key": "raw-images/week=2026-W25/portal=zara/category=men/position=unknown/zara_men_unknown_b1a05f68_20260617T090030.jpg",
+      "first_seen_timestamp": "2026-06-17T09:00:30.416Z"
+    },
+    "e5c66c5a8a4054d11a6034601f83e9b22476379c553d10df90db90478293afbd": {
+      "image_id": "e5c66c5a8a4054d11a6034601f83e9b22476379c553d10df90db90478293afbd",
+      "sha256": "e5c66c5a8a4054d11a6034601f83e9b22476379c553d10df90db90478293afbd",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "zara",
+      "first_seen_image_url": "https://static.zara.net/assets/public/ef4b/7ab1/9606455d92a6/c6c3d5c61b24/12614721102-e1/12614721102-e1.jpg?ts=1769007991728&w=188",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=zara\\category=men\\position=unknown\\zara_men_unknown_e5c66c5a_20260617T090031.jpg",
+      "original_s3_key": "raw-images/week=2026-W25/portal=zara/category=men/position=unknown/zara_men_unknown_e5c66c5a_20260617T090031.jpg",
+      "first_seen_timestamp": "2026-06-17T09:00:31.962Z"
+    },
+    "d063ae3f5eb7557134efefa6e173671b6daad8e879902a37a78f60fae36dc393": {
+      "image_id": "d063ae3f5eb7557134efefa6e173671b6daad8e879902a37a78f60fae36dc393",
+      "sha256": "d063ae3f5eb7557134efefa6e173671b6daad8e879902a37a78f60fae36dc393",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "zara",
+      "first_seen_image_url": "https://static.zara.net/assets/public/6027/67b6/64884c45ab20/f1fca3097f36/00706313250-e1/00706313250-e1.jpg?ts=1778059051537&w=188",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=zara\\category=men\\position=unknown\\zara_men_unknown_d063ae3f_20260617T090033.jpg",
+      "original_s3_key": "raw-images/week=2026-W25/portal=zara/category=men/position=unknown/zara_men_unknown_d063ae3f_20260617T090033.jpg",
+      "first_seen_timestamp": "2026-06-17T09:00:33.727Z"
+    },
+    "e0a8851266699e11131bb23e8b802133b2187b3e44d1db1f0849ac4df5624707": {
+      "image_id": "e0a8851266699e11131bb23e8b802133b2187b3e44d1db1f0849ac4df5624707",
+      "sha256": "e0a8851266699e11131bb23e8b802133b2187b3e44d1db1f0849ac4df5624707",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "zara",
+      "first_seen_image_url": "https://static.zara.net/assets/public/01ab/0666/c7dc4c2c8baa/788891433922/00706950800-e1/00706950800-e1.jpg?ts=1754559534542&w=188",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=zara\\category=men\\position=unknown\\zara_men_unknown_e0a88512_20260617T090035.jpg",
+      "original_s3_key": "raw-images/week=2026-W25/portal=zara/category=men/position=unknown/zara_men_unknown_e0a88512_20260617T090035.jpg",
+      "first_seen_timestamp": "2026-06-17T09:00:35.569Z"
+    },
+    "ead51185c3b9195083a8506662521d6021fd3f955046b323fbce454392a1d6a1": {
+      "image_id": "ead51185c3b9195083a8506662521d6021fd3f955046b323fbce454392a1d6a1",
+      "sha256": "ead51185c3b9195083a8506662521d6021fd3f955046b323fbce454392a1d6a1",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "zara",
+      "first_seen_image_url": "https://static.zara.net/assets/public/e9b1/3cca/d143406a91f9/1d4808215991/05070012052-e1/05070012052-e1.jpg?ts=1768488198091&w=188",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=zara\\category=men\\position=unknown\\zara_men_unknown_ead51185_20260617T090037.jpg",
+      "original_s3_key": "raw-images/week=2026-W25/portal=zara/category=men/position=unknown/zara_men_unknown_ead51185_20260617T090037.jpg",
+      "first_seen_timestamp": "2026-06-17T09:00:37.346Z"
+    },
+    "3fe13585c5652f0485cc5679c355ef687816d45817dcf3565532148c1a6c2eb7": {
+      "image_id": "3fe13585c5652f0485cc5679c355ef687816d45817dcf3565532148c1a6c2eb7",
+      "sha256": "3fe13585c5652f0485cc5679c355ef687816d45817dcf3565532148c1a6c2eb7",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "zara",
+      "first_seen_image_url": "https://static.zara.net/assets/public/71e3/c0b1/3dcd4423be03/99d8bec720fe/04087300251-e1/04087300251-e1.jpg?ts=1779953388655&w=188",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=zara\\category=men\\position=unknown\\zara_men_unknown_3fe13585_20260617T090038.jpg",
+      "original_s3_key": "raw-images/week=2026-W25/portal=zara/category=men/position=unknown/zara_men_unknown_3fe13585_20260617T090038.jpg",
+      "first_seen_timestamp": "2026-06-17T09:00:38.816Z"
+    },
+    "af184bfa72e4d5ef8c3983545a3487463a4e71bc5d8e497c00afadc460ef9add": {
+      "image_id": "af184bfa72e4d5ef8c3983545a3487463a4e71bc5d8e497c00afadc460ef9add",
+      "sha256": "af184bfa72e4d5ef8c3983545a3487463a4e71bc5d8e497c00afadc460ef9add",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "zara",
+      "first_seen_image_url": "https://static.zara.net/assets/public/bcd9/868e/aaa84004ba52/3eaf7ebdd961/03090110403-e1/03090110403-e1.jpg?ts=1765447187944&w=188",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=zara\\category=men\\position=unknown\\zara_men_unknown_af184bfa_20260617T090040.jpg",
+      "original_s3_key": "raw-images/week=2026-W25/portal=zara/category=men/position=unknown/zara_men_unknown_af184bfa_20260617T090040.jpg",
+      "first_seen_timestamp": "2026-06-17T09:00:40.727Z"
+    },
+    "785d04213ec21fb0907789fde30371b195cc3f722de4ab17365d1afd4a4c18a7": {
+      "image_id": "785d04213ec21fb0907789fde30371b195cc3f722de4ab17365d1afd4a4c18a7",
+      "sha256": "785d04213ec21fb0907789fde30371b195cc3f722de4ab17365d1afd4a4c18a7",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "zara",
+      "first_seen_image_url": "https://static.zara.net/assets/public/621b/f033/b19a4a959b8e/759272b1cb22/01887411250-e1/01887411250-e1.jpg?ts=1771582311281&w=188",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=zara\\category=men\\position=unknown\\zara_men_unknown_785d0421_20260617T090042.jpg",
+      "original_s3_key": "raw-images/week=2026-W25/portal=zara/category=men/position=unknown/zara_men_unknown_785d0421_20260617T090042.jpg",
+      "first_seen_timestamp": "2026-06-17T09:00:42.640Z"
+    },
+    "68b47fdf3ae8d824347b2a4b65422cc60feddf54f1971704934719a6f7129f1f": {
+      "image_id": "68b47fdf3ae8d824347b2a4b65422cc60feddf54f1971704934719a6f7129f1f",
+      "sha256": "68b47fdf3ae8d824347b2a4b65422cc60feddf54f1971704934719a6f7129f1f",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "zara",
+      "first_seen_image_url": "https://static.zara.net/assets/public/291c/0501/f2534f2398c9/46b3e79ad439/00108331700-e1/00108331700-e1.jpg?ts=1780053050404&w=188",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=zara\\category=men\\position=unknown\\zara_men_unknown_68b47fdf_20260617T090043.jpg",
+      "original_s3_key": "raw-images/week=2026-W25/portal=zara/category=men/position=unknown/zara_men_unknown_68b47fdf_20260617T090043.jpg",
+      "first_seen_timestamp": "2026-06-17T09:00:43.694Z"
+    },
+    "7ad754cd94476e9b4bfbf5c6621366ebb80d5083834ee93a86a61c81e7da3999": {
+      "image_id": "7ad754cd94476e9b4bfbf5c6621366ebb80d5083834ee93a86a61c81e7da3999",
+      "sha256": "7ad754cd94476e9b4bfbf5c6621366ebb80d5083834ee93a86a61c81e7da3999",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "zara",
+      "first_seen_image_url": "https://static.zara.net/assets/public/bdb5/917a/409246ee99dd/db9b846c86bd/00108475700-e1/00108475700-e1.jpg?ts=1768835066638&w=188",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=zara\\category=men\\position=unknown\\zara_men_unknown_7ad754cd_20260617T090045.jpg",
+      "original_s3_key": "raw-images/week=2026-W25/portal=zara/category=men/position=unknown/zara_men_unknown_7ad754cd_20260617T090045.jpg",
+      "first_seen_timestamp": "2026-06-17T09:00:45.807Z"
+    },
+    "79061dbdb6868ed38bdfb6d8ec2f938897fcc453dc642af1851822ccdd38aaa4": {
+      "image_id": "79061dbdb6868ed38bdfb6d8ec2f938897fcc453dc642af1851822ccdd38aaa4",
+      "sha256": "79061dbdb6868ed38bdfb6d8ec2f938897fcc453dc642af1851822ccdd38aaa4",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/topshop-elysia-raffia-two-part-sandal-in-black/210157800-1-black?$n_640w$&wid=513&fit=constrain",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=women\\position=accessories\\asos_women_accessories_79061dbd_20260617T092432.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=women/position=accessories/asos_women_accessories_79061dbd_20260617T092432.avif",
+      "first_seen_timestamp": "2026-06-17T09:24:32.381Z"
+    },
+    "3ed081bacc16dc24fdbef9bfcb3e5baff02d09571eff4f1d8d691eb4d394649b": {
+      "image_id": "3ed081bacc16dc24fdbef9bfcb3e5baff02d09571eff4f1d8d691eb4d394649b",
+      "sha256": "3ed081bacc16dc24fdbef9bfcb3e5baff02d09571eff4f1d8d691eb4d394649b",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/glamorous-espadrilles-wedge-heeled-sandals-in-black/209875736-1-black?$n_640w$&wid=513&fit=constrain",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=women\\position=accessories\\asos_women_accessories_3ed081ba_20260617T092434.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=women/position=accessories/asos_women_accessories_3ed081ba_20260617T092434.avif",
+      "first_seen_timestamp": "2026-06-17T09:24:34.145Z"
+    },
+    "f85eadbba89dd1ffc0085050f2d5792e9ee0bd9ab121bbebf1eff9fdc7ac1aec": {
+      "image_id": "f85eadbba89dd1ffc0085050f2d5792e9ee0bd9ab121bbebf1eff9fdc7ac1aec",
+      "sha256": "f85eadbba89dd1ffc0085050f2d5792e9ee0bd9ab121bbebf1eff9fdc7ac1aec",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/topshop-axel-toe-thong-mid-heel-sandal-in-black/210750117-1-black?$n_640w$&wid=513&fit=constrain",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=women\\position=accessories\\asos_women_accessories_f85eadbb_20260617T092435.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=women/position=accessories/asos_women_accessories_f85eadbb_20260617T092435.avif",
+      "first_seen_timestamp": "2026-06-17T09:24:35.798Z"
+    },
+    "d59f7c9facae68fde83246287f606f5175241378c46390c4b3370deac3484b3c": {
+      "image_id": "d59f7c9facae68fde83246287f606f5175241378c46390c4b3370deac3484b3c",
+      "sha256": "d59f7c9facae68fde83246287f606f5175241378c46390c4b3370deac3484b3c",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/topshop-axel-toe-thong-mid-heel-sandal-in-white/210673865-1-white?$n_640w$&wid=513&fit=constrain",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=women\\position=accessories\\asos_women_accessories_d59f7c9f_20260617T092438.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=women/position=accessories/asos_women_accessories_d59f7c9f_20260617T092438.avif",
+      "first_seen_timestamp": "2026-06-17T09:24:38.271Z"
+    },
+    "e224741c0c42583514551a2ea92cea34e3a9f43dd6143539a77b2762d82df0c3": {
+      "image_id": "e224741c0c42583514551a2ea92cea34e3a9f43dd6143539a77b2762d82df0c3",
+      "sha256": "e224741c0c42583514551a2ea92cea34e3a9f43dd6143539a77b2762d82df0c3",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/topshop-sunshine-toe-thong-mid-heel-sandal-in-zebra-hair-on-real-leather/210735462-1-monozebra?$n_640w$&wid=513&fit=constrain",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=women\\position=accessories\\asos_women_accessories_e224741c_20260617T092439.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=women/position=accessories/asos_women_accessories_e224741c_20260617T092439.avif",
+      "first_seen_timestamp": "2026-06-17T09:24:39.933Z"
+    },
+    "548be874dc6a5d0514fa2a9edfe1a972c397d671788c296bd92921168b0e2b44": {
+      "image_id": "548be874dc6a5d0514fa2a9edfe1a972c397d671788c296bd92921168b0e2b44",
+      "sha256": "548be874dc6a5d0514fa2a9edfe1a972c397d671788c296bd92921168b0e2b44",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/tommy-jeans-premium-leather-kitten-heel-sandals-in-black/210539936-1-black?$n_640w$&wid=513&fit=constrain",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=women\\position=accessories\\asos_women_accessories_548be874_20260617T092442.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=women/position=accessories/asos_women_accessories_548be874_20260617T092442.avif",
+      "first_seen_timestamp": "2026-06-17T09:24:42.503Z"
+    },
+    "8858bfd6d2340080f575d1c6a075f75ce0bc77d1d9164839d5a2e475f15c193a": {
+      "image_id": "8858bfd6d2340080f575d1c6a075f75ce0bc77d1d9164839d5a2e475f15c193a",
+      "sha256": "8858bfd6d2340080f575d1c6a075f75ce0bc77d1d9164839d5a2e475f15c193a",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/calvin-klein-essential-espadrilles-in-khaki/210097132-1-deeplichengreen?$n_640w$&wid=513&fit=constrain",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=men\\position=accessories\\asos_men_accessories_8858bfd6_20260617T092452.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=men/position=accessories/asos_men_accessories_8858bfd6_20260617T092452.avif",
+      "first_seen_timestamp": "2026-06-17T09:24:52.581Z"
+    },
+    "6d0778178489b391380be6f7a540b6c29ca1fabe1b39e305a992ff12f64956a7": {
+      "image_id": "6d0778178489b391380be6f7a540b6c29ca1fabe1b39e305a992ff12f64956a7",
+      "sha256": "6d0778178489b391380be6f7a540b6c29ca1fabe1b39e305a992ff12f64956a7",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/seqwl-molsen-sandals-with-buckles-in-stone/209976567-1-stone?$n_640w$&wid=513&fit=constrain",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=men\\position=accessories\\asos_men_accessories_6d077817_20260617T092453.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=men/position=accessories/asos_men_accessories_6d077817_20260617T092453.avif",
+      "first_seen_timestamp": "2026-06-17T09:24:53.792Z"
+    },
+    "edfaff42dc757f8f8b46ea6f3fd2e5e5e4411397137529425cae9be5ee993db1": {
+      "image_id": "edfaff42dc757f8f8b46ea6f3fd2e5e5e4411397137529425cae9be5ee993db1",
+      "sha256": "edfaff42dc757f8f8b46ea6f3fd2e5e5e4411397137529425cae9be5ee993db1",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/seqwl-marina-sliders-in-taupe-faux-suede-stone/209976187-1-taupesuede?$n_640w$&wid=513&fit=constrain",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=men\\position=accessories\\asos_men_accessories_edfaff42_20260617T092455.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=men/position=accessories/asos_men_accessories_edfaff42_20260617T092455.avif",
+      "first_seen_timestamp": "2026-06-17T09:24:55.182Z"
+    },
+    "9aaa5564be725a45f85162b940ccca35e2e2f0c71836221a20fb41fcdd241195": {
+      "image_id": "9aaa5564be725a45f85162b940ccca35e2e2f0c71836221a20fb41fcdd241195",
+      "sha256": "9aaa5564be725a45f85162b940ccca35e2e2f0c71836221a20fb41fcdd241195",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/jack-jones-strap-sandal-in-cream/208426324-1-moonbeam?$n_640w$&wid=513&fit=constrain",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=men\\position=accessories\\asos_men_accessories_9aaa5564_20260617T092457.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=men/position=accessories/asos_men_accessories_9aaa5564_20260617T092457.avif",
+      "first_seen_timestamp": "2026-06-17T09:24:57.240Z"
+    },
+    "6ebc959c269ad51e0394c0b799bb54a5b921896f3d497db9cbf4c2eb52425135": {
+      "image_id": "6ebc959c269ad51e0394c0b799bb54a5b921896f3d497db9cbf4c2eb52425135",
+      "sha256": "6ebc959c269ad51e0394c0b799bb54a5b921896f3d497db9cbf4c2eb52425135",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/jack-jones-strap-sandal-in-black/208605816-1-anthracite?$n_640w$&wid=513&fit=constrain",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=men\\position=accessories\\asos_men_accessories_6ebc959c_20260617T092459.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=men/position=accessories/asos_men_accessories_6ebc959c_20260617T092459.avif",
+      "first_seen_timestamp": "2026-06-17T09:24:59.815Z"
+    },
+    "1a92e6e7f4a0b3243d16956916e8b25ce545a9e6fbee2b5deb63ae1a735a2e82": {
+      "image_id": "1a92e6e7f4a0b3243d16956916e8b25ce545a9e6fbee2b5deb63ae1a735a2e82",
+      "sha256": "1a92e6e7f4a0b3243d16956916e8b25ce545a9e6fbee2b5deb63ae1a735a2e82",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/seqwl-molsen-sandals-with-buckles-in-taupe/209976391-1-taupe?$n_640w$&wid=513&fit=constrain",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=men\\position=accessories\\asos_men_accessories_1a92e6e7_20260617T092500.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=men/position=accessories/asos_men_accessories_1a92e6e7_20260617T092500.avif",
+      "first_seen_timestamp": "2026-06-17T09:25:00.772Z"
+    },
+    "928f19f7dafe83a225cca95f5310f716877a8bdee9229d5447e60629ce8bdb59": {
+      "image_id": "928f19f7dafe83a225cca95f5310f716877a8bdee9229d5447e60629ce8bdb59",
+      "sha256": "928f19f7dafe83a225cca95f5310f716877a8bdee9229d5447e60629ce8bdb59",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/seqwl-kidman-sandals-with-straps-in-faux-nubuck-in-brown-brown/209976271-1-brown?$n_640w$&wid=513&fit=constrain",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=men\\position=accessories\\asos_men_accessories_928f19f7_20260617T092502.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=men/position=accessories/asos_men_accessories_928f19f7_20260617T092502.avif",
+      "first_seen_timestamp": "2026-06-17T09:25:02.646Z"
+    },
+    "d0ba195b3ce3f9cb4573bc5d82f83b099d579c4b258cd2c8ed0db3a2454ae2bf": {
+      "image_id": "d0ba195b3ce3f9cb4573bc5d82f83b099d579c4b258cd2c8ed0db3a2454ae2bf",
+      "sha256": "d0ba195b3ce3f9cb4573bc5d82f83b099d579c4b258cd2c8ed0db3a2454ae2bf",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/seqwl-sandals-with-straps-in-faux-nubuck-in-black-black/207697805-1-black?$n_640w$&wid=513&fit=constrain",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=men\\position=accessories\\asos_men_accessories_d0ba195b_20260617T092504.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=men/position=accessories/asos_men_accessories_d0ba195b_20260617T092504.avif",
+      "first_seen_timestamp": "2026-06-17T09:25:04.866Z"
+    },
+    "619a1d27e98899b47a16d54b935996b310981680481f5712211eb65b4b9aee9f": {
+      "image_id": "619a1d27e98899b47a16d54b935996b310981680481f5712211eb65b4b9aee9f",
+      "sha256": "619a1d27e98899b47a16d54b935996b310981680481f5712211eb65b4b9aee9f",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/jack-jones-faux-leather-strap-sandal-in-brown/210257305-1-brownstone?$n_640w$&wid=513&fit=constrain",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=men\\position=accessories\\asos_men_accessories_619a1d27_20260617T092506.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=men/position=accessories/asos_men_accessories_619a1d27_20260617T092506.avif",
+      "first_seen_timestamp": "2026-06-17T09:25:06.809Z"
+    },
+    "af372276d94c12838ea286f86c733c0e4a0916e064943271757dbc2a324fd765": {
+      "image_id": "af372276d94c12838ea286f86c733c0e4a0916e064943271757dbc2a324fd765",
+      "sha256": "af372276d94c12838ea286f86c733c0e4a0916e064943271757dbc2a324fd765",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/seqwl-kidman-cross-over-flat-sandal-in-black/209976297-1-blackpu?$n_640w$&wid=513&fit=constrain",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=men\\position=accessories\\asos_men_accessories_af372276_20260617T092508.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=men/position=accessories/asos_men_accessories_af372276_20260617T092508.avif",
+      "first_seen_timestamp": "2026-06-17T09:25:08.478Z"
+    },
+    "e3fcbea70a4ee6fa2c338d7f1044e7d675b6d7b2472dba391f84c9e92b186706": {
+      "image_id": "e3fcbea70a4ee6fa2c338d7f1044e7d675b6d7b2472dba391f84c9e92b186706",
+      "sha256": "e3fcbea70a4ee6fa2c338d7f1044e7d675b6d7b2472dba391f84c9e92b186706",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/calvin-klein-real-leather-fisherman-sandals-in-black/210097211-1-black?$n_640w$&wid=513&fit=constrain",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=men\\position=accessories\\asos_men_accessories_e3fcbea7_20260617T092510.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=men/position=accessories/asos_men_accessories_e3fcbea7_20260617T092510.avif",
+      "first_seen_timestamp": "2026-06-17T09:25:10.472Z"
+    },
+    "aed40b95e9f10d2a46c0c62d245db0fc1c899819ce12696c828d3ea68c6a7059": {
+      "image_id": "aed40b95e9f10d2a46c0c62d245db0fc1c899819ce12696c828d3ea68c6a7059",
+      "sha256": "aed40b95e9f10d2a46c0c62d245db0fc1c899819ce12696c828d3ea68c6a7059",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/tommy-hilfiger-crossover-sandal-in-black/210096069-1-black?$n_640w$&wid=513&fit=constrain",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=men\\position=accessories\\asos_men_accessories_aed40b95_20260617T092513.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=men/position=accessories/asos_men_accessories_aed40b95_20260617T092513.avif",
+      "first_seen_timestamp": "2026-06-17T09:25:13.190Z"
+    },
+    "cc515995de5a5e4bbe5da58c79bd8458151bfd9ccdee4788f18144ba3a795f08": {
+      "image_id": "cc515995de5a5e4bbe5da58c79bd8458151bfd9ccdee4788f18144ba3a795f08",
+      "sha256": "cc515995de5a5e4bbe5da58c79bd8458151bfd9ccdee4788f18144ba3a795f08",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/seqwl-kidman-sandals-with-straps-in-faux-nubuck-in-khaki-khaki/209976612-1-khaki?$n_640w$&wid=513&fit=constrain",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=men\\position=accessories\\asos_men_accessories_cc515995_20260617T092515.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=men/position=accessories/asos_men_accessories_cc515995_20260617T092515.avif",
+      "first_seen_timestamp": "2026-06-17T09:25:15.194Z"
+    },
+    "06fc7f739df6e10dcccbbc7cefc20dca0e6f437df7397a6387e101ecbbd9cd5f": {
+      "image_id": "06fc7f739df6e10dcccbbc7cefc20dca0e6f437df7397a6387e101ecbbd9cd5f",
+      "sha256": "06fc7f739df6e10dcccbbc7cefc20dca0e6f437df7397a6387e101ecbbd9cd5f",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/jack-jones-suede-flip-flops-in-dark-brown/210396563-1-java?$n_640w$&wid=513&fit=constrain",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=men\\position=accessories\\asos_men_accessories_06fc7f73_20260617T092516.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=men/position=accessories/asos_men_accessories_06fc7f73_20260617T092516.avif",
+      "first_seen_timestamp": "2026-06-17T09:25:16.987Z"
+    },
+    "e0637ddf67b10ec7717fab7abbd9c913f7681f31dd08c057879e09ebde0caca7": {
+      "image_id": "e0637ddf67b10ec7717fab7abbd9c913f7681f31dd08c057879e09ebde0caca7",
+      "sha256": "e0637ddf67b10ec7717fab7abbd9c913f7681f31dd08c057879e09ebde0caca7",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/the-north-face-explore-camp-moc-sandal-in-off-white/210188885-1-calacatta?$n_640w$&wid=513&fit=constrain",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=men\\position=accessories\\asos_men_accessories_e0637ddf_20260617T092518.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=men/position=accessories/asos_men_accessories_e0637ddf_20260617T092518.avif",
+      "first_seen_timestamp": "2026-06-17T09:25:18.509Z"
+    },
+    "bcb60dd1e2ee9843e131d76f7a533e916e1de983c309eb6eb8c3fad22130576d": {
+      "image_id": "bcb60dd1e2ee9843e131d76f7a533e916e1de983c309eb6eb8c3fad22130576d",
+      "sha256": "bcb60dd1e2ee9843e131d76f7a533e916e1de983c309eb6eb8c3fad22130576d",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/noak-made-in-portugal-mule-sandal-in-stone-suede/210899885-1-stone?$n_640w$&wid=513&fit=constrain",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=men\\position=accessories\\asos_men_accessories_bcb60dd1_20260617T092520.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=men/position=accessories/asos_men_accessories_bcb60dd1_20260617T092520.avif",
+      "first_seen_timestamp": "2026-06-17T09:25:20.812Z"
+    },
+    "1c6c7b2b1b6063449a5f0f1e02bf015e0f8e64f4b7238d1bfb4474fde770b096": {
+      "image_id": "1c6c7b2b1b6063449a5f0f1e02bf015e0f8e64f4b7238d1bfb4474fde770b096",
+      "sha256": "1c6c7b2b1b6063449a5f0f1e02bf015e0f8e64f4b7238d1bfb4474fde770b096",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/adidas-originals-floral-embroidered-oversized-t-shirt-in-maroon/210173217-1-burgundy?%24n_320w%24=",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=women\\position=upper_garment\\asos_women_upper_garment_1c6c7b2b_20260617T101125.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=women/position=upper_garment/asos_women_upper_garment_1c6c7b2b_20260617T101125.avif",
+      "first_seen_timestamp": "2026-06-17T10:11:25.447Z"
+    },
+    "611acc821b90fe0a0e7981b87a316a94558436f82f7ed1b390802777d967a55c": {
+      "image_id": "611acc821b90fe0a0e7981b87a316a94558436f82f7ed1b390802777d967a55c",
+      "sha256": "611acc821b90fe0a0e7981b87a316a94558436f82f7ed1b390802777d967a55c",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/adidas-originals-wide-leg-satin-track-pants-in-dark-brown-snake/210173273-1-brown?%24n_320w%24=",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=women\\position=lower_garment\\asos_women_lower_garment_611acc82_20260617T101147.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=women/position=lower_garment/asos_women_lower_garment_611acc82_20260617T101147.avif",
+      "first_seen_timestamp": "2026-06-17T10:11:47.892Z"
+    },
+    "8be84056fd81b5137be81b846ac755f92e7515a8438df798551249997c9ad04f": {
+      "image_id": "8be84056fd81b5137be81b846ac755f92e7515a8438df798551249997c9ad04f",
+      "sha256": "8be84056fd81b5137be81b846ac755f92e7515a8438df798551249997c9ad04f",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/adidas-originals-samba-trainers-in-deer-print/210255336-1-beige?%24n_320w%24=",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=women\\position=footwear\\asos_women_footwear_8be84056_20260617T101210.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=women/position=footwear/asos_women_footwear_8be84056_20260617T101210.avif",
+      "first_seen_timestamp": "2026-06-17T10:12:10.823Z"
+    },
+    "2f9e89fd8efa29089d5cbb21ffa5343d25311f535db9e0fafaf846467f875273": {
+      "image_id": "2f9e89fd8efa29089d5cbb21ffa5343d25311f535db9e0fafaf846467f875273",
+      "sha256": "2f9e89fd8efa29089d5cbb21ffa5343d25311f535db9e0fafaf846467f875273",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/mango-faux-leather-slouch-tote-bag-in-brown/211032398-1-brown?%24n_320w%24=",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=women\\position=accessories\\asos_women_accessories_2f9e89fd_20260617T101233.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=women/position=accessories/asos_women_accessories_2f9e89fd_20260617T101233.avif",
+      "first_seen_timestamp": "2026-06-17T10:12:33.656Z"
+    },
+    "0b03e2587ef27ae83229709fd449f1ec40e8c9e36dbcd6265ffd600a5b3a1d8d": {
+      "image_id": "0b03e2587ef27ae83229709fd449f1ec40e8c9e36dbcd6265ffd600a5b3a1d8d",
+      "sha256": "0b03e2587ef27ae83229709fd449f1ec40e8c9e36dbcd6265ffd600a5b3a1d8d",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/jack-jones-linen-blend-regular-shirt-in-light-blue/210017525-1-celestialblue?%24n_320w%24=",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=men\\position=upper_garment\\asos_men_upper_garment_0b03e258_20260617T101256.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=men/position=upper_garment/asos_men_upper_garment_0b03e258_20260617T101256.avif",
+      "first_seen_timestamp": "2026-06-17T10:12:56.799Z"
+    },
+    "8b6a51267cf72abf2798e6631be7bedc193fcc3f694a7262db2f922b40f13005": {
+      "image_id": "8b6a51267cf72abf2798e6631be7bedc193fcc3f694a7262db2f922b40f13005",
+      "sha256": "8b6a51267cf72abf2798e6631be7bedc193fcc3f694a7262db2f922b40f13005",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/tommy-jeans-otis-canvas-cargo-trousers-in-green/209492839-1-mgreen?%24n_320w%24=",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=men\\position=lower_garment\\asos_men_lower_garment_8b6a5126_20260617T101321.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=men/position=lower_garment/asos_men_lower_garment_8b6a5126_20260617T101321.avif",
+      "first_seen_timestamp": "2026-06-17T10:13:21.811Z"
+    },
+    "fd1e5b592791c6aae83774f7ccfee33e6e6fef5ff062ff570735106c85d61b00": {
+      "image_id": "fd1e5b592791c6aae83774f7ccfee33e6e6fef5ff062ff570735106c85d61b00",
+      "sha256": "fd1e5b592791c6aae83774f7ccfee33e6e6fef5ff062ff570735106c85d61b00",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/crocs-umbro-classic-clogs/211005681-1-grey?%24n_320w%24=",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=men\\position=footwear\\asos_men_footwear_fd1e5b59_20260617T101344.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=men/position=footwear/asos_men_footwear_fd1e5b59_20260617T101344.avif",
+      "first_seen_timestamp": "2026-06-17T10:13:44.007Z"
+    },
+    "3d630ac5774592f054b9100c735ac68d062cf2e5be4cce55f49366710df076f1": {
+      "image_id": "3d630ac5774592f054b9100c735ac68d062cf2e5be4cce55f49366710df076f1",
+      "sha256": "3d630ac5774592f054b9100c735ac68d062cf2e5be4cce55f49366710df076f1",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/le-specs-pilferer-rectangle-sunglasses-in-tortoise-shell/209680189-1-brown?%24n_320w%24=",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=men\\position=accessories\\asos_men_accessories_3d630ac5_20260617T101407.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=men/position=accessories/asos_men_accessories_3d630ac5_20260617T101407.avif",
+      "first_seen_timestamp": "2026-06-17T10:14:07.475Z"
+    },
+    "316f02668da47f99784ffe672799fd7bf7ddb640237c46afc85ea4f6d3d3336b": {
+      "image_id": "316f02668da47f99784ffe672799fd7bf7ddb640237c46afc85ea4f6d3d3336b",
+      "sha256": "316f02668da47f99784ffe672799fd7bf7ddb640237c46afc85ea4f6d3d3336b",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2F10%2F57%2Fmono-origami-linen-shirt-product-1-10570501.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=men\\position=upper_garment\\hbx_men_upper_garment_316f0266_20260617T101434.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=men/position=upper_garment/hbx_men_upper_garment_316f0266_20260617T101434.avif",
+      "first_seen_timestamp": "2026-06-17T10:14:34.436Z"
+    },
+    "05e68119a85eb96a609a926f3988349a6a05cba189a89468511df015d454218c": {
+      "image_id": "05e68119a85eb96a609a926f3988349a6a05cba189a89468511df015d454218c",
+      "sha256": "05e68119a85eb96a609a926f3988349a6a05cba189a89468511df015d454218c",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2F0e%2F9c%2Fmono-origami-linen-shirt-model-2-0e9c9483.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=men\\position=upper_garment\\hbx_men_upper_garment_05e68119_20260617T101436.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=men/position=upper_garment/hbx_men_upper_garment_05e68119_20260617T101436.avif",
+      "first_seen_timestamp": "2026-06-17T10:14:36.976Z"
+    },
+    "8647cfe9559df3d17ad73139641da304f04f6055edb231fefb292bb5fe45f7dd": {
+      "image_id": "8647cfe9559df3d17ad73139641da304f04f6055edb231fefb292bb5fe45f7dd",
+      "sha256": "8647cfe9559df3d17ad73139641da304f04f6055edb231fefb292bb5fe45f7dd",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2Ff3%2Fc1%2Fdouble-hem-pinstripe-shirt-white-product-1-f3c1a8e1.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=men\\position=upper_garment\\hbx_men_upper_garment_8647cfe9_20260617T101439.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=men/position=upper_garment/hbx_men_upper_garment_8647cfe9_20260617T101439.avif",
+      "first_seen_timestamp": "2026-06-17T10:14:39.829Z"
+    },
+    "06705933b9ceeb474dde8c71db868536ff9319eeab65d25af3334e1f18976525": {
+      "image_id": "06705933b9ceeb474dde8c71db868536ff9319eeab65d25af3334e1f18976525",
+      "sha256": "06705933b9ceeb474dde8c71db868536ff9319eeab65d25af3334e1f18976525",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2F10%2F90%2Fdouble-hem-pinstripe-shirt-white-model-2-10906a1f.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=men\\position=upper_garment\\hbx_men_upper_garment_06705933_20260617T101441.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=men/position=upper_garment/hbx_men_upper_garment_06705933_20260617T101441.avif",
+      "first_seen_timestamp": "2026-06-17T10:14:41.981Z"
+    },
+    "79e703aad567d0dd2371c34b81cd49c0a5600a08c3b839374fe8ac8d2cf9ef59": {
+      "image_id": "79e703aad567d0dd2371c34b81cd49c0a5600a08c3b839374fe8ac8d2cf9ef59",
+      "sha256": "79e703aad567d0dd2371c34b81cd49c0a5600a08c3b839374fe8ac8d2cf9ef59",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2F50%2Fa9%2Flinen-mono-origami-trousers-faded-black-product-1-50a99232.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=men\\position=upper_garment\\hbx_men_upper_garment_79e703aa_20260617T101443.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=men/position=upper_garment/hbx_men_upper_garment_79e703aa_20260617T101443.avif",
+      "first_seen_timestamp": "2026-06-17T10:14:43.596Z"
+    },
+    "2ee071012b1d1030d0e448fb012fe454104a49d3b20afdc31521e776a0ce73dc": {
+      "image_id": "2ee071012b1d1030d0e448fb012fe454104a49d3b20afdc31521e776a0ce73dc",
+      "sha256": "2ee071012b1d1030d0e448fb012fe454104a49d3b20afdc31521e776a0ce73dc",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2F07%2F7d%2Ffoot-2-zip-2-layer-boots-black-product-1-077d2166.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=men\\position=footwear\\hbx_men_footwear_2ee07101_20260617T101509.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=men/position=footwear/hbx_men_footwear_2ee07101_20260617T101509.avif",
+      "first_seen_timestamp": "2026-06-17T10:15:09.844Z"
+    },
+    "ec998cf089f33a9d78de9b8fe0b83aa9921e4d4489a6ff707de145298dfe88aa": {
+      "image_id": "ec998cf089f33a9d78de9b8fe0b83aa9921e4d4489a6ff707de145298dfe88aa",
+      "sha256": "ec998cf089f33a9d78de9b8fe0b83aa9921e4d4489a6ff707de145298dfe88aa",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2F6d%2Fee%2Ffoot-2-zip-2-layer-boots-black-model-4-6dee5a1d.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=men\\position=footwear\\hbx_men_footwear_ec998cf0_20260617T101511.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=men/position=footwear/hbx_men_footwear_ec998cf0_20260617T101511.avif",
+      "first_seen_timestamp": "2026-06-17T10:15:11.492Z"
+    },
+    "d6e9b1fdc4514b5dff8be0821bb4d839dd7ba95da7853bcb647f36ea5afa7714": {
+      "image_id": "d6e9b1fdc4514b5dff8be0821bb4d839dd7ba95da7853bcb647f36ea5afa7714",
+      "sha256": "d6e9b1fdc4514b5dff8be0821bb4d839dd7ba95da7853bcb647f36ea5afa7714",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2F2d%2F45%2Fbig-foot-orthrus-boots-black-product-1-2d45b6f6.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=men\\position=footwear\\hbx_men_footwear_d6e9b1fd_20260617T101514.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=men/position=footwear/hbx_men_footwear_d6e9b1fd_20260617T101514.avif",
+      "first_seen_timestamp": "2026-06-17T10:15:14.664Z"
+    },
+    "cf1f26865e1011880d44faf52b6f31757450ff9780955b4953954b1dc5450088": {
+      "image_id": "cf1f26865e1011880d44faf52b6f31757450ff9780955b4953954b1dc5450088",
+      "sha256": "cf1f26865e1011880d44faf52b6f31757450ff9780955b4953954b1dc5450088",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2F9c%2F82%2Fbig-foot-orthrus-boots-black-model-4-9c82b7ab.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=men\\position=footwear\\hbx_men_footwear_cf1f2686_20260617T101516.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=men/position=footwear/hbx_men_footwear_cf1f2686_20260617T101516.avif",
+      "first_seen_timestamp": "2026-06-17T10:15:16.514Z"
+    },
+    "1fa99cc8a0549b8bf680125bd3ef277f75d063c22318de47c17b79263fb05523": {
+      "image_id": "1fa99cc8a0549b8bf680125bd3ef277f75d063c22318de47c17b79263fb05523",
+      "sha256": "1fa99cc8a0549b8bf680125bd3ef277f75d063c22318de47c17b79263fb05523",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2F54%2F86%2Fbig-foot-derby-plane-black-product-1-54867497.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=men\\position=footwear\\hbx_men_footwear_1fa99cc8_20260617T101519.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=men/position=footwear/hbx_men_footwear_1fa99cc8_20260617T101519.avif",
+      "first_seen_timestamp": "2026-06-17T10:15:19.195Z"
+    },
+    "6edba68d6f73e6d410671e5c1675d7eeb7c276722f331b1149c1b15aa89636e9": {
+      "image_id": "6edba68d6f73e6d410671e5c1675d7eeb7c276722f331b1149c1b15aa89636e9",
+      "sha256": "6edba68d6f73e6d410671e5c1675d7eeb7c276722f331b1149c1b15aa89636e9",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2Ffa%2F7b%2Forigami-leather-bag-black-product-1-fa7b981e.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=men\\position=accessories\\hbx_men_accessories_6edba68d_20260617T101533.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=men/position=accessories/hbx_men_accessories_6edba68d_20260617T101533.avif",
+      "first_seen_timestamp": "2026-06-17T10:15:33.814Z"
+    },
+    "e7d3bba521cbbf433b408f05dfd76fb40ba70fc990409f6f779c3d9675a2fcca": {
+      "image_id": "e7d3bba521cbbf433b408f05dfd76fb40ba70fc990409f6f779c3d9675a2fcca",
+      "sha256": "e7d3bba521cbbf433b408f05dfd76fb40ba70fc990409f6f779c3d9675a2fcca",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2F6a%2Ffa%2Forigami-leather-bag-black-model-3-6afa250f.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=men\\position=accessories\\hbx_men_accessories_e7d3bba5_20260617T101537.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=men/position=accessories/hbx_men_accessories_e7d3bba5_20260617T101537.avif",
+      "first_seen_timestamp": "2026-06-17T10:15:37.078Z"
+    },
+    "1db4bfb2c2616dfb144c51932a4e4ed4c978d9fe3c7b3f89afdb19daa522074c": {
+      "image_id": "1db4bfb2c2616dfb144c51932a4e4ed4c978d9fe3c7b3f89afdb19daa522074c",
+      "sha256": "1db4bfb2c2616dfb144c51932a4e4ed4c978d9fe3c7b3f89afdb19daa522074c",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2F00%2Fb2%2Fjordan-x-saint-mxxxxxx-pro-cap-black-challenge-red-product-1-00b2cea7.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=men\\position=accessories\\hbx_men_accessories_1db4bfb2_20260617T101540.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=men/position=accessories/hbx_men_accessories_1db4bfb2_20260617T101540.avif",
+      "first_seen_timestamp": "2026-06-17T10:15:40.413Z"
+    },
+    "edfd41f14ac57dfba24e889c8cdfda0ee86e0fcdd9511486773db8c7bed609b8": {
+      "image_id": "edfd41f14ac57dfba24e889c8cdfda0ee86e0fcdd9511486773db8c7bed609b8",
+      "sha256": "edfd41f14ac57dfba24e889c8cdfda0ee86e0fcdd9511486773db8c7bed609b8",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2Fe6%2F7b%2Fjordan-x-saint-mxxxxxx-pro-cap-black-challenge-red-model-3-e67b9b43.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=men\\position=accessories\\hbx_men_accessories_edfd41f1_20260617T101542.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=men/position=accessories/hbx_men_accessories_edfd41f1_20260617T101542.avif",
+      "first_seen_timestamp": "2026-06-17T10:15:42.602Z"
+    },
+    "08d9bb6fd2549602e4162b089b61ab9e14218a1e0ce1f1eee373228c2ebe2e89": {
+      "image_id": "08d9bb6fd2549602e4162b089b61ab9e14218a1e0ce1f1eee373228c2ebe2e89",
+      "sha256": "08d9bb6fd2549602e4162b089b61ab9e14218a1e0ce1f1eee373228c2ebe2e89",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2Fc2%2F64%2F956209-1-fb4b8.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=men\\position=accessories\\hbx_men_accessories_08d9bb6f_20260617T101545.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=men/position=accessories/hbx_men_accessories_08d9bb6f_20260617T101545.avif",
+      "first_seen_timestamp": "2026-06-17T10:15:45.680Z"
+    },
+    "901bcc4dc487cbe6aa5bc8825c6979975267c2e9df0a8b958bd8fc5390b057f4": {
+      "image_id": "901bcc4dc487cbe6aa5bc8825c6979975267c2e9df0a8b958bd8fc5390b057f4",
+      "sha256": "901bcc4dc487cbe6aa5bc8825c6979975267c2e9df0a8b958bd8fc5390b057f4",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2F26%2Fcf%2Fshrunken-polo-tee-light-pink-alternate-product-1-26cf6d6e.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=women\\position=upper_garment\\hbx_women_upper_garment_901bcc4d_20260617T101559.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=women/position=upper_garment/hbx_women_upper_garment_901bcc4d_20260617T101559.avif",
+      "first_seen_timestamp": "2026-06-17T10:15:59.044Z"
+    },
+    "081820a47ac3817985eb8150317edc4940aa43db7112398496cbfa109b1440b9": {
+      "image_id": "081820a47ac3817985eb8150317edc4940aa43db7112398496cbfa109b1440b9",
+      "sha256": "081820a47ac3817985eb8150317edc4940aa43db7112398496cbfa109b1440b9",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2Ff2%2F48%2Fshrunken-polo-tee-light-pink-alternate-model-2-f2485e03.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=women\\position=upper_garment\\hbx_women_upper_garment_081820a4_20260617T101600.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=women/position=upper_garment/hbx_women_upper_garment_081820a4_20260617T101600.avif",
+      "first_seen_timestamp": "2026-06-17T10:16:00.594Z"
+    },
+    "3da34c3e6511a030993bfc2a1c4e47c9166456d8cfeedc823126573a9708c2b5": {
+      "image_id": "3da34c3e6511a030993bfc2a1c4e47c9166456d8cfeedc823126573a9708c2b5",
+      "sha256": "3da34c3e6511a030993bfc2a1c4e47c9166456d8cfeedc823126573a9708c2b5",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2F06%2F30%2Fcrystal-blow-up-jean-vintage-light-indigo-alternate-product-1-06307898.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=women\\position=upper_garment\\hbx_women_upper_garment_3da34c3e_20260617T101602.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=women/position=upper_garment/hbx_women_upper_garment_3da34c3e_20260617T101602.avif",
+      "first_seen_timestamp": "2026-06-17T10:16:02.589Z"
+    },
+    "5b0236da9d91696e36546c0bc02f51fd076f7d6bb87eb2cb1545722f97b2c44c": {
+      "image_id": "5b0236da9d91696e36546c0bc02f51fd076f7d6bb87eb2cb1545722f97b2c44c",
+      "sha256": "5b0236da9d91696e36546c0bc02f51fd076f7d6bb87eb2cb1545722f97b2c44c",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2F30%2Ffe%2Fcrystal-blow-up-jean-vintage-light-indigo-alternate-model-2-30fe5225.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=women\\position=upper_garment\\hbx_women_upper_garment_5b0236da_20260617T101604.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=women/position=upper_garment/hbx_women_upper_garment_5b0236da_20260617T101604.avif",
+      "first_seen_timestamp": "2026-06-17T10:16:04.579Z"
+    },
+    "f271f9b90655641be660a1649c4b1fd97fba675a3757971d8abcba01c0cdc11a": {
+      "image_id": "f271f9b90655641be660a1649c4b1fd97fba675a3757971d8abcba01c0cdc11a",
+      "sha256": "f271f9b90655641be660a1649c4b1fd97fba675a3757971d8abcba01c0cdc11a",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2Fcf%2F06%2Flayered-polo-mini-dress-with-reconstructed-denim-skirt-grey-aged-washed-black-alternate-product-1-cf06ab87.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=women\\position=upper_garment\\hbx_women_upper_garment_f271f9b9_20260617T101606.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=women/position=upper_garment/hbx_women_upper_garment_f271f9b9_20260617T101606.avif",
+      "first_seen_timestamp": "2026-06-17T10:16:06.927Z"
+    },
+    "24e5bf46571738aaa8b28d3415c6c0bd04a99ecf2c3852fc63df86a15fe12ace": {
+      "image_id": "24e5bf46571738aaa8b28d3415c6c0bd04a99ecf2c3852fc63df86a15fe12ace",
+      "sha256": "24e5bf46571738aaa8b28d3415c6c0bd04a99ecf2c3852fc63df86a15fe12ace",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2F08%2F30%2Fcollina-strada-x-converse-chuck-70-black-product-1-083021d2.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=women\\position=footwear\\hbx_women_footwear_24e5bf46_20260617T101631.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=women/position=footwear/hbx_women_footwear_24e5bf46_20260617T101631.avif",
+      "first_seen_timestamp": "2026-06-17T10:16:31.692Z"
+    },
+    "d13c71a69f57352a4947ebe68d8b678ba17694860533ba362e48c91918758539": {
+      "image_id": "d13c71a69f57352a4947ebe68d8b678ba17694860533ba362e48c91918758539",
+      "sha256": "d13c71a69f57352a4947ebe68d8b678ba17694860533ba362e48c91918758539",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2F4c%2Fc3%2Fcollina-strada-x-converse-chuck-70-black-model-4-4cc3ef40.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=women\\position=footwear\\hbx_women_footwear_d13c71a6_20260617T101634.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=women/position=footwear/hbx_women_footwear_d13c71a6_20260617T101634.avif",
+      "first_seen_timestamp": "2026-06-17T10:16:34.537Z"
+    },
+    "4d5da8783f5f49012ce406d236edcf73d69e8b03a5caa42970f099e2f48fe784": {
+      "image_id": "4d5da8783f5f49012ce406d236edcf73d69e8b03a5caa42970f099e2f48fe784",
+      "sha256": "4d5da8783f5f49012ce406d236edcf73d69e8b03a5caa42970f099e2f48fe784",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2F4b%2Fc1%2Fcollina-strada-x-converse-mellow-yellow-lemon-merinque-product-1-4bc1b955.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=women\\position=footwear\\hbx_women_footwear_4d5da878_20260617T101637.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=women/position=footwear/hbx_women_footwear_4d5da878_20260617T101637.avif",
+      "first_seen_timestamp": "2026-06-17T10:16:37.675Z"
+    },
+    "b3eb62b8beb1a87c191e7fc8bda21b983a4af4280c79018cf155bd21c9e5f511": {
+      "image_id": "b3eb62b8beb1a87c191e7fc8bda21b983a4af4280c79018cf155bd21c9e5f511",
+      "sha256": "b3eb62b8beb1a87c191e7fc8bda21b983a4af4280c79018cf155bd21c9e5f511",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2F69%2F27%2Fcollina-strada-x-converse-mellow-yellow-lemon-merinque-model-4-69279e68.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=women\\position=footwear\\hbx_women_footwear_b3eb62b8_20260617T101640.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=women/position=footwear/hbx_women_footwear_b3eb62b8_20260617T101640.avif",
+      "first_seen_timestamp": "2026-06-17T10:16:40.857Z"
+    },
+    "6ce792f706448b1d945cc30f40c51c6cf2b4346245114bad40460d0db75f8929": {
+      "image_id": "6ce792f706448b1d945cc30f40c51c6cf2b4346245114bad40460d0db75f8929",
+      "sha256": "6ce792f706448b1d945cc30f40c51c6cf2b4346245114bad40460d0db75f8929",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2Fd1%2Fd6%2Fcollina-strada-x-converse-chuck-70-hi-mellow-rose-fir-green-spinach-product-1-d1d61aa8.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=women\\position=footwear\\hbx_women_footwear_6ce792f7_20260617T101642.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=women/position=footwear/hbx_women_footwear_6ce792f7_20260617T101642.avif",
+      "first_seen_timestamp": "2026-06-17T10:16:42.517Z"
+    },
+    "9b09af441a3072a02e81d1712a9f1439db097e384ce2bcc96ac731e25f9e4887": {
+      "image_id": "9b09af441a3072a02e81d1712a9f1439db097e384ce2bcc96ac731e25f9e4887",
+      "sha256": "9b09af441a3072a02e81d1712a9f1439db097e384ce2bcc96ac731e25f9e4887",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2F59%2Fab%2Fpunch-medium-tote-grey-aged-alternate-product-1-59abd1e1.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=women\\position=accessories\\hbx_women_accessories_9b09af44_20260617T101656.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=women/position=accessories/hbx_women_accessories_9b09af44_20260617T101656.avif",
+      "first_seen_timestamp": "2026-06-17T10:16:56.345Z"
+    },
+    "136860c1d0c42476ee2bfac33fee5df3d37c0fe52d39b0776e2110c743124952": {
+      "image_id": "136860c1d0c42476ee2bfac33fee5df3d37c0fe52d39b0776e2110c743124952",
+      "sha256": "136860c1d0c42476ee2bfac33fee5df3d37c0fe52d39b0776e2110c743124952",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2F66%2Fab%2Fpunch-medium-tote-grey-aged-alternate-model-3-66aba4ec.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=women\\position=accessories\\hbx_women_accessories_136860c1_20260617T101658.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=women/position=accessories/hbx_women_accessories_136860c1_20260617T101658.avif",
+      "first_seen_timestamp": "2026-06-17T10:16:58.905Z"
+    },
+    "6040d25af5a29537ff794065ae1b02d790061871790a5317f592c63738c69c4e": {
+      "image_id": "6040d25af5a29537ff794065ae1b02d790061871790a5317f592c63738c69c4e",
+      "sha256": "6040d25af5a29537ff794065ae1b02d790061871790a5317f592c63738c69c4e",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2F80%2F72%2Fpunch-small-hobo-vanilla-alternate-product-1-807287ce.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=women\\position=accessories\\hbx_women_accessories_6040d25a_20260617T101700.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=women/position=accessories/hbx_women_accessories_6040d25a_20260617T101700.avif",
+      "first_seen_timestamp": "2026-06-17T10:17:00.545Z"
+    },
+    "957f64fb809e8a8f43471665c098f429017912bb881aa62c77c30d3730262006": {
+      "image_id": "957f64fb809e8a8f43471665c098f429017912bb881aa62c77c30d3730262006",
+      "sha256": "957f64fb809e8a8f43471665c098f429017912bb881aa62c77c30d3730262006",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2Fdd%2F27%2Fpunch-small-hobo-vanilla-alternate-model-3-dd27ec52.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=women\\position=accessories\\hbx_women_accessories_957f64fb_20260617T101703.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=women/position=accessories/hbx_women_accessories_957f64fb_20260617T101703.avif",
+      "first_seen_timestamp": "2026-06-17T10:17:03.232Z"
+    },
+    "61961933ccde07a850e29aa9cb06c39a2f2ece2e4d24386ed4ac3a9e961f8d8a": {
+      "image_id": "61961933ccde07a850e29aa9cb06c39a2f2ece2e4d24386ed4ac3a9e961f8d8a",
+      "sha256": "61961933ccde07a850e29aa9cb06c39a2f2ece2e4d24386ed4ac3a9e961f8d8a",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "hbx",
+      "first_seen_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2Fe1%2F0b%2Fpunch-small-tote-black-alternate-product-1-e10be8bd.jpg?w=460",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=hbx\\category=women\\position=accessories\\hbx_women_accessories_61961933_20260617T101704.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=hbx/category=women/position=accessories/hbx_women_accessories_61961933_20260617T101704.avif",
+      "first_seen_timestamp": "2026-06-17T10:17:04.675Z"
+    },
+    "bfd0f27516f27168a75e7bfdbe12460b24c460f9afd732da5e400f01031615d5": {
+      "image_id": "bfd0f27516f27168a75e7bfdbe12460b24c460f9afd732da5e400f01031615d5",
+      "sha256": "bfd0f27516f27168a75e7bfdbe12460b24c460f9afd732da5e400f01031615d5",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "asos",
+      "first_seen_image_url": "https://images.asos-media.com/products/akjaerbede-jack-slim-oval-metal-frame-sunglasses-in-gun-metal-with-silver-reflective-lens/209619323-1-silver?%24n_320w%24=",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=asos\\category=men\\position=accessories\\asos_men_accessories_bfd0f275_20260617T112045.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=asos/category=men/position=accessories/asos_men_accessories_bfd0f275_20260617T112045.avif",
+      "first_seen_timestamp": "2026-06-17T11:20:45.416Z"
+    },
+    "f55cfd5f25c3b3f8ccf1ffea8879182ed646639e3b4d21cd76709122e1d221c4": {
+      "image_id": "f55cfd5f25c3b3f8ccf1ffea8879182ed646639e3b4d21cd76709122e1d221c4",
+      "sha256": "f55cfd5f25c3b3f8ccf1ffea8879182ed646639e3b4d21cd76709122e1d221c4",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "revolve",
+      "first_seen_image_url": "https://is4.revolveassets.com/images/p4/n/tv/LMME-WU5_V1.jpg",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=revolve\\category=women\\position=upper_garment\\revolve_women_upper_garment_f55cfd5f_20260617T112802.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=revolve/category=women/position=upper_garment/revolve_women_upper_garment_f55cfd5f_20260617T112802.avif",
+      "first_seen_timestamp": "2026-06-17T11:28:02.833Z"
+    },
+    "a25443570c6c5d43d29220d2527cbb56d783ce2740921ce9e17b0d9d002a96c1": {
+      "image_id": "a25443570c6c5d43d29220d2527cbb56d783ce2740921ce9e17b0d9d002a96c1",
+      "sha256": "a25443570c6c5d43d29220d2527cbb56d783ce2740921ce9e17b0d9d002a96c1",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "revolve",
+      "first_seen_image_url": "https://is4.revolveassets.com/images/p4/n/uv/LMME-WU5_V1.jpg",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=revolve\\category=women\\position=upper_garment\\revolve_women_upper_garment_a2544357_20260617T112804.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=revolve/category=women/position=upper_garment/revolve_women_upper_garment_a2544357_20260617T112804.avif",
+      "first_seen_timestamp": "2026-06-17T11:28:04.365Z"
+    },
+    "154e4864fc22a23c58300449f2d0d2cd4e85afb0887f347c198dc46b5c77b959": {
+      "image_id": "154e4864fc22a23c58300449f2d0d2cd4e85afb0887f347c198dc46b5c77b959",
+      "sha256": "154e4864fc22a23c58300449f2d0d2cd4e85afb0887f347c198dc46b5c77b959",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "revolve",
+      "first_seen_image_url": "https://is4.revolveassets.com/fw/assets/main/source/blank.gif",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=revolve\\category=women\\position=upper_garment\\revolve_women_upper_garment_154e4864_20260617T112805.gif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=revolve/category=women/position=upper_garment/revolve_women_upper_garment_154e4864_20260617T112805.gif",
+      "first_seen_timestamp": "2026-06-17T11:28:05.511Z"
+    },
+    "6ef08af005c50464106cb4788d7932e2e4b302eb0cde59c0ff39239b221ad639": {
+      "image_id": "6ef08af005c50464106cb4788d7932e2e4b302eb0cde59c0ff39239b221ad639",
+      "sha256": "6ef08af005c50464106cb4788d7932e2e4b302eb0cde59c0ff39239b221ad639",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "revolve",
+      "first_seen_image_url": "https://is4.revolveassets.com/images/p4/n/tv/LMME-WU5_V3.jpg",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=revolve\\category=women\\position=upper_garment\\revolve_women_upper_garment_6ef08af0_20260617T112807.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=revolve/category=women/position=upper_garment/revolve_women_upper_garment_6ef08af0_20260617T112807.avif",
+      "first_seen_timestamp": "2026-06-17T11:28:07.298Z"
+    },
+    "df636a2f7709125db97233a5f5c6063c303ca6df794aa69a917fec95aa3d07aa": {
+      "image_id": "df636a2f7709125db97233a5f5c6063c303ca6df794aa69a917fec95aa3d07aa",
+      "sha256": "df636a2f7709125db97233a5f5c6063c303ca6df794aa69a917fec95aa3d07aa",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "revolve",
+      "first_seen_image_url": "https://is4.revolveassets.com/images/p4/n/tv/LMME-WU4_V1.jpg",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=revolve\\category=women\\position=upper_garment\\revolve_women_upper_garment_df636a2f_20260617T112809.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=revolve/category=women/position=upper_garment/revolve_women_upper_garment_df636a2f_20260617T112809.avif",
+      "first_seen_timestamp": "2026-06-17T11:28:09.198Z"
+    },
+    "61ed334d970b6d15dc67ef73bfb5c4641c78106fbf2a3eca55ed6d56501d6b11": {
+      "image_id": "61ed334d970b6d15dc67ef73bfb5c4641c78106fbf2a3eca55ed6d56501d6b11",
+      "sha256": "61ed334d970b6d15dc67ef73bfb5c4641c78106fbf2a3eca55ed6d56501d6b11",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "revolve",
+      "first_seen_image_url": "https://is4.revolveassets.com/images/p4/n/uv/LMME-WU4_V1.jpg",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=revolve\\category=women\\position=upper_garment\\revolve_women_upper_garment_61ed334d_20260617T112811.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=revolve/category=women/position=upper_garment/revolve_women_upper_garment_61ed334d_20260617T112811.avif",
+      "first_seen_timestamp": "2026-06-17T11:28:11.395Z"
+    },
+    "e7007c617241dda4998e36b9ca81d720f34f08b81395eb9639ae0f192fdcf2c0": {
+      "image_id": "e7007c617241dda4998e36b9ca81d720f34f08b81395eb9639ae0f192fdcf2c0",
+      "sha256": "e7007c617241dda4998e36b9ca81d720f34f08b81395eb9639ae0f192fdcf2c0",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "revolve",
+      "first_seen_image_url": "https://is4.revolveassets.com/images/p4/n/tv/TKEE-WZ202_V1.jpg",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=revolve\\category=women\\position=footwear\\revolve_women_footwear_e7007c61_20260617T112917.webp",
+      "original_s3_key": "raw-images/week=2026-W25/portal=revolve/category=women/position=footwear/revolve_women_footwear_e7007c61_20260617T112917.webp",
+      "first_seen_timestamp": "2026-06-17T11:29:17.041Z"
+    },
+    "451f4dbfd0844ad04c6371675be741e30a93b778cbbe82e5aff4fc15bbd29ec8": {
+      "image_id": "451f4dbfd0844ad04c6371675be741e30a93b778cbbe82e5aff4fc15bbd29ec8",
+      "sha256": "451f4dbfd0844ad04c6371675be741e30a93b778cbbe82e5aff4fc15bbd29ec8",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "revolve",
+      "first_seen_image_url": "https://is4.revolveassets.com/images/p4/n/uv/TKEE-WZ202_V1.jpg",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=revolve\\category=women\\position=footwear\\revolve_women_footwear_451f4dbf_20260617T112919.webp",
+      "original_s3_key": "raw-images/week=2026-W25/portal=revolve/category=women/position=footwear/revolve_women_footwear_451f4dbf_20260617T112919.webp",
+      "first_seen_timestamp": "2026-06-17T11:29:19.413Z"
+    },
+    "2a0f39eee073ba999695cce3dc0726aae22724e4816f7a951e5138cbb89f933a": {
+      "image_id": "2a0f39eee073ba999695cce3dc0726aae22724e4816f7a951e5138cbb89f933a",
+      "sha256": "2a0f39eee073ba999695cce3dc0726aae22724e4816f7a951e5138cbb89f933a",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "revolve",
+      "first_seen_image_url": "https://is4.revolveassets.com/images/p4/n/tv/TKEE-WZ202_V2.jpg",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=revolve\\category=women\\position=footwear\\revolve_women_footwear_2a0f39ee_20260617T112921.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=revolve/category=women/position=footwear/revolve_women_footwear_2a0f39ee_20260617T112921.avif",
+      "first_seen_timestamp": "2026-06-17T11:29:21.548Z"
+    },
+    "0266932d354a6de7939f78c641faa784783debee9b9bee6ac33e753fba43307e": {
+      "image_id": "0266932d354a6de7939f78c641faa784783debee9b9bee6ac33e753fba43307e",
+      "sha256": "0266932d354a6de7939f78c641faa784783debee9b9bee6ac33e753fba43307e",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "revolve",
+      "first_seen_image_url": "https://is4.revolveassets.com/images/p4/n/tv/TKEE-WZ5_V1.jpg",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=revolve\\category=women\\position=footwear\\revolve_women_footwear_0266932d_20260617T112922.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=revolve/category=women/position=footwear/revolve_women_footwear_0266932d_20260617T112922.avif",
+      "first_seen_timestamp": "2026-06-17T11:29:22.544Z"
+    },
+    "a779f66c1980e3f6e610a57ced3507b968529b740a8fd8603626cddf07769215": {
+      "image_id": "a779f66c1980e3f6e610a57ced3507b968529b740a8fd8603626cddf07769215",
+      "sha256": "a779f66c1980e3f6e610a57ced3507b968529b740a8fd8603626cddf07769215",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "revolve",
+      "first_seen_image_url": "https://is4.revolveassets.com/images/p4/n/uv/TKEE-WZ5_V1.jpg",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=revolve\\category=women\\position=footwear\\revolve_women_footwear_a779f66c_20260617T112924.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=revolve/category=women/position=footwear/revolve_women_footwear_a779f66c_20260617T112924.avif",
+      "first_seen_timestamp": "2026-06-17T11:29:24.309Z"
+    },
+    "b0af58315d1a6487429e60ea9e0ea270655e3d9a5da92664c546e078d61a602a": {
+      "image_id": "b0af58315d1a6487429e60ea9e0ea270655e3d9a5da92664c546e078d61a602a",
+      "sha256": "b0af58315d1a6487429e60ea9e0ea270655e3d9a5da92664c546e078d61a602a",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "revolve",
+      "first_seen_image_url": "https://is4.revolveassets.com/images/p4/n/tv/TKEE-WZ5_V2.jpg",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=revolve\\category=women\\position=footwear\\revolve_women_footwear_b0af5831_20260617T112926.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=revolve/category=women/position=footwear/revolve_women_footwear_b0af5831_20260617T112926.avif",
+      "first_seen_timestamp": "2026-06-17T11:29:26.132Z"
+    },
+    "13f078a2114e4f17763d19d3529f75546cbff231d4a722dd269c34160a103275": {
+      "image_id": "13f078a2114e4f17763d19d3529f75546cbff231d4a722dd269c34160a103275",
+      "sha256": "13f078a2114e4f17763d19d3529f75546cbff231d4a722dd269c34160a103275",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "revolve",
+      "first_seen_image_url": "https://is4.revolveassets.com/images/p4/n/tv/PLAU-MA10W_V1.jpg",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=revolve\\category=women\\position=accessories\\revolve_women_accessories_13f078a2_20260617T113022.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=revolve/category=women/position=accessories/revolve_women_accessories_13f078a2_20260617T113022.avif",
+      "first_seen_timestamp": "2026-06-17T11:30:22.407Z"
+    },
+    "ab573999866fb73d3890a771462c11ac680f12a0cfa596fa38d597c9ae4affc2": {
+      "image_id": "ab573999866fb73d3890a771462c11ac680f12a0cfa596fa38d597c9ae4affc2",
+      "sha256": "ab573999866fb73d3890a771462c11ac680f12a0cfa596fa38d597c9ae4affc2",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "revolve",
+      "first_seen_image_url": "https://is4.revolveassets.com/images/p4/n/uv/PLAU-MA10W_V1.jpg",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=revolve\\category=women\\position=accessories\\revolve_women_accessories_ab573999_20260617T113024.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=revolve/category=women/position=accessories/revolve_women_accessories_ab573999_20260617T113024.avif",
+      "first_seen_timestamp": "2026-06-17T11:30:24.540Z"
+    },
+    "5fa6599b8ab613afe31599139b273de760043c6d5e4cc3dc0793b0cbd0a70d6c": {
+      "image_id": "5fa6599b8ab613afe31599139b273de760043c6d5e4cc3dc0793b0cbd0a70d6c",
+      "sha256": "5fa6599b8ab613afe31599139b273de760043c6d5e4cc3dc0793b0cbd0a70d6c",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "revolve",
+      "first_seen_image_url": "https://is4.revolveassets.com/images/p4/n/tv/PLAU-MA10W_V4.jpg",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=revolve\\category=women\\position=accessories\\revolve_women_accessories_5fa6599b_20260617T113027.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=revolve/category=women/position=accessories/revolve_women_accessories_5fa6599b_20260617T113027.avif",
+      "first_seen_timestamp": "2026-06-17T11:30:27.850Z"
+    },
+    "1ad3a8f76b17affbb184e971e9cfcb912c9585f3d5407c161a734223a4de3438": {
+      "image_id": "1ad3a8f76b17affbb184e971e9cfcb912c9585f3d5407c161a734223a4de3438",
+      "sha256": "1ad3a8f76b17affbb184e971e9cfcb912c9585f3d5407c161a734223a4de3438",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "revolve",
+      "first_seen_image_url": "https://is4.revolveassets.com/images/p4/n/tv/PLAU-MA8W_V1.jpg",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=revolve\\category=women\\position=accessories\\revolve_women_accessories_1ad3a8f7_20260617T113029.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=revolve/category=women/position=accessories/revolve_women_accessories_1ad3a8f7_20260617T113029.avif",
+      "first_seen_timestamp": "2026-06-17T11:30:29.583Z"
+    },
+    "96787a82ddffdd11c1af5358f72b129d5f99031890615ca3981ccd84f082a684": {
+      "image_id": "96787a82ddffdd11c1af5358f72b129d5f99031890615ca3981ccd84f082a684",
+      "sha256": "96787a82ddffdd11c1af5358f72b129d5f99031890615ca3981ccd84f082a684",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "revolve",
+      "first_seen_image_url": "https://is4.revolveassets.com/images/p4/n/uv/PLAU-MA8W_V1.jpg",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=revolve\\category=women\\position=accessories\\revolve_women_accessories_96787a82_20260617T113031.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=revolve/category=women/position=accessories/revolve_women_accessories_96787a82_20260617T113031.avif",
+      "first_seen_timestamp": "2026-06-17T11:30:31.858Z"
+    },
+    "bfbbccba00eece7982ef1d5e85414b8a863f261f5504b28bdee4152a4cd80f97": {
+      "image_id": "bfbbccba00eece7982ef1d5e85414b8a863f261f5504b28bdee4152a4cd80f97",
+      "sha256": "bfbbccba00eece7982ef1d5e85414b8a863f261f5504b28bdee4152a4cd80f97",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "revolve",
+      "first_seen_image_url": "https://is4.revolveassets.com/images/p4/n/tv/PLAU-MA8W_V2.jpg",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=revolve\\category=women\\position=accessories\\revolve_women_accessories_bfbbccba_20260617T113033.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=revolve/category=women/position=accessories/revolve_women_accessories_bfbbccba_20260617T113033.avif",
+      "first_seen_timestamp": "2026-06-17T11:30:33.822Z"
+    },
+    "868d2a7b45fff9a52fbf03d099bbf587b95d436f9b37b92cd131e5880bfafca5": {
+      "image_id": "868d2a7b45fff9a52fbf03d099bbf587b95d436f9b37b92cd131e5880bfafca5",
+      "sha256": "868d2a7b45fff9a52fbf03d099bbf587b95d436f9b37b92cd131e5880bfafca5",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "revolve",
+      "first_seen_image_url": "https://is4.revolveassets.com/images/p4/n/tv/CITI-WJ1775_V1.jpg",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=revolve\\category=men\\position=upper_garment\\revolve_men_upper_garment_868d2a7b_20260617T113134.webp",
+      "original_s3_key": "raw-images/week=2026-W25/portal=revolve/category=men/position=upper_garment/revolve_men_upper_garment_868d2a7b_20260617T113134.webp",
+      "first_seen_timestamp": "2026-06-17T11:31:34.879Z"
+    },
+    "96ef4c32eb6317825c2dcf1edb350a8962697b251558f135dfddf56b15b352e4": {
+      "image_id": "96ef4c32eb6317825c2dcf1edb350a8962697b251558f135dfddf56b15b352e4",
+      "sha256": "96ef4c32eb6317825c2dcf1edb350a8962697b251558f135dfddf56b15b352e4",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "revolve",
+      "first_seen_image_url": "https://is4.revolveassets.com/images/p4/n/uv/CITI-WJ1775_V1.jpg",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=revolve\\category=men\\position=upper_garment\\revolve_men_upper_garment_96ef4c32_20260617T113136.webp",
+      "original_s3_key": "raw-images/week=2026-W25/portal=revolve/category=men/position=upper_garment/revolve_men_upper_garment_96ef4c32_20260617T113136.webp",
+      "first_seen_timestamp": "2026-06-17T11:31:36.918Z"
+    },
+    "3aad8e4ac70cb0c340828715394a6ca1775d883c04cb3f231085ec30d12e3d97": {
+      "image_id": "3aad8e4ac70cb0c340828715394a6ca1775d883c04cb3f231085ec30d12e3d97",
+      "sha256": "3aad8e4ac70cb0c340828715394a6ca1775d883c04cb3f231085ec30d12e3d97",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "revolve",
+      "first_seen_image_url": "https://is4.revolveassets.com/images/p4/n/tv/CITI-WJ1775_V4.jpg",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=revolve\\category=men\\position=upper_garment\\revolve_men_upper_garment_3aad8e4a_20260617T113139.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=revolve/category=men/position=upper_garment/revolve_men_upper_garment_3aad8e4a_20260617T113139.avif",
+      "first_seen_timestamp": "2026-06-17T11:31:39.104Z"
+    },
+    "05e9723842aba06405a355329bdb5e72ec1bed5a9c344239dccb330ae9181863": {
+      "image_id": "05e9723842aba06405a355329bdb5e72ec1bed5a9c344239dccb330ae9181863",
+      "sha256": "05e9723842aba06405a355329bdb5e72ec1bed5a9c344239dccb330ae9181863",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "revolve",
+      "first_seen_image_url": "https://is4.revolveassets.com/images/p4/n/tv/ASTR-WD190_V1.jpg",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=revolve\\category=men\\position=upper_garment\\revolve_men_upper_garment_05e97238_20260617T113140.webp",
+      "original_s3_key": "raw-images/week=2026-W25/portal=revolve/category=men/position=upper_garment/revolve_men_upper_garment_05e97238_20260617T113140.webp",
+      "first_seen_timestamp": "2026-06-17T11:31:40.058Z"
+    },
+    "b3d9e622cea4942cff22bb61bc25bcb5a6075662219aaaeb1d7f854d71121dc4": {
+      "image_id": "b3d9e622cea4942cff22bb61bc25bcb5a6075662219aaaeb1d7f854d71121dc4",
+      "sha256": "b3d9e622cea4942cff22bb61bc25bcb5a6075662219aaaeb1d7f854d71121dc4",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "revolve",
+      "first_seen_image_url": "https://is4.revolveassets.com/images/p4/n/uv/ASTR-WD190_V1.jpg",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=revolve\\category=men\\position=upper_garment\\revolve_men_upper_garment_b3d9e622_20260617T113142.webp",
+      "original_s3_key": "raw-images/week=2026-W25/portal=revolve/category=men/position=upper_garment/revolve_men_upper_garment_b3d9e622_20260617T113142.webp",
+      "first_seen_timestamp": "2026-06-17T11:31:42.630Z"
+    },
+    "ac4a631bfd167356c51d869918017a5a2a7a378497f1f6778615f6090a0e15f5": {
+      "image_id": "ac4a631bfd167356c51d869918017a5a2a7a378497f1f6778615f6090a0e15f5",
+      "sha256": "ac4a631bfd167356c51d869918017a5a2a7a378497f1f6778615f6090a0e15f5",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "revolve",
+      "first_seen_image_url": "https://is4.revolveassets.com/images/p4/n/tv/ASTR-WD190_V3.jpg",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=revolve\\category=men\\position=upper_garment\\revolve_men_upper_garment_ac4a631b_20260617T113145.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=revolve/category=men/position=upper_garment/revolve_men_upper_garment_ac4a631b_20260617T113145.avif",
+      "first_seen_timestamp": "2026-06-17T11:31:45.899Z"
+    },
+    "9f45eee0a78c08217c24af49c88067722464a2d28da8a850d353142b1cf3c658": {
+      "image_id": "9f45eee0a78c08217c24af49c88067722464a2d28da8a850d353142b1cf3c658",
+      "sha256": "9f45eee0a78c08217c24af49c88067722464a2d28da8a850d353142b1cf3c658",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "revolve",
+      "first_seen_image_url": "https://is4.revolveassets.com/images/p4/n/tv/PLAU-MA31M_V1.jpg",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=revolve\\category=men\\position=lower_garment\\revolve_men_lower_garment_9f45eee0_20260617T113156.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=revolve/category=men/position=lower_garment/revolve_men_lower_garment_9f45eee0_20260617T113156.avif",
+      "first_seen_timestamp": "2026-06-17T11:31:56.381Z"
+    },
+    "759f737bdaa0a9212f574abab625a9f08ff521bc7fa2e10acb02ebd780b18d87": {
+      "image_id": "759f737bdaa0a9212f574abab625a9f08ff521bc7fa2e10acb02ebd780b18d87",
+      "sha256": "759f737bdaa0a9212f574abab625a9f08ff521bc7fa2e10acb02ebd780b18d87",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "revolve",
+      "first_seen_image_url": "https://is4.revolveassets.com/images/p4/n/uv/PLAU-MA31M_V1.jpg",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=revolve\\category=men\\position=lower_garment\\revolve_men_lower_garment_759f737b_20260617T113157.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=revolve/category=men/position=lower_garment/revolve_men_lower_garment_759f737b_20260617T113157.avif",
+      "first_seen_timestamp": "2026-06-17T11:31:57.221Z"
+    },
+    "16f387827c0781173b557a1b0264f9c60ed3629b9db07183f38359510181b7e5": {
+      "image_id": "16f387827c0781173b557a1b0264f9c60ed3629b9db07183f38359510181b7e5",
+      "sha256": "16f387827c0781173b557a1b0264f9c60ed3629b9db07183f38359510181b7e5",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "revolve",
+      "first_seen_image_url": "https://is4.revolveassets.com/images/p4/n/tv/PLAU-MA31M_V2.jpg",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=revolve\\category=men\\position=lower_garment\\revolve_men_lower_garment_16f38782_20260617T113159.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=revolve/category=men/position=lower_garment/revolve_men_lower_garment_16f38782_20260617T113159.avif",
+      "first_seen_timestamp": "2026-06-17T11:31:59.324Z"
+    },
+    "09fcb3945f543bc7382291274e44e822cd9634cba1334aa520b205670dd2b9fe": {
+      "image_id": "09fcb3945f543bc7382291274e44e822cd9634cba1334aa520b205670dd2b9fe",
+      "sha256": "09fcb3945f543bc7382291274e44e822cd9634cba1334aa520b205670dd2b9fe",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "revolve",
+      "first_seen_image_url": "https://is4.revolveassets.com/images/p4/n/tv/PLAU-MA10M_V1.jpg",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=revolve\\category=men\\position=lower_garment\\revolve_men_lower_garment_09fcb394_20260617T113201.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=revolve/category=men/position=lower_garment/revolve_men_lower_garment_09fcb394_20260617T113201.avif",
+      "first_seen_timestamp": "2026-06-17T11:32:01.310Z"
+    },
+    "b1e5d2030fe0bf1fd6181d9a85639082409a5db5b9add1092aeb40ebad497e30": {
+      "image_id": "b1e5d2030fe0bf1fd6181d9a85639082409a5db5b9add1092aeb40ebad497e30",
+      "sha256": "b1e5d2030fe0bf1fd6181d9a85639082409a5db5b9add1092aeb40ebad497e30",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "revolve",
+      "first_seen_image_url": "https://is4.revolveassets.com/images/p4/n/uv/PLAU-MA10M_V1.jpg",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=revolve\\category=men\\position=lower_garment\\revolve_men_lower_garment_b1e5d203_20260617T113202.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=revolve/category=men/position=lower_garment/revolve_men_lower_garment_b1e5d203_20260617T113202.avif",
+      "first_seen_timestamp": "2026-06-17T11:32:02.310Z"
+    },
+    "9b0a0ebb05b82ba8db2b06feda81995c98adb3e6bf6ea9d067cb98298fb30021": {
+      "image_id": "9b0a0ebb05b82ba8db2b06feda81995c98adb3e6bf6ea9d067cb98298fb30021",
+      "sha256": "9b0a0ebb05b82ba8db2b06feda81995c98adb3e6bf6ea9d067cb98298fb30021",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "revolve",
+      "first_seen_image_url": "https://is4.revolveassets.com/images/p4/n/tv/PLAU-MA10M_V4.jpg",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=revolve\\category=men\\position=lower_garment\\revolve_men_lower_garment_9b0a0ebb_20260617T113205.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=revolve/category=men/position=lower_garment/revolve_men_lower_garment_9b0a0ebb_20260617T113205.avif",
+      "first_seen_timestamp": "2026-06-17T11:32:05.142Z"
+    },
+    "4b6a4bd0e81252f319bc65de5a03c60f834e3004f7ab6d71ee619661b12deebb": {
+      "image_id": "4b6a4bd0e81252f319bc65de5a03c60f834e3004f7ab6d71ee619661b12deebb",
+      "sha256": "4b6a4bd0e81252f319bc65de5a03c60f834e3004f7ab6d71ee619661b12deebb",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "revolve",
+      "first_seen_image_url": "https://is4.revolveassets.com/images/p4/n/tv/TONR-WZ740_V1.jpg",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=revolve\\category=men\\position=footwear\\revolve_men_footwear_4b6a4bd0_20260617T113302.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=revolve/category=men/position=footwear/revolve_men_footwear_4b6a4bd0_20260617T113302.avif",
+      "first_seen_timestamp": "2026-06-17T11:33:02.372Z"
+    },
+    "06be058cd95281fc5eb34d7cf07397f93dcdd287768f2b87728a6de8938742b6": {
+      "image_id": "06be058cd95281fc5eb34d7cf07397f93dcdd287768f2b87728a6de8938742b6",
+      "sha256": "06be058cd95281fc5eb34d7cf07397f93dcdd287768f2b87728a6de8938742b6",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "revolve",
+      "first_seen_image_url": "https://is4.revolveassets.com/images/p4/n/uv/TONR-WZ740_V1.jpg",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=revolve\\category=men\\position=footwear\\revolve_men_footwear_06be058c_20260617T113304.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=revolve/category=men/position=footwear/revolve_men_footwear_06be058c_20260617T113304.avif",
+      "first_seen_timestamp": "2026-06-17T11:33:04.725Z"
+    },
+    "ce845c2a084de23f7418f137401b54c663c597ede89876d1962d0446564258f7": {
+      "image_id": "ce845c2a084de23f7418f137401b54c663c597ede89876d1962d0446564258f7",
+      "sha256": "ce845c2a084de23f7418f137401b54c663c597ede89876d1962d0446564258f7",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "revolve",
+      "first_seen_image_url": "https://is4.revolveassets.com/images/p4/n/tv/TONR-WZ740_V2.jpg",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=revolve\\category=men\\position=footwear\\revolve_men_footwear_ce845c2a_20260617T113307.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=revolve/category=men/position=footwear/revolve_men_footwear_ce845c2a_20260617T113307.avif",
+      "first_seen_timestamp": "2026-06-17T11:33:07.390Z"
+    },
+    "33a55888bd8e763cc2e0956ad37c72b3eda0c8290d1308a1e9adc524444a671c": {
+      "image_id": "33a55888bd8e763cc2e0956ad37c72b3eda0c8290d1308a1e9adc524444a671c",
+      "sha256": "33a55888bd8e763cc2e0956ad37c72b3eda0c8290d1308a1e9adc524444a671c",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "revolve",
+      "first_seen_image_url": "https://is4.revolveassets.com/images/p4/n/tv/LMME-WU2_V1.jpg",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=revolve\\category=women\\position=lower_garment\\revolve_women_lower_garment_33a55888_20260617T123306.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=revolve/category=women/position=lower_garment/revolve_women_lower_garment_33a55888_20260617T123306.avif",
+      "first_seen_timestamp": "2026-06-17T12:33:06.578Z"
+    },
+    "5397c49d03e4ee61723c7da561a2402112bb3937b4e36860b1bcee52e3a5edb8": {
+      "image_id": "5397c49d03e4ee61723c7da561a2402112bb3937b4e36860b1bcee52e3a5edb8",
+      "sha256": "5397c49d03e4ee61723c7da561a2402112bb3937b4e36860b1bcee52e3a5edb8",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "revolve",
+      "first_seen_image_url": "https://is4.revolveassets.com/images/p4/n/uv/LMME-WU2_V1.jpg",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=revolve\\category=women\\position=lower_garment\\revolve_women_lower_garment_5397c49d_20260617T123309.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=revolve/category=women/position=lower_garment/revolve_women_lower_garment_5397c49d_20260617T123309.avif",
+      "first_seen_timestamp": "2026-06-17T12:33:09.029Z"
+    },
+    "5987d8c853dbe10911285d75a237b921a8c8517857b9822bc69385cd1c792a28": {
+      "image_id": "5987d8c853dbe10911285d75a237b921a8c8517857b9822bc69385cd1c792a28",
+      "sha256": "5987d8c853dbe10911285d75a237b921a8c8517857b9822bc69385cd1c792a28",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "revolve",
+      "first_seen_image_url": "https://is4.revolveassets.com/images/p4/n/tv/LMME-WU2_V3.jpg",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=revolve\\category=women\\position=lower_garment\\revolve_women_lower_garment_5987d8c8_20260617T123312.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=revolve/category=women/position=lower_garment/revolve_women_lower_garment_5987d8c8_20260617T123312.avif",
+      "first_seen_timestamp": "2026-06-17T12:33:12.013Z"
+    },
+    "2b6d639c4b617dc04730c4ee83905a5593f8809616f1961cf7890d3bcd45c2ef": {
+      "image_id": "2b6d639c4b617dc04730c4ee83905a5593f8809616f1961cf7890d3bcd45c2ef",
+      "sha256": "2b6d639c4b617dc04730c4ee83905a5593f8809616f1961cf7890d3bcd45c2ef",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "revolve",
+      "first_seen_image_url": "https://is4.revolveassets.com/images/p4/n/tv/TKEE-WZ201_V1.jpg",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=revolve\\category=men\\position=footwear\\revolve_men_footwear_2b6d639c_20260617T123748.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=revolve/category=men/position=footwear/revolve_men_footwear_2b6d639c_20260617T123748.avif",
+      "first_seen_timestamp": "2026-06-17T12:37:48.766Z"
+    },
+    "1c9e1bd343704d89ba268e41be096f9b60300e184b5cff7286792b0096592db3": {
+      "image_id": "1c9e1bd343704d89ba268e41be096f9b60300e184b5cff7286792b0096592db3",
+      "sha256": "1c9e1bd343704d89ba268e41be096f9b60300e184b5cff7286792b0096592db3",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "revolve",
+      "first_seen_image_url": "https://is4.revolveassets.com/images/p4/n/uv/TKEE-WZ201_V1.jpg",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=revolve\\category=men\\position=footwear\\revolve_men_footwear_1c9e1bd3_20260617T123750.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=revolve/category=men/position=footwear/revolve_men_footwear_1c9e1bd3_20260617T123750.avif",
+      "first_seen_timestamp": "2026-06-17T12:37:50.532Z"
+    },
+    "08acfb9b0774000bb7802610ee3c9c53845e3ead6696694b0c366453c88f2ff3": {
+      "image_id": "08acfb9b0774000bb7802610ee3c9c53845e3ead6696694b0c366453c88f2ff3",
+      "sha256": "08acfb9b0774000bb7802610ee3c9c53845e3ead6696694b0c366453c88f2ff3",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "revolve",
+      "first_seen_image_url": "https://is4.revolveassets.com/images/p4/n/tv/TKEE-WZ201_V2.jpg",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=revolve\\category=men\\position=footwear\\revolve_men_footwear_08acfb9b_20260617T123754.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=revolve/category=men/position=footwear/revolve_men_footwear_08acfb9b_20260617T123754.avif",
+      "first_seen_timestamp": "2026-06-17T12:37:54.029Z"
+    },
+    "8a22d257e948ff4d0644f2061c5819ce8f276a6e46e6873df47582ad49a13e7a": {
+      "image_id": "8a22d257e948ff4d0644f2061c5819ce8f276a6e46e6873df47582ad49a13e7a",
+      "sha256": "8a22d257e948ff4d0644f2061c5819ce8f276a6e46e6873df47582ad49a13e7a",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "revolve",
+      "first_seen_image_url": "https://is4.revolveassets.com/images/p4/n/tv/AORI-WZ322_V1.jpg",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=revolve\\category=men\\position=footwear\\revolve_men_footwear_8a22d257_20260617T123756.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=revolve/category=men/position=footwear/revolve_men_footwear_8a22d257_20260617T123756.avif",
+      "first_seen_timestamp": "2026-06-17T12:37:56.451Z"
+    },
+    "8d5f190565ee0b74bc142d63ccb10c6c8eef80831b9b0b9be2a5c6f39190e41d": {
+      "image_id": "8d5f190565ee0b74bc142d63ccb10c6c8eef80831b9b0b9be2a5c6f39190e41d",
+      "sha256": "8d5f190565ee0b74bc142d63ccb10c6c8eef80831b9b0b9be2a5c6f39190e41d",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "revolve",
+      "first_seen_image_url": "https://is4.revolveassets.com/images/p4/n/uv/AORI-WZ322_V1.jpg",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=revolve\\category=men\\position=footwear\\revolve_men_footwear_8d5f1905_20260617T123758.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=revolve/category=men/position=footwear/revolve_men_footwear_8d5f1905_20260617T123758.avif",
+      "first_seen_timestamp": "2026-06-17T12:37:58.186Z"
+    },
+    "974143c9947d7a7e18920c2bf51f5512abc74e971ea04523b20a3e91cd60cedb": {
+      "image_id": "974143c9947d7a7e18920c2bf51f5512abc74e971ea04523b20a3e91cd60cedb",
+      "sha256": "974143c9947d7a7e18920c2bf51f5512abc74e971ea04523b20a3e91cd60cedb",
+      "first_seen_week": "2026-W25",
+      "first_seen_portal": "revolve",
+      "first_seen_image_url": "https://is4.revolveassets.com/images/p4/n/tv/AORI-WZ322_V2.jpg",
+      "original_local_path": "E:\\Billable Project Fashion Trends Analytics\\Fashion_Trends_Project\\data\\raw-images\\week=2026-W25\\portal=revolve\\category=men\\position=footwear\\revolve_men_footwear_974143c9_20260617T123759.avif",
+      "original_s3_key": "raw-images/week=2026-W25/portal=revolve/category=men/position=footwear/revolve_men_footwear_974143c9_20260617T123759.avif",
+      "first_seen_timestamp": "2026-06-17T12:37:59.727Z"
+    }
+  }
+}

@@ -1,0 +1,221 @@
+{
+  "run_id": "5e0ab1b5-06e5-405a-84b3-8400cc042c5b",
+  "run_ids": [
+    "5e0ab1b5-06e5-405a-84b3-8400cc042c5b"
+  ],
+  "week": "2026-W25",
+  "total_portals": 8,
+  "total_records": 144,
+  "total_success": 9,
+  "total_failed": 41,
+  "total_blocked": 37,
+  "total_duplicates": 94,
+  "total_ai_eligible": 79,
+  "total_out_of_scope": 28,
+  "total_low_resolution": 97,
+  "success_percentage": 71.53,
+  "failed_portals": [],
+  "blocked_portals": [
+    "zara",
+    "hm",
+    "vogue",
+    "mango",
+    "shein"
+  ],
+  "partial_portals": [
+    "asos",
+    "hbx"
+  ],
+  "pass_portals": [
+    "revolve"
+  ],
+  "missing_metadata_portals": [],
+  "ai_exclusion_breakdown": {
+    "accessories": 24,
+    "download_failed": 41
+  },
+  "notes": [
+    "blocked-page detection recorded protected pages; no bypass attempted"
+  ],
+  "portals": [
+    {
+      "portal": "asos",
+      "total_records": 40,
+      "total_success": 0,
+      "total_failed": 0,
+      "total_blocked": 0,
+      "total_duplicates": 40,
+      "total_ai_eligible": 30,
+      "total_out_of_scope": 10,
+      "total_low_resolution": 40,
+      "success_percentage": 100,
+      "status": "partial",
+      "ai_exclusion_breakdown": {
+        "accessories": 10
+      },
+      "notes": [
+        "low or unreadable image resolution rows present"
+      ],
+      "run_ids": [
+        "5e0ab1b5-06e5-405a-84b3-8400cc042c5b"
+      ]
+    },
+    {
+      "portal": "hbx",
+      "total_records": 28,
+      "total_success": 0,
+      "total_failed": 4,
+      "total_blocked": 0,
+      "total_duplicates": 24,
+      "total_ai_eligible": 16,
+      "total_out_of_scope": 8,
+      "total_low_resolution": 24,
+      "success_percentage": 85.71,
+      "status": "partial",
+      "ai_exclusion_breakdown": {
+        "download_failed": 4,
+        "accessories": 8
+      },
+      "notes": [
+        "failed rows present; inspect error_message values",
+        "low or unreadable image resolution rows present"
+      ],
+      "run_ids": [
+        "5e0ab1b5-06e5-405a-84b3-8400cc042c5b"
+      ]
+    },
+    {
+      "portal": "revolve",
+      "total_records": 39,
+      "total_success": 9,
+      "total_failed": 0,
+      "total_blocked": 0,
+      "total_duplicates": 30,
+      "total_ai_eligible": 33,
+      "total_out_of_scope": 6,
+      "total_low_resolution": 33,
+      "success_percentage": 100,
+      "status": "pass",
+      "ai_exclusion_breakdown": {
+        "accessories": 6
+      },
+      "notes": [
+        "low or unreadable image resolution rows present"
+      ],
+      "run_ids": [
+        "5e0ab1b5-06e5-405a-84b3-8400cc042c5b"
+      ]
+    },
+    {
+      "portal": "zara",
+      "total_records": 10,
+      "total_success": 0,
+      "total_failed": 10,
+      "total_blocked": 10,
+      "total_duplicates": 0,
+      "total_ai_eligible": 0,
+      "total_out_of_scope": 1,
+      "total_low_resolution": 0,
+      "success_percentage": 0,
+      "status": "blocked",
+      "ai_exclusion_breakdown": {
+        "download_failed": 10
+      },
+      "notes": [
+        "blocked pages detected (bot_detected, verification_page)"
+      ],
+      "run_ids": [
+        "5e0ab1b5-06e5-405a-84b3-8400cc042c5b"
+      ]
+    },
+    {
+      "portal": "hm",
+      "total_records": 9,
+      "total_success": 0,
+      "total_failed": 9,
+      "total_blocked": 9,
+      "total_duplicates": 0,
+      "total_ai_eligible": 0,
+      "total_out_of_scope": 1,
+      "total_low_resolution": 0,
+      "success_percentage": 0,
+      "status": "blocked",
+      "ai_exclusion_breakdown": {
+        "download_failed": 9
+      },
+      "notes": [
+        "blocked pages detected (bot_detected)"
+      ],
+      "run_ids": [
+        "5e0ab1b5-06e5-405a-84b3-8400cc042c5b"
+      ]
+    },
+    {
+      "portal": "vogue",
+      "total_records": 3,
+      "total_success": 0,
+      "total_failed": 3,
+      "total_blocked": 3,
+      "total_duplicates": 0,
+      "total_ai_eligible": 0,
+      "total_out_of_scope": 1,
+      "total_low_resolution": 0,
+      "success_percentage": 0,
+      "status": "blocked",
+      "ai_exclusion_breakdown": {
+        "download_failed": 3
+      },
+      "notes": [
+        "blocked pages detected (bot_detected)"
+      ],
+      "run_ids": [
+        "5e0ab1b5-06e5-405a-84b3-8400cc042c5b"
+      ]
+    },
+    {
+      "portal": "mango",
+      "total_records": 8,
+      "total_success": 0,
+      "total_failed": 8,
+      "total_blocked": 8,
+      "total_duplicates": 0,
+      "total_ai_eligible": 0,
+      "total_out_of_scope": 1,
+      "total_low_resolution": 0,
+      "success_percentage": 0,
+      "status": "blocked",
+      "ai_exclusion_breakdown": {
+        "download_failed": 8
+      },
+      "notes": [
+        "blocked pages detected (bot_detected)"
+      ],
+      "run_ids": [
+        "5e0ab1b5-06e5-405a-84b3-8400cc042c5b"
+      ]
+    },
+    {
+      "portal": "shein",
+      "total_records": 7,
+      "total_success": 0,
+      "total_failed": 7,
+      "total_blocked": 7,
+      "total_duplicates": 0,
+      "total_ai_eligible": 0,
+      "total_out_of_scope": 0,
+      "total_low_resolution": 0,
+      "success_percentage": 0,
+      "status": "blocked",
+      "ai_exclusion_breakdown": {
+        "download_failed": 7
+      },
+      "notes": [
+        "blocked pages detected (bot_detected)"
+      ],
+      "run_ids": [
+        "5e0ab1b5-06e5-405a-84b3-8400cc042c5b"
+      ]
+    }
+  ],
+  "generated_at": "2026-06-17T12:56:21.656Z"
+}
