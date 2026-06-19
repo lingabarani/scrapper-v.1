@@ -2,13 +2,16 @@ import { createHash } from 'node:crypto';
 import { writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import type { APIRequestContext } from 'playwright';
-import type { Category, ImageCandidate, MetadataRecord, PortalConfig, Position } from '../types/metadata.js';
+import type { Category, ImageCandidate, MetadataRecord, PortalConfig } from '../types/metadata.js';
 import { classifyCandidate } from './categoryClassifier.js';
 import { ensureImageOutput, s3ImageKey } from '../utils/fileManager.js';
 import { randomDelay } from '../utils/delay.js';
 import { logger } from '../utils/logger.js';
 import { addImageToRegistry, lookupImage } from './imageRegistry.js';
 import { applyAiEligibility } from './aiEligibility.js';
+import { classifyBlockedPage } from './blockedPageClassifier.js';
+import { sanitizeCategory } from './categorySanitizer.js';
+import { outOfScopeReasonForCandidate } from './clothingScopeFilter.js';
 
 const userAgent =
   'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0 Safari/537.36';
@@ -45,6 +48,10 @@ export async function downloadImage(
   const minDelay = Number(process.env.DOWNLOAD_MIN_DELAY_MS ?? 750);
   const maxDelay = Number(process.env.DOWNLOAD_MAX_DELAY_MS ?? 2500);
   let lastRecord: MetadataRecord | undefined;
+  const outOfScopeReason = outOfScopeReasonForCandidate(candidate);
+  if (outOfScopeReason) {
+    return createSkippedOutOfScopeRecord(portal, candidate, runId, week, outOfScopeReason);
+  }
 
   for (let attempt = 1; attempt <= 3; attempt += 1) {
     await randomDelay(minDelay, maxDelay);
@@ -70,6 +77,24 @@ export async function downloadImage(
   }
 
   return lastRecord ?? baseRecord(portal, candidate, runId, week, 'failed', 3, 'unknown failure');
+}
+
+export function createSkippedOutOfScopeRecord(
+  portal: PortalConfig,
+  candidate: ImageCandidate,
+  runId: string,
+  week: string,
+  reason: string,
+): MetadataRecord {
+  return {
+    ...baseRecord(portal, candidate, runId, week, 'skipped_out_of_scope', 0, `out of scope: ${reason}`, 0, candidate.categoryHint),
+    out_of_scope_for_ai_analysis: true,
+    in_scope_for_trend_analysis: false,
+    counted_toward_portal_target: false,
+    ai_eligible: false,
+    ai_ineligibility_reason: 'out_of_scope',
+    ai_exclusion_reason: 'out_of_scope',
+  };
 }
 
 async function attemptDownload(
@@ -106,9 +131,10 @@ async function attemptDownload(
 
     const imageHash = createHash('sha256').update(response.buffer).digest('hex');
     const classification = classifyCandidate(candidate, portal);
+    const category = sanitizeCategory(classification.category);
     const detectedExtension = extensionFromContentType(contentType) ?? extensionFromUrl(candidate.imageUrl) ?? '.jpg';
-    const fileName = imageFileName(portal.name, classification.category, classification.position, imageHash, detectedExtension);
-    const s3Key = s3ImageKey(week, portal.name, classification.category, classification.position, fileName);
+    const fileName = imageFileName(portal.name, category, imageHash, detectedExtension);
+    const s3Key = s3ImageKey(week, portal.name, category, fileName);
     const dimensions = imageDimensions(response.buffer, detectedExtension);
     const downloadedAt = new Date();
     const firstImageId = firstImageIdByHash.get(imageHash) ?? '';
@@ -131,15 +157,14 @@ async function attemptDownload(
           attempt,
           '',
           response.status,
-          classification.category,
-          classification.position,
+          category,
         ),
         image_id: imageHash,
         s3_image_key: s3Key,
-        category: classification.category,
-        position: classification.position,
-        subcategory: classification.subcategory,
-        garment_type: classification.garment_type,
+        category,
+        position: 'unknown',
+        subcategory: 'unknown',
+        garment_type: 'unknown',
         file_name: fileName,
         file_extension: detectedExtension.replace(/^\./, ''),
         file_size_bytes: response.buffer.length,
@@ -177,16 +202,15 @@ async function attemptDownload(
           attempt,
           '',
           response.status,
-          classification.category,
-          classification.position,
+          category,
         ),
         image_id: imageHash,
         local_file_path: registryEntry.original_local_path,
         s3_image_key: registryEntry.original_s3_key,
-        category: classification.category,
-        position: classification.position,
-        subcategory: classification.subcategory,
-        garment_type: classification.garment_type,
+        category,
+        position: 'unknown',
+        subcategory: 'unknown',
+        garment_type: 'unknown',
         file_name: fileNameFromPath(registryEntry.original_local_path) || fileNameFromPath(registryEntry.original_s3_key),
         file_extension:
           extensionFromPath(registryEntry.original_local_path) ||
@@ -225,12 +249,11 @@ async function attemptDownload(
         attempt,
         'target quota already satisfied for week; unique image not saved',
         response.status,
-        classification.category,
-        classification.position,
+        category,
       );
     }
 
-    const outputDir = await ensureImageOutput(week, portal.name, classification.category, classification.position);
+    const outputDir = await ensureImageOutput(week, portal.name, category);
     const localPath = path.join(outputDir, fileName);
     await writeFile(localPath, response.buffer);
     await addImageToRegistry({
@@ -245,14 +268,14 @@ async function attemptDownload(
     });
 
     return applyAiEligibility({
-      ...baseRecord(portal, candidate, runId, week, 'success', attempt, '', response.status, classification.category, classification.position),
+      ...baseRecord(portal, candidate, runId, week, 'success', attempt, '', response.status, category),
       image_id: imageHash,
       local_file_path: localPath,
       s3_image_key: s3Key,
-      category: classification.category,
-      position: classification.position,
-      subcategory: classification.subcategory,
-      garment_type: classification.garment_type,
+      category,
+      position: 'unknown',
+      subcategory: 'unknown',
+      garment_type: 'unknown',
       file_name: fileName,
       file_extension: detectedExtension.replace(/^\./, ''),
       file_size_bytes: response.buffer.length,
@@ -315,11 +338,9 @@ function baseRecord(
   errorMessage: string,
   httpStatus = 0,
   category?: Category,
-  position?: Position,
 ): MetadataRecord {
-  const classification = category && position ? undefined : classifyCandidate(candidate, portal);
-  const resolvedCategory = category ?? classification?.category ?? 'unknown';
-  const resolvedPosition = position ?? classification?.position ?? 'unknown';
+  const classification = category ? undefined : classifyCandidate(candidate, portal);
+  const resolvedCategory = sanitizeCategory(category ?? classification?.category ?? 'unknown');
   const now = new Date();
   return applyAiEligibility({
     image_id: '',
@@ -327,9 +348,9 @@ function baseRecord(
     week,
     portal: portal.name,
     category: resolvedCategory,
-    position: resolvedPosition,
-    subcategory: classification?.subcategory ?? 'unknown',
-    garment_type: classification?.garment_type ?? (resolvedPosition === 'unknown' ? '' : resolvedPosition),
+    position: 'unknown',
+    subcategory: 'unknown',
+    garment_type: 'unknown',
     product_name: candidate.productText ?? candidate.altText ?? '',
     brand: portal.label,
     source_page_url: candidate.productUrl ?? candidate.pageUrl,
@@ -350,8 +371,13 @@ function baseRecord(
     duplicate_of: '',
     first_seen_week: '',
     retry_count: retryCount,
-    blocked_status: 'none',
-    out_of_scope_for_ai_analysis: resolvedPosition === 'accessories',
+    blocked_status: classifyBlockedPage({
+      http_status: httpStatus,
+      body_snippet: errorMessage,
+      final_url: candidate.imageUrl,
+      portal,
+    }),
+    out_of_scope_for_ai_analysis: false,
     ai_eligible: false,
     ai_ineligibility_reason: '',
     ai_exclusion_reason: '',
@@ -362,7 +388,13 @@ function baseRecord(
 }
 
 function isTerminalStatus(status: MetadataRecord['download_status']): boolean {
-  return status === 'success' || status === 'skipped_duplicate' || status === 'skipped_duplicate_current_run' || status === 'skipped_previous_week_duplicate';
+  return (
+    status === 'success' ||
+    status === 'skipped_out_of_scope' ||
+    status === 'skipped_duplicate' ||
+    status === 'skipped_duplicate_current_run' ||
+    status === 'skipped_previous_week_duplicate'
+  );
 }
 
 function fileNameFromPath(value: string): string {
@@ -374,9 +406,10 @@ function extensionFromPath(value: string): string {
   return match?.[1].toLowerCase() ?? '';
 }
 
-function imageFileName(portal: string, category: Category, position: Position, imageHash: string, extension: string): string {
+function imageFileName(portal: string, category: Category, imageHash: string, extension: string): string {
   const timestamp = new Date().toISOString().replace(/[-:]/g, '').replace(/\.\d{3}Z$/, '');
-  return `${portal}_${category}_${position}_${imageHash.slice(0, 8)}_${timestamp}${extension}`;
+  const cleanExt = extension.startsWith('.') ? extension.slice(1) : extension;
+  return `${portal}_${category}_${imageHash.slice(0, 8)}_${timestamp}.${cleanExt}`;
 }
 
 function browserHeaders(referer: string, cookieHeader?: string): Record<string, string> {

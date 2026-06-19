@@ -24,7 +24,21 @@ If timeouts persist, the portal may be blocking automation or redirecting by reg
 
 ## Verification or Block Pages
 
-The runner checks for common verification-page titles such as CAPTCHA or access denied and lets Crawlee retry the request. If a portal repeatedly fails this way, lower concurrency, increase delays, or mark the portal as technically constrained in the execution report.
+The runner classifies block-like pages as `captcha`, `verification_page`, `access_denied`, `rate_limited`, `empty_response`, `bot_detected`, `cloudflare`, `akamai`, `datadome`, `imperva`, `perimeterx`, `fastly`, or `generic_waf`.
+
+- CAPTCHA and verification pages are recorded and stopped. There is no CAPTCHA solving or challenge bypass.
+- WAF/vendor labels are for diagnostics only. They do not enable bypass behavior.
+- `403` / `access_denied` retries once later with session retirement.
+- `429` / `rate_limited` uses exponential backoff with jitter.
+- Empty responses retry once after a delay.
+
+Inspect diagnostics at:
+
+```text
+data/reports/week=YYYY-WW/diagnostics/portal=<portal>/
+```
+
+If a portal repeatedly fails this way, lower concurrency, increase pacing/backoff delays, or mark the portal as technically constrained in the execution report.
 
 ## No Product URLs Matched
 
@@ -40,6 +54,29 @@ Common causes:
 - Image URL is temporary or region-locked.
 - Hotlink protection requires stricter Referer or cookies.
 - CAPTCHA or bot protection blocks the browser session.
+
+Image download failures also classify `403`, `429`, and empty responses into `blocked_status` in metadata.
+
+## Selenium Fallback
+
+Selenium fallback is intentionally restricted to Zara and Shein.
+
+- It waits for `body`.
+- It uses bounded scrolling and image-count stabilization.
+- It captures screenshot/source diagnostics on blocked or failed pages.
+- It uses one retry budget per target.
+- It does not solve CAPTCHA or bypass protection.
+
+Run manually only when needed:
+
+```bash
+npm run scrape:zara:selenium -- --portal=zara
+npx tsx src/fallbacks/sheinSeleniumScraper.ts
+```
+
+## Category Scope
+
+The scraper targets configured category/listing pages and records category-level metadata. Upper/lower/footwear and richer garment attributes are expected to be classified later by the AI/Bedrock analysis pipeline.
 
 ## Robots.txt Blocks a URL
 

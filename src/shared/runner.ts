@@ -1,9 +1,9 @@
 import { randomUUID } from 'node:crypto';
 import { readdir } from 'node:fs/promises';
 import { PlaywrightCrawler } from 'crawlee';
-import type { Category, ImageCandidate, MetadataRecord, PortalConfig, PortalRunSummary, Position, RunnerOptions, ScrapeTarget } from '../types/metadata.js';
+import type { Category, ImageCandidate, MetadataRecord, PortalConfig, PortalRunSummary, RunnerOptions, ScrapeTarget } from '../types/metadata.js';
 import { portalKeys, portals } from '../config/portals.js';
-import { downloadImage, resetImageDedupe } from './imageDownloader.js';
+import { createSkippedOutOfScopeRecord, downloadImage, resetImageDedupe } from './imageDownloader.js';
 import { extractImageCandidates, slowScroll } from '../utils/imageExtractor.js';
 import { writeMetadataFiles } from './metadataWriter.js';
 import { ensurePortalOutput, portalMetadataPath, rawImagesDir } from '../utils/fileManager.js';
@@ -16,6 +16,11 @@ import { generateCoverageAudit } from '../reports/coverageAudit.js';
 import { generateDuplicateDebugReport } from '../reports/duplicateDebug.js';
 import { generateIngestionSummary } from '../reports/ingestionSummary.js';
 import { createPortalTargetTracker, emptyBucketCounts, isSuccessfulInScopeRecord } from './targetTracker.js';
+import { classifyBlockedPage, isTerminalBlockedStatus, type BlockedPageStatus } from './blockedPageClassifier.js';
+import { capturePlaywrightFailureDiagnostics, saveFailureDiagnostics } from './failureDiagnostics.js';
+import { backoffForBlockedStatus, pacePortalRequest } from './requestPacing.js';
+import { sanitizeCategory, sanitizeMetadataRecord } from './categorySanitizer.js';
+import { outOfScopeReasonForCandidate } from './clothingScopeFilter.js';
 
 export async function runPortals(options: RunnerOptions): Promise<PortalRunSummary[]> {
   const runId = randomUUID();
@@ -91,9 +96,9 @@ export async function runPortal(
     useSessionPool: true,
     persistCookiesPerSession: true,
     sessionPoolOptions: {
-      maxPoolSize: Number(process.env.CRAWLER_SESSION_POOL_SIZE ?? 4),
+      maxPoolSize: Number(process.env.CRAWLER_SESSION_POOL_SIZE ?? portal.sessionPoolSize ?? 4),
       sessionOptions: {
-        maxUsageCount: Number(process.env.CRAWLER_SESSION_MAX_USAGE_COUNT ?? 20),
+        maxUsageCount: Number(process.env.CRAWLER_SESSION_MAX_USAGE_COUNT ?? portal.sessionMaxUsageCount ?? 20),
       },
     },
     launchContext: {
@@ -109,38 +114,78 @@ export async function runPortal(
         });
       },
     ],
-    requestHandler: async ({ page, request }) => {
+    requestHandler: async ({ page, request, response, session }) => {
       if (targetTracker.isComplete()) return;
+      await pacePortalRequest(request.url, {
+        portal: portal.key,
+        minDelayMs: portal.minDelayMs,
+        maxDelayMs: portal.maxDelayMs,
+      });
       logger.info('Opening portal page', { portal: portal.key, url: request.url });
-      await page.waitForLoadState('domcontentloaded');
-      await page.waitForTimeout(2500);
+      // For JS-heavy portals (Zara, Revolve, H&M, Shein), wait for network to idle
+      // so the product grid has time to render via JS/API calls
+      const jsHeavyPortals = ['zara', 'revolve', 'hm', 'shein', 'mango', 'hbx'];
+      if (jsHeavyPortals.includes(portal.key)) {
+        await page.waitForLoadState('networkidle', { timeout: 20000 }).catch(() => page.waitForLoadState('domcontentloaded'));
+        await page.waitForTimeout(4000);
+      } else {
+        await page.waitForLoadState('domcontentloaded');
+        await page.waitForTimeout(2500);
+      }
       const target = request.userData.target as ScrapeTarget & { targetId: string };
       const pageText = await bodyText(page);
-      await assertNotBlocked(await page.title(), page.url(), pageText, portal);
-      if (isBadPageText(pageText, portal)) {
+      const pageTitle = await page.title().catch(() => '');
+      const blockedStatus = classifyBlockedPage({
+        http_status: response?.status(),
+        page_title: pageTitle,
+        final_url: page.url(),
+        body_snippet: pageText.slice(0, 2000),
+        portal,
+      });
+
+      if (blockedStatus !== 'none') {
         blockedPages += 1;
-        records.push(failedPageRecord(portal, request.url, runId, week, new Error('Bad or unavailable page detected'), true, target));
+        await capturePlaywrightFailureDiagnostics(page, {
+          week,
+          portal: portal.name,
+          blockedStatus,
+          reason: `Blocked or unavailable page detected (${blockedStatus})`,
+          retryCount: request.retryCount,
+          pageTitle,
+          bodySnippet: pageText.slice(0, 2000),
+        });
+        if (isTerminalBlockedStatus(blockedStatus)) {
+          request.noRetry = true;
+          records.push(failedPageRecord(portal, request.url, runId, week, new Error(`Blocked page detected: ${blockedStatus}`), true, target, blockedStatus));
+          return;
+        }
+        if (shouldRetryBlockedRequest(blockedStatus, request.retryCount)) {
+          session?.markBad();
+          session?.retire();
+          await backoffForBlockedStatus(blockedStatus, request.retryCount);
+          throw new Error(`Retryable blocked page detected: ${blockedStatus}`);
+        }
+        request.noRetry = true;
+        records.push(failedPageRecord(portal, request.url, runId, week, new Error(`Blocked page detected: ${blockedStatus}`), true, target, blockedStatus));
         return;
       }
-      await slowScroll(page);
+      await slowScroll(page, {
+        maxScrolls: maxScrollsForPortal(portal),
+        stableImageChecks: portal.imageStabilizationRounds,
+      });
       await page.waitForTimeout(1000);
 
-      const categoryHint = target.category;
-      const positionHint = target.position;
-      const subcategoryHint = target.subcategory;
+      const categoryHint = sanitizeCategory(target.category);
       const targetQuota = target.maxImages ?? perTargetQuota(maxImages(portal, options), startEntries.length);
       const targetDone = targetTerminalCounts.get(target.targetId) ?? 0;
       const candidates = uniqueByUrl(await extractImageCandidates(page, portal, target), seenImageUrls).map((candidate) => ({
         ...candidate,
         categoryHint,
-        positionHint,
-        subcategoryHint,
       }));
       imagesFound += candidates.length;
       logger.info('Image candidates extracted', {
         portal: portal.key,
         category: categoryHint,
-        position: positionHint,
         count: candidates.length,
         targetQuota,
       });
@@ -153,8 +198,15 @@ export async function runPortal(
         if (targetTracker.isComplete()) break;
         const currentTargetDone = targetTerminalCounts.get(target.targetId) ?? targetDone;
         if (currentTargetDone >= targetQuota) break;
+        const outOfScopeReason = outOfScopeReasonForCandidate(candidate);
+        if (outOfScopeReason) {
+          const record = createSkippedOutOfScopeRecord(portal, candidate, runId, week, outOfScopeReason);
+          records.push(record);
+          targetTracker.update(record);
+          continue;
+        }
         const cookieHeader = await cookieHeaderFor(page.context(), candidate.imageUrl);
-        const targetAlreadySatisfied = await existingTargetImageCount(week, portal.name, categoryHint, positionHint) >= targetQuota;
+        const targetAlreadySatisfied = await existingTargetImageCount(week, portal.name, categoryHint) >= targetQuota;
         const record = await downloadImage(portal, candidate, page.context().request, cookieHeader, {
           runId,
           week,
@@ -217,11 +269,37 @@ async function runMangoHttpPortal(
     logger.info('Opening Mango catalog page', { portal: portal.key, url: entry.url });
 
     try {
+      await pacePortalRequest(entry.url, {
+        portal: portal.key,
+        minDelayMs: portal.minDelayMs,
+        maxDelayMs: portal.maxDelayMs,
+      });
       const response = await fetch(entry.url, { headers: mangoCatalogHeaders(portal, entry.url) });
       const html = await response.text();
-      if (!response.ok || isMangoBlockedHtml(html, response.status)) {
-        const blocked = response.status === 403 || isMangoBlockedHtml(html, response.status);
+      const blockedStatus = classifyBlockedPage({
+        http_status: response.status,
+        page_title: titleFromHtml(html),
+        final_url: response.url || entry.url,
+        body_snippet: html.slice(0, 2000),
+        portal,
+      });
+      if (!response.ok || blockedStatus !== 'none' || isMangoBlockedHtml(html, response.status)) {
+        const blocked = blockedStatus !== 'none' || response.status === 403 || isMangoBlockedHtml(html, response.status);
         blockedPages += blocked ? 1 : 0;
+        if (blocked) {
+          await saveFailureDiagnostics({
+            week,
+            portal: portal.name,
+            blockedStatus: blockedStatus === 'none' ? 'access_denied' : blockedStatus,
+            finalUrl: response.url || entry.url,
+            pageTitle: titleFromHtml(html),
+            bodySnippet: html.slice(0, 2000),
+            html,
+            reason: `Mango catalog HTTP ${response.status}`,
+            retryCount: 0,
+          });
+          await backoffForBlockedStatus(blockedStatus === 'none' ? 'access_denied' : blockedStatus, 0);
+        }
         records.push(
           failedPageRecord(
             portal,
@@ -231,6 +309,7 @@ async function runMangoHttpPortal(
             new Error(`Mango catalog HTTP ${response.status}${blocked ? ' blocked' : ''}`),
             blocked,
             entry,
+            blocked ? (blockedStatus === 'none' ? 'access_denied' : blockedStatus) : 'none',
           ),
         );
         continue;
@@ -240,15 +319,12 @@ async function runMangoHttpPortal(
       const targetDone = targetTerminalCounts.get(entry.targetId) ?? 0;
       const candidates = uniqueByUrl(extractMangoCandidatesFromHtml(html, response.url || entry.url), seenImageUrls).map((candidate) => ({
         ...candidate,
-        categoryHint: entry.category,
-        positionHint: entry.position,
-        subcategoryHint: entry.subcategory,
+        categoryHint: sanitizeCategory(entry.category),
       }));
       imagesFound += candidates.length;
       logger.info('Image candidates extracted', {
         portal: portal.key,
         category: entry.category,
-        position: entry.position,
         count: candidates.length,
         targetQuota,
         extractionMode: 'mango-http-catalog',
@@ -263,6 +339,13 @@ async function runMangoHttpPortal(
         if (targetTracker.isComplete()) break;
         const currentTargetDone = targetTerminalCounts.get(entry.targetId) ?? targetDone;
         if (currentTargetDone >= targetQuota) break;
+        const outOfScopeReason = outOfScopeReasonForCandidate(candidate);
+        if (outOfScopeReason) {
+          const record = createSkippedOutOfScopeRecord(portal, candidate, runId, week, outOfScopeReason);
+          records.push(record);
+          targetTracker.update(record);
+          continue;
+        }
         const record = await downloadImage(portal, candidate, undefined, undefined, {
           runId,
           week,
@@ -277,7 +360,7 @@ async function runMangoHttpPortal(
     } catch (error) {
       const blocked = isBlockedError(error, portal);
       blockedPages += blocked ? 1 : 0;
-      records.push(failedPageRecord(portal, entry.url, runId, week, error, blocked, entry));
+      records.push(failedPageRecord(portal, entry.url, runId, week, error, blocked, entry, blocked ? isBlockedMessageStatus(error, portal) : 'none'));
     }
   }
 
@@ -363,6 +446,10 @@ function isMangoBlockedHtml(html: string, status: number): boolean {
   return status === 403 || /<title>\s*access denied\s*<\/title>/i.test(html) || firstChunk.includes('errors.edgesuite.net');
 }
 
+function titleFromHtml(html: string): string {
+  return html.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1]?.replace(/\s+/g, ' ').trim() ?? '';
+}
+
 function absoluteHtmlUrl(value: string, baseUrl: string): string | undefined {
   try {
     return new URL(value, baseUrl).toString();
@@ -400,7 +487,7 @@ function breadcrumbFromMangoUrl(pageUrl: string): string {
 
 async function safeWriteMetadataFiles(week: string, records: MetadataRecord[]): Promise<void> {
   try {
-    await writeMetadataFiles(week, records);
+    await writeMetadataFiles(week, records.map(sanitizeMetadataRecord));
   } catch (error) {
     logger.error('Metadata write failed', {
       week,
@@ -433,6 +520,17 @@ function summaryFromRecords(
   targetProgress?: ReturnType<typeof createPortalTargetTracker>['progress'],
 ): PortalRunSummary {
   const failedDownloads = records.filter((record) => record.download_status === 'failed').length;
+  const categoryCounts: Record<string, number> = {};
+  for (const record of records) {
+    if (record.download_status === 'success') {
+      const category = sanitizeCategory(record.category);
+      categoryCounts[category] = (categoryCounts[category] ?? 0) + 1;
+    }
+  }
+  const targetVal = targetProgress?.target_total ?? 300;
+  const validVal = targetProgress?.valid_in_scope_count ?? records.filter(isSuccessfulInScopeRecord).length;
+  const completionPercentage = targetVal > 0 ? Math.min(100, Math.round((validVal / targetVal) * 100)) : 0;
+
   return {
     portal: portal.key,
     week,
@@ -450,10 +548,10 @@ function summaryFromRecords(
     failed_downloads: failedDownloads,
     blocked_pages: blockedPages,
     out_of_scope_count: records.filter((record) => record.out_of_scope_for_ai_analysis).length,
-    valid_in_scope_count: targetProgress?.valid_in_scope_count ?? records.filter(isSuccessfulInScopeRecord).length,
-    accessories_count: targetProgress?.accessories_count ?? records.filter((record) => record.target_bucket === 'accessories_out_of_scope').length,
-    unknown_count: targetProgress?.unknown_count ?? records.filter((record) => record.target_bucket === 'unknown_out_of_scope').length,
+    valid_in_scope_count: validVal,
     bucket_counts: targetProgress?.bucket_counts ?? bucketCountsFromRecords(records),
+    category_counts: categoryCounts,
+    completion_percentage: completionPercentage,
     failures: failedDownloads,
     metadataPath: portalMetadataPath(portal.name, week),
   };
@@ -463,7 +561,8 @@ function bucketCountsFromRecords(records: MetadataRecord[]): Record<string, numb
   const counts = emptyBucketCounts();
   for (const record of records.filter(isSuccessfulInScopeRecord)) {
     const bucket = record.target_bucket ?? '';
-    if (bucket in counts) counts[bucket as keyof typeof counts] += 1;
+    const sanitizedBucket = sanitizeCategory(bucket);
+    if (sanitizedBucket in counts) counts[sanitizedBucket as keyof typeof counts] += 1;
   }
   return counts;
 }
@@ -483,9 +582,9 @@ function failedPortalSummary(portal: PortalConfig['key'], runId: string, week: s
     blocked_pages: isBlockedMessage(error) ? 1 : 0,
     out_of_scope_count: 0,
     valid_in_scope_count: 0,
-    accessories_count: 0,
-    unknown_count: 0,
     bucket_counts: emptyBucketCounts(),
+    category_counts: {},
+    completion_percentage: 0,
     failures: 1,
     metadataPath: portalMetadataPath(portal, week),
   };
@@ -503,7 +602,6 @@ function startEntriesFor(portal: PortalConfig, startUrl: string | undefined, por
         portal: portal.key,
         url: startUrl,
         category: portal.defaultCategory ?? 'unknown',
-        position: 'unknown',
         maxImages: portalMax,
         targetId: `${portal.key}:custom:0`,
       },
@@ -512,12 +610,13 @@ function startEntriesFor(portal: PortalConfig, startUrl: string | undefined, por
   const targets: ScrapeTarget[] =
     portal.scrapeTargets.length > 0
       ? portal.scrapeTargets
-      : portal.categoryEntryUrls.map((entry) => ({ ...entry, position: 'unknown' as Position }));
+      : portal.categoryEntryUrls.map((entry) => ({ ...entry }));
   return targets.map((target, index) => ({
     ...target,
+    category: sanitizeCategory(target.category),
     portal: target.portal ?? portal.key,
     maxImages: Math.min(target.maxImages ?? quota, quota),
-    targetId: `${portal.key}:${target.category}:${target.position}:${index}`,
+    targetId: `${portal.key}:${sanitizeCategory(target.category)}:${index}`,
   }));
 }
 
@@ -556,9 +655,27 @@ function isBlockedError(error: unknown, portal: PortalConfig): boolean {
 }
 
 function isBlockedMessage(error: unknown, portal?: PortalConfig): boolean {
-  const message = String(error).toLowerCase();
-  const indicators = portal?.blockedPageIndicators ?? ['captcha', 'access denied', 'verify you are human', 'blocked'];
-  return indicators.some((indicator) => message.includes(indicator.toLowerCase()));
+  return isBlockedMessageStatus(error, portal) !== 'none';
+}
+
+function isBlockedMessageStatus(error: unknown, portal?: PortalConfig): BlockedPageStatus {
+  const message = String(error);
+  return classifyBlockedPage({
+    body_snippet: message,
+    portal,
+  });
+}
+
+function shouldRetryBlockedRequest(status: BlockedPageStatus, retryCount: number): boolean {
+  if (status === 'rate_limited') return retryCount < 3;
+  if (status === 'cloudflare' || status === 'akamai' || status === 'datadome' || status === 'imperva' || status === 'generic_waf') return retryCount < 2;
+  if (status === 'access_denied' || status === 'empty_response') return retryCount < 1;
+  return false;
+}
+
+function maxScrollsForPortal(portal: PortalConfig): number {
+  const envValue = process.env[`CRAWLER_${portal.key.toUpperCase()}_MAX_SCROLLS`];
+  return Number(envValue ?? process.env.CRAWLER_MAX_SCROLLS ?? portal.maxScrollRounds ?? 8);
 }
 
 function failedPageRecord(
@@ -568,17 +685,19 @@ function failedPageRecord(
   week: string,
   error: unknown,
   blocked: boolean,
-  target?: Pick<ScrapeTarget, 'category' | 'position'>,
+  target?: Pick<ScrapeTarget, 'category'>,
+  blockedStatus?: BlockedPageStatus,
 ): MetadataRecord {
+  const resolvedCategory = sanitizeCategory(target?.category ?? portal.defaultCategory ?? 'unknown');
   return applyAiEligibility({
     image_id: '',
     scraper_run_id: runId,
     week,
     portal: portal.name,
-    category: target?.category ?? portal.defaultCategory ?? 'unknown',
-    position: target?.position ?? 'unknown',
+    category: resolvedCategory,
+    position: 'unknown',
     subcategory: 'unknown',
-    garment_type: '',
+    garment_type: 'unknown',
     product_name: '',
     brand: portal.label,
     source_page_url: pageUrl,
@@ -599,8 +718,8 @@ function failedPageRecord(
     duplicate_of: '',
     first_seen_week: '',
     retry_count: Number(process.env.CRAWLER_MAX_REQUEST_RETRIES ?? 2),
-    blocked_status: blocked ? blockedStatusFromError(error) : 'none',
-    out_of_scope_for_ai_analysis: target?.position === 'accessories',
+    blocked_status: blocked ? (blockedStatus ?? blockedStatusFromError(error)) : 'none',
+    out_of_scope_for_ai_analysis: false,
     ai_eligible: false,
     ai_ineligibility_reason: '',
     ai_exclusion_reason: '',
@@ -615,9 +734,9 @@ async function cookieHeaderFor(context: { cookies: (urls?: string | string[]) =>
   return cookies.map((cookie) => `${cookie.name}=${cookie.value}`).join('; ');
 }
 
-async function existingTargetImageCount(week: string, portal: string, category: Category, position: Position): Promise<number> {
+async function existingTargetImageCount(week: string, portal: string, category: Category): Promise<number> {
   try {
-    return (await readdir(rawImagesDir(week, portal, category, position), { withFileTypes: true })).filter((entry) => entry.isFile()).length;
+    return (await readdir(rawImagesDir(week, portal, sanitizeCategory(category)), { withFileTypes: true })).filter((entry) => entry.isFile()).length;
   } catch {
     return 0;
   }
@@ -633,9 +752,5 @@ function isoWeek(date: Date): string {
 }
 
 function blockedStatusFromError(error: unknown): MetadataRecord['blocked_status'] {
-  const message = String(error).toLowerCase();
-  if (message.includes('captcha')) return 'captcha';
-  if (message.includes('verification') || message.includes('verify you are human')) return 'verification_page';
-  if (message.includes('access denied')) return 'access_denied';
-  return 'bot_detected';
+  return classifyBlockedPage({ body_snippet: String(error) });
 }

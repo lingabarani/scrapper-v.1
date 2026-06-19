@@ -3,21 +3,47 @@ import type { ImageCandidate, PortalConfig, ScrapeTarget } from '../types/metada
 import { absoluteUrl, canonicalImageUrl, isProductUrl, isUsableImageUrl } from './urlSafety.js';
 import { logger } from './logger.js';
 
-export async function slowScroll(page: Page): Promise<void> {
-  await page.evaluate(async () => {
-    await new Promise<void>((resolve) => {
-      let total = 0;
-      const distance = 450;
-      const timer = window.setInterval(() => {
-        window.scrollBy(0, distance);
-        total += distance;
-        if (total >= document.body.scrollHeight - window.innerHeight) {
-          window.clearInterval(timer);
-          resolve();
-        }
-      }, 300);
+export interface ScrollStabilizationOptions {
+  maxScrolls?: number;
+  scrollDelayMs?: number;
+  stableImageChecks?: number;
+  imageCheckIntervalMs?: number;
+}
+
+export async function slowScroll(page: Page, options: ScrollStabilizationOptions = {}): Promise<void> {
+  const maxScrolls = Math.max(1, options.maxScrolls ?? Number(process.env.CRAWLER_MAX_SCROLLS ?? 8));
+  const scrollDelayMs = Math.max(100, options.scrollDelayMs ?? 500);
+
+  for (let index = 0; index < maxScrolls; index += 1) {
+    const reachedEnd = await page.evaluate(() => {
+      window.scrollBy(0, Math.floor(window.innerHeight * 0.85));
+      return window.scrollY + window.innerHeight >= document.body.scrollHeight - 8;
     });
-  });
+    await page.waitForTimeout(scrollDelayMs);
+    if (reachedEnd) break;
+  }
+
+  await waitForImageCountToStabilize(page, options);
+}
+
+export async function waitForImageCountToStabilize(page: Page, options: ScrollStabilizationOptions = {}): Promise<number> {
+  const stableImageChecks = Math.max(1, options.stableImageChecks ?? 3);
+  const imageCheckIntervalMs = Math.max(100, options.imageCheckIntervalMs ?? 700);
+  const maxChecks = Math.max(stableImageChecks + 1, Number(process.env.CRAWLER_IMAGE_STABILIZATION_CHECKS ?? 8));
+  let previousCount = -1;
+  let stableCount = 0;
+  let latestCount = 0;
+
+  for (let index = 0; index < maxChecks; index += 1) {
+    latestCount = await page.locator('img').count().catch(() => 0);
+    if (latestCount === previousCount) stableCount += 1;
+    else stableCount = 0;
+    if (stableCount >= stableImageChecks) return latestCount;
+    previousCount = latestCount;
+    await page.waitForTimeout(imageCheckIntervalMs);
+  }
+
+  return latestCount;
 }
 
 export async function extractImageCandidates(page: Page, portal: PortalConfig, target?: ScrapeTarget): Promise<ImageCandidate[]> {

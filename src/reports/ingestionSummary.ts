@@ -5,7 +5,8 @@ import ExcelJS from 'exceljs';
 import { portalKeys } from '../config/portals.js';
 import { metadataFields, type FashionImageMetadata } from '../config/metadataSchema.js';
 import { aiIneligibilityReason } from '../shared/aiEligibility.js';
-import { emptyBucketCounts, isDuplicateStatus, isSuccessfulInScopeRecord, targetBuckets } from '../shared/targetTracker.js';
+import { emptyBucketCounts, isDuplicateStatus, isSuccessfulInScopeRecord, targetBuckets, targetTotalDefault } from '../shared/targetTracker.js';
+import { sanitizeCategory } from '../shared/categorySanitizer.js';
 
 type PortalStatus = 'failed' | 'partial' | 'pass' | 'blocked' | 'missing_metadata';
 
@@ -16,11 +17,13 @@ interface PortalSummary {
   total_failed: number;
   total_blocked: number;
   total_duplicates: number;
+  skipped_out_of_scope: number;
+  shoes_accessories_skipped: number;
+  other_unknown_skipped: number;
   target_progress: string;
   valid_in_scope_count: number;
   target_total: number;
-  accessories_ignored_count: number;
-  unknown_ignored_count: number;
+  unknown_category_count: number;
   bucket_counts: Record<string, number>;
   total_ai_eligible: number;
   total_out_of_scope: number;
@@ -42,9 +45,11 @@ interface IngestionSummary {
   total_failed: number;
   total_blocked: number;
   total_duplicates: number;
+  skipped_out_of_scope: number;
+  shoes_accessories_skipped: number;
+  other_unknown_skipped: number;
   valid_in_scope_count: number;
-  accessories_ignored_count: number;
-  unknown_ignored_count: number;
+  unknown_category_count: number;
   total_ai_eligible: number;
   total_out_of_scope: number;
   total_low_resolution: number;
@@ -80,10 +85,12 @@ async function summarizePortal(portal: string, dir: string): Promise<PortalSumma
   const totalFailed = rows.filter((row) => row.download_status === 'failed').length;
   const totalBlocked = rows.filter(isBlockedRow).length;
   const totalDuplicates = rows.filter(isDuplicateRow).length;
+  const skippedOutOfScope = rows.filter(isSkippedOutOfScopeRow).length;
+  const shoesAccessoriesSkipped = rows.filter(isShoesAccessoriesSkippedRow).length;
+  const otherUnknownSkipped = rows.filter(isOtherUnknownSkippedRow).length;
   const validInScopeCount = rows.filter(isSuccessfulInScopeRecord).length;
   const bucketCounts = bucketCountsFromRows(rows);
-  const accessoriesIgnoredCount = rows.filter((row) => row.target_bucket === 'accessories_out_of_scope').length;
-  const unknownIgnoredCount = rows.filter((row) => row.target_bucket === 'unknown_out_of_scope').length;
+  const unknownCategoryCount = rows.filter((row) => sanitizeCategory(row.category) === 'unknown').length;
   const totalAiEligible = rows.filter(isAiEligibleRow).length;
   const totalOutOfScope = rows.filter((row) => booleanValue(row.out_of_scope_for_ai_analysis)).length;
   const totalLowResolution = rows.filter(isLowResolutionRow).length;
@@ -98,11 +105,13 @@ async function summarizePortal(portal: string, dir: string): Promise<PortalSumma
     total_failed: totalFailed,
     total_blocked: totalBlocked,
     total_duplicates: totalDuplicates,
-    target_progress: `${validInScopeCount}/100`,
+    skipped_out_of_scope: skippedOutOfScope,
+    shoes_accessories_skipped: shoesAccessoriesSkipped,
+    other_unknown_skipped: otherUnknownSkipped,
+    target_progress: `${validInScopeCount}/${targetTotalDefault}`,
     valid_in_scope_count: validInScopeCount,
-    target_total: 100,
-    accessories_ignored_count: accessoriesIgnoredCount,
-    unknown_ignored_count: unknownIgnoredCount,
+    target_total: targetTotalDefault,
+    unknown_category_count: unknownCategoryCount,
     bucket_counts: bucketCounts,
     total_ai_eligible: totalAiEligible,
     total_out_of_scope: totalOutOfScope,
@@ -142,9 +151,11 @@ function buildSummary(weekValue: string, portals: PortalSummary[]): IngestionSum
       total_failed: acc.total_failed + portal.total_failed,
       total_blocked: acc.total_blocked + portal.total_blocked,
       total_duplicates: acc.total_duplicates + portal.total_duplicates,
+      skipped_out_of_scope: acc.skipped_out_of_scope + portal.skipped_out_of_scope,
+      shoes_accessories_skipped: acc.shoes_accessories_skipped + portal.shoes_accessories_skipped,
+      other_unknown_skipped: acc.other_unknown_skipped + portal.other_unknown_skipped,
       valid_in_scope_count: acc.valid_in_scope_count + portal.valid_in_scope_count,
-      accessories_ignored_count: acc.accessories_ignored_count + portal.accessories_ignored_count,
-      unknown_ignored_count: acc.unknown_ignored_count + portal.unknown_ignored_count,
+      unknown_category_count: acc.unknown_category_count + portal.unknown_category_count,
       total_ai_eligible: acc.total_ai_eligible + portal.total_ai_eligible,
       total_out_of_scope: acc.total_out_of_scope + portal.total_out_of_scope,
       total_low_resolution: acc.total_low_resolution + portal.total_low_resolution,
@@ -155,9 +166,11 @@ function buildSummary(weekValue: string, portals: PortalSummary[]): IngestionSum
       total_failed: 0,
       total_blocked: 0,
       total_duplicates: 0,
+      skipped_out_of_scope: 0,
+      shoes_accessories_skipped: 0,
+      other_unknown_skipped: 0,
       valid_in_scope_count: 0,
-      accessories_ignored_count: 0,
-      unknown_ignored_count: 0,
+      unknown_category_count: 0,
       total_ai_eligible: 0,
       total_out_of_scope: 0,
       total_low_resolution: 0,
@@ -267,9 +280,11 @@ function renderMarkdown(summary: IngestionSummary): string {
     `- Total failed: ${summary.total_failed}`,
     `- Total blocked: ${summary.total_blocked}`,
     `- Total duplicates: ${summary.total_duplicates}`,
-    `- Valid in-scope target images: ${summary.valid_in_scope_count}`,
-    `- Accessories ignored: ${summary.accessories_ignored_count}`,
-    `- Unknown ignored: ${summary.unknown_ignored_count}`,
+    `- Valid clothing images: ${summary.valid_in_scope_count}`,
+    `- Skipped out of scope: ${summary.skipped_out_of_scope}`,
+    `- Shoes/accessories skipped: ${summary.shoes_accessories_skipped}`,
+    `- Other/unknown skipped: ${summary.other_unknown_skipped}`,
+    `- Unknown category rows: ${summary.unknown_category_count}`,
     `- Total AI eligible: ${summary.total_ai_eligible}`,
     `- Total out of scope: ${summary.total_out_of_scope}`,
     `- Total low resolution: ${summary.total_low_resolution}`,
@@ -277,11 +292,11 @@ function renderMarkdown(summary: IngestionSummary): string {
     '',
     '## Portal Summary',
     '',
-    '| Portal | Target Progress | Records | Success | Failed | Blocked | Duplicates | Accessories Ignored | Unknown Ignored | AI Eligible | Out of Scope | Low Resolution | Success % | Status | Buckets |',
-    '| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | --- |',
+    '| Portal | Target Progress | Records | Valid Clothing | Failed | Blocked | Duplicates | Skipped OOS | Shoes/Accessories Skipped | Other/Unknown Skipped | Unknown Category | AI Eligible | Out of Scope | Low Resolution | Success % | Status | Buckets |',
+    '| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | --- |',
     ...summary.portals.map(
       (portal) =>
-        `| ${portal.portal} | ${portal.target_progress} | ${portal.total_records} | ${portal.total_success} | ${portal.total_failed} | ${portal.total_blocked} | ${portal.total_duplicates} | ${portal.accessories_ignored_count} | ${portal.unknown_ignored_count} | ${portal.total_ai_eligible} | ${portal.total_out_of_scope} | ${portal.total_low_resolution} | ${portal.success_percentage}% | ${portal.status} | ${bucketSummary(portal.bucket_counts)} |`,
+        `| ${portal.portal} | ${portal.target_progress} | ${portal.total_records} | ${portal.valid_in_scope_count} | ${portal.total_failed} | ${portal.total_blocked} | ${portal.total_duplicates} | ${portal.skipped_out_of_scope} | ${portal.shoes_accessories_skipped} | ${portal.other_unknown_skipped} | ${portal.unknown_category_count} | ${portal.total_ai_eligible} | ${portal.total_out_of_scope} | ${portal.total_low_resolution} | ${portal.success_percentage}% | ${portal.status} | ${bucketSummary(portal.bucket_counts)} |`,
     ),
     '',
     '## Classification',
@@ -314,26 +329,38 @@ function renderConsoleSummary(summary: IngestionSummary): string {
     `Markdown: data/reports/week=${summary.week}/ingestion-summary.md`,
     `JSON: data/reports/week=${summary.week}/ingestion-summary.json`,
     '',
-    'Portal | Target | Records | Success | Failed | Duplicates | Accessories Ignored | Unknown Ignored | AI Eligible | Success % | Status',
+    'Portal | Target | Records | Valid Clothing | Failed | Blocked | Skipped OOS | Shoes/Accessories Skipped | Other/Unknown Skipped | AI Eligible | Success % | Status',
     ...summary.portals.map(
       (portal) =>
-        `${portal.portal} | ${portal.target_progress} | ${portal.total_records} | ${portal.total_success} | ${portal.total_failed} | ${portal.total_duplicates} | ${portal.accessories_ignored_count} | ${portal.unknown_ignored_count} | ${portal.total_ai_eligible} | ${portal.success_percentage}% | ${portal.status}`,
+        `${portal.portal} | ${portal.target_progress} | ${portal.total_records} | ${portal.valid_in_scope_count} | ${portal.total_failed} | ${portal.total_blocked} | ${portal.skipped_out_of_scope} | ${portal.shoes_accessories_skipped} | ${portal.other_unknown_skipped} | ${portal.total_ai_eligible} | ${portal.success_percentage}% | ${portal.status}`,
     ),
   ].join('\n');
 }
 
 function isBlockedRow(row: FashionImageMetadata): boolean {
-  return Boolean(row.blocked_status && row.blocked_status !== 'none');
+  return row.download_status === 'blocked' || Boolean(row.blocked_status && row.blocked_status !== 'none');
 }
 
 function isDuplicateRow(row: FashionImageMetadata): boolean {
   return booleanValue(row.is_duplicate) || isDuplicateStatus(row.download_status);
 }
 
+function isSkippedOutOfScopeRow(row: FashionImageMetadata): boolean {
+  return row.download_status === 'skipped_out_of_scope' || booleanValue(row.out_of_scope_for_ai_analysis);
+}
+
+function isShoesAccessoriesSkippedRow(row: FashionImageMetadata): boolean {
+  return isSkippedOutOfScopeRow(row) && /shoe|footwear|sneaker|sandal|boot|bag|jewelry|jewellery|accessory|watch|sunglasses/i.test(row.error_message);
+}
+
+function isOtherUnknownSkippedRow(row: FashionImageMetadata): boolean {
+  return isSkippedOutOfScopeRow(row) && (sanitizeCategory(row.category) === 'other' || sanitizeCategory(row.category) === 'unknown');
+}
+
 function bucketCountsFromRows(rows: FashionImageMetadata[]): Record<string, number> {
   const counts = emptyBucketCounts();
   for (const row of rows.filter(isSuccessfulInScopeRecord)) {
-    const bucket = row.target_bucket ?? '';
+    const bucket = sanitizeCategory(row.target_bucket ?? row.category);
     if ((targetBuckets as readonly string[]).includes(bucket)) counts[bucket as keyof typeof counts] += 1;
   }
   return counts;

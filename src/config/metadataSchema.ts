@@ -1,13 +1,30 @@
-export type MetadataCategory = 'men' | 'women' | 'kids' | 'unknown';
-export type MetadataPosition = 'upper_garment' | 'lower_garment' | 'footwear' | 'accessories' | 'unknown';
-export type MetadataSubcategory = 'outerwear' | 'underwear' | 'footwear' | 'unknown';
+﻿export type MetadataCategory = 'men_clothes' | 'women_clothes' | 'kids_clothes' | 'other' | 'unknown';
+export type MetadataPosition = 'unknown';
+export type MetadataSubcategory = 'unknown';
+export type MetadataGarmentType = 'unknown';
 export type MetadataDownloadStatus =
   | 'success'
   | 'failed'
+  | 'blocked'
+  | 'skipped_out_of_scope'
   | 'skipped_duplicate'
   | 'skipped_duplicate_current_run'
   | 'skipped_previous_week_duplicate';
-export type MetadataBlockedStatus = 'none' | 'captcha' | 'verification_page' | 'access_denied' | 'bot_detected';
+export type MetadataBlockedStatus =
+  | 'none'
+  | 'captcha'
+  | 'verification_page'
+  | 'access_denied'
+  | 'rate_limited'
+  | 'empty_response'
+  | 'bot_detected'
+  | 'cloudflare'
+  | 'akamai'
+  | 'datadome'
+  | 'imperva'
+  | 'perimeterx'
+  | 'fastly'
+  | 'generic_waf';
 
 export interface FashionImageMetadata {
   image_id: string;
@@ -17,7 +34,7 @@ export interface FashionImageMetadata {
   category: MetadataCategory;
   position: MetadataPosition;
   subcategory: MetadataSubcategory;
-  garment_type: string;
+  garment_type: MetadataGarmentType;
   product_name: string;
   brand: string;
   source_page_url: string;

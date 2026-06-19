@@ -13,7 +13,7 @@ src/main.ts
   -> imageDownloader.ts
   -> imageRegistry.ts
   -> metadataWriter.ts
-  -> data/raw-images/week=YYYY-WW/portal=<portal>/...
+  -> data/raw-images/week=YYYY-WW/portal=<portal>/category=<men_clothes|women_clothes|kids_clothes|other|unknown>/
   -> data/metadata/week=YYYY-WW/<portal>_metadata.xlsx
   -> data/reports/week=YYYY-WW/
 ```
@@ -41,6 +41,7 @@ EventBridge Scheduler
 - Crawlee owns browser lifecycle, request queue processing, retries, and session pooling through the npm package.
 - Browser cookies are carried into image download fallbacks to improve asset access on session-sensitive portals.
 - Local Excel output is weekly partitioned, with one workbook per portal plus `all_portals_metadata.xlsx` for combined audit review.
+- Local raw image output is category-only. The scraper does not create `position=` folders and does not classify garment position/type during scraping.
 - Coverage and ingestion reports are generated in `data/reports/week=YYYY-WW/` after full runner execution and by explicit report scripts.
 - Image validation rejects invalid response classes such as HTML, JSON, SVG, empty bodies, and placeholder-like URLs. It does not enforce a minimum 10 KB size.
 

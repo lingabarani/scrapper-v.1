@@ -1,13 +1,14 @@
 import { mkdir } from 'node:fs/promises';
 import path from 'node:path';
-import type { Category, Position } from '../types/metadata.js';
+import type { Category } from '../types/metadata.js';
+import { sanitizeCategory } from '../shared/categorySanitizer.js';
 
 export function dataDir(): string {
   return path.resolve(process.cwd(), 'data');
 }
 
-export function rawImagesDir(week: string, portal: string, category: Category, position: Position): string {
-  return path.join(dataDir(), 'raw-images', `week=${week}`, `portal=${portal}`, `category=${category}`, `position=${position}`);
+export function rawImagesDir(week: string, portal: string, category: Category): string {
+  return path.join(dataDir(), 'raw-images', `week=${week}`, `portal=${portal}`, `category=${sanitizeCategory(category)}`);
 }
 
 export function metadataDir(week: string): string {
@@ -34,8 +35,8 @@ export function combinedMetadataPath(week = currentIsoWeek()): string {
   return path.join(metadataDir(week), 'all_portals_metadata.xlsx');
 }
 
-export function s3ImageKey(week: string, portal: string, category: Category, position: Position, fileName: string): string {
-  return `raw-images/week=${week}/portal=${portal}/category=${category}/position=${position}/${fileName}`;
+export function s3ImageKey(week: string, portal: string, category: Category, fileName: string): string {
+  return `raw-images/week=${week}/portal=${portal}/category=${sanitizeCategory(category)}/${fileName}`;
 }
 
 export async function ensureOutputBase(week: string): Promise<void> {
@@ -45,8 +46,8 @@ export async function ensureOutputBase(week: string): Promise<void> {
   await mkdir(logsDir(), { recursive: true });
 }
 
-export async function ensureImageOutput(week: string, portal: string, category: Category, position: Position): Promise<string> {
-  const dir = rawImagesDir(week, portal, category, position);
+export async function ensureImageOutput(week: string, portal: string, category: Category): Promise<string> {
+  const dir = rawImagesDir(week, portal, category);
   await mkdir(dir, { recursive: true });
   return dir;
 }

@@ -3,14 +3,13 @@ import { inScopeForTrendAnalysis, targetBucketFor } from './targetTracker.js';
 
 export type AiIneligibilityReason =
   | ''
-  | 'accessories'
-  | 'unknown_category'
   | 'unknown_position'
   | 'missing_image_url'
   | 'missing_image_path'
   | 'unsupported_download_status'
   | 'blocked'
   | 'download_failed'
+  | 'out_of_scope'
   | 'error_detected';
 
 export type AiExclusionReason = AiIneligibilityReason;
@@ -35,11 +34,9 @@ export function applyAiEligibility(record: MetadataRecord): MetadataRecord {
 
 export function aiIneligibilityReason(record: MetadataRecord): AiIneligibilityReason {
   if (record.download_status === 'failed') return 'download_failed';
+  if (record.download_status === 'blocked') return 'blocked';
+  if (record.download_status === 'skipped_out_of_scope' || record.out_of_scope_for_ai_analysis) return 'out_of_scope';
   if (record.blocked_status && record.blocked_status !== 'none') return 'blocked';
-  if (record.out_of_scope_for_ai_analysis || record.position === 'accessories') return 'accessories';
-  if (!record.in_scope_for_trend_analysis) return 'unknown_position';
-  if (!record.category || record.category === 'unknown') return 'unknown_category';
-  if (!record.position || record.position === 'unknown') return 'unknown_position';
   if (!record.image_url) return 'missing_image_url';
   if (!isAiEligibleStatus(record.download_status)) return 'unsupported_download_status';
   if (!record.local_file_path) return 'missing_image_path';

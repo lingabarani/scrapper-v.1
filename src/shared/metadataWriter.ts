@@ -4,6 +4,9 @@ import path from 'node:path';
 import type { MetadataRecord } from '../types/metadata.js';
 import { metadataFields } from '../config/metadataSchema.js';
 import { combinedMetadataPath, portalMetadataPath } from '../utils/fileManager.js';
+import { sanitizeMetadataRecord } from './categorySanitizer.js';
+
+const metadataPortalOrder = ['asos', 'revolve', 'zara', 'hm', 'hbx', 'vogue', 'mango', 'shein'] as const;
 
 const widthByField: Record<string, number> = {
   image_id: 66,
@@ -20,22 +23,22 @@ const widthByField: Record<string, number> = {
 
 export async function writePortalMetadata(portal: string, week: string, records: MetadataRecord[]): Promise<string> {
   const outputPath = portalMetadataPath(portal, week);
-  await writeWorkbook(outputPath, records);
+  await writeWorkbook(outputPath, records.map(sanitizeMetadataRecord));
   return outputPath;
 }
 
 export async function writeCombinedMetadata(week: string, records: MetadataRecord[]): Promise<string> {
   const outputPath = combinedMetadataPath(week);
-  await writeWorkbook(outputPath, records);
+  await writeWorkbook(outputPath, records.map(sanitizeMetadataRecord));
   return outputPath;
 }
 
 export async function writeMetadataFiles(week: string, records: MetadataRecord[]): Promise<void> {
-  const portals = [...new Set(records.map((record) => record.portal))];
-  for (const portal of portals) {
-    await writePortalMetadata(portal, week, records.filter((record) => record.portal === portal));
+  const sanitizedRecords = records.map(sanitizeMetadataRecord).filter((record) => isKnownMetadataPortal(record.portal));
+  for (const portal of metadataPortalOrder) {
+    await writePortalMetadata(portal, week, sanitizedRecords.filter((record) => record.portal === portal));
   }
-  await writeCombinedMetadata(week, records);
+  await writeCombinedMetadata(week, sanitizedRecords);
 }
 
 async function writeWorkbook(filePath: string, records: MetadataRecord[]): Promise<void> {
@@ -74,10 +77,15 @@ function temporaryWorkbookPath(filePath: string): string {
 }
 
 function normalizeRecord(record: MetadataRecord): Record<string, string | number | boolean> {
+  const normalizedRecord = sanitizeMetadataRecord(record);
   return Object.fromEntries(
     metadataFields.map((field) => {
-      const value = record[field];
+      const value = normalizedRecord[field];
       return [field, value === undefined || value === null ? '' : value];
     }),
   );
+}
+
+function isKnownMetadataPortal(portal: string): boolean {
+  return (metadataPortalOrder as readonly string[]).includes(portal);
 }

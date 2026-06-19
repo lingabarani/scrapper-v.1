@@ -49,6 +49,13 @@ export function isUsableImageUrl(url: string): boolean {
   if (lower.includes('transparent-background') || lower.includes('/transparent') || lower.includes('/null')) return false;
   if (lower.includes('onetrust') || lower.includes('cookie') || lower.includes('consent')) return false;
   if (lower.includes('trx-hub.com') || lower.includes('/i/x/i.png')) return false;
-  if (lower.includes('logo') || lower.endsWith('.svg')) return false;
+  if (lower.includes('logo')) return false;
+  // Reject SVGs by pathname (handles URLs with query strings like image.svg?ts=123)
+  try {
+    const pathname = new URL(lower).pathname.toLowerCase();
+    if (pathname.endsWith('.svg')) return false;
+  } catch {
+    if (lower.endsWith('.svg')) return false;
+  }
   return /^https?:\/\//i.test(lower);
 }

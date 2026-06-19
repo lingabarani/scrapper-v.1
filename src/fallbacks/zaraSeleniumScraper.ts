@@ -7,7 +7,7 @@ import * as chrome from 'selenium-webdriver/chrome.js';
 import { portals, portalKeys } from '../config/portals.js';
 import { metadataFields } from '../config/metadataSchema.js';
 import type { Category, ImageCandidate, MetadataRecord, ScrapeTarget } from '../types/metadata.js';
-import { downloadImage, resetImageDedupe } from '../shared/imageDownloader.js';
+import { createSkippedOutOfScopeRecord, downloadImage, resetImageDedupe } from '../shared/imageDownloader.js';
 import { writeCombinedMetadata, writePortalMetadata } from '../shared/metadataWriter.js';
 import { ensurePortalOutput, portalMetadataPath } from '../utils/fileManager.js';
 import { logger } from '../utils/logger.js';
@@ -15,12 +15,18 @@ import { canonicalImageUrl, isProductUrl, isUsableImageUrl } from '../utils/urlS
 import { applyAiEligibility } from '../shared/aiEligibility.js';
 import { generateCoverageAudit } from '../reports/coverageAudit.js';
 import { generateIngestionSummary } from '../reports/ingestionSummary.js';
+import { classifyBlockedPage, isTerminalBlockedStatus, type BlockedPageStatus } from '../shared/blockedPageClassifier.js';
+import { saveFailureDiagnostics } from '../shared/failureDiagnostics.js';
+import { backoffForBlockedStatus, pacePortalRequest } from '../shared/requestPacing.js';
+import { sanitizeCategory, sanitizeMetadataRecord } from '../shared/categorySanitizer.js';
+import { isSuccessfulInScopeRecord } from '../shared/targetTracker.js';
+import { outOfScopeReasonForCandidate } from '../shared/clothingScopeFilter.js';
 
 const userAgent =
   'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0 Safari/537.36';
 
-const portal = portals.zara;
 const args = parseArgs(process.argv.slice(2));
+const portal = portals[args.portal];
 const week = isoWeek(new Date());
 const runId = randomUUID();
 const records: MetadataRecord[] = [];
@@ -36,13 +42,18 @@ try {
   for (const target of targets) {
     const quota = target.maxImages ?? perTargetQuota(args.maxImagesPerPortal, targets.length);
     let targetDone = 0;
-    const candidates = await extractFromTarget(driver, target);
+    const candidates = await extractFromTargetWithRetry(driver, target);
     for (const candidate of candidates) {
       if (targetDone >= quota) break;
+      const outOfScopeReason = outOfScopeReasonForCandidate(candidate);
+      if (outOfScopeReason) {
+        records.push(createSkippedOutOfScopeRecord(portal, candidate, runId, week, outOfScopeReason));
+        continue;
+      }
       const cookieHeader = await seleniumCookieHeader(driver);
       const record = await downloadImage(portal, candidate, undefined, cookieHeader, { runId, week });
       records.push(record);
-      if (record.download_status !== 'failed') targetDone += 1;
+      if (isSuccessfulInScopeRecord(record)) targetDone += 1;
     }
   }
 
@@ -51,18 +62,19 @@ try {
   }
 } catch (error) {
   records.push(failedRecord(error instanceof Error ? error.message : String(error), blockedStatusFromText(String(error))));
-  logger.error('Zara Selenium fallback failed', { error: error instanceof Error ? error.message : String(error) });
+  logger.error('Selenium fallback failed', { portal: portal.key, error: error instanceof Error ? error.message : String(error) });
 } finally {
   if (driver) await driver.quit();
 }
 
-await writePortalMetadata(portal.name, week, records);
+await writePortalMetadata(portal.name, week, records.map(sanitizeMetadataRecord));
 await updateCombinedMetadata(week);
 await generateCoverageAudit(week);
 await generateIngestionSummary(week);
 
 const summary = summarize(records);
-logger.info('Zara Selenium fallback completed', {
+logger.info('Selenium fallback completed', {
+  portal: portal.key,
   week,
   runId,
   candidates: seenCandidateUrls.size,
@@ -72,7 +84,6 @@ logger.info('Zara Selenium fallback completed', {
 
 async function createDriver(): Promise<WebDriver> {
   const options = new chrome.Options()
-    .addArguments('--disable-blink-features=AutomationControlled')
     .addArguments('--disable-dev-shm-usage')
     .addArguments('--no-sandbox')
     .addArguments('--window-size=1365,768')
@@ -84,17 +95,49 @@ async function createDriver(): Promise<WebDriver> {
   return new Builder().forBrowser('chrome').setChromeOptions(options as never).build();
 }
 
-async function extractFromTarget(driver: WebDriver, target: ScrapeTarget): Promise<ImageCandidate[]> {
-  logger.info('Opening Zara Selenium target', { url: target.url, category: target.category, position: target.position });
+async function extractFromTargetWithRetry(driver: WebDriver, target: ScrapeTarget): Promise<ImageCandidate[]> {
+  let lastError: Error | undefined;
+  for (let attempt = 0; attempt <= 1; attempt += 1) {
+    try {
+      if (attempt > 0) await backoffForBlockedStatus(blockedStatusFromText(lastError?.message ?? ''), attempt - 1);
+      return await extractFromTarget(driver, target, attempt);
+    } catch (error) {
+      lastError = error instanceof Error ? error : new Error(String(error));
+      const blockedStatus = blockedStatusFromText(lastError.message);
+      logger.warn('Selenium target extraction failed', {
+        portal: portal.key,
+        url: target.url,
+        category: target.category,
+        attempt,
+        blockedStatus,
+        error: lastError.message,
+      });
+      if (attempt >= 1 || isTerminalBlockedStatus(blockedStatus)) {
+        records.push(failedRecord(lastError.message, blockedStatus, target.url, target.category));
+        return [];
+      }
+    }
+  }
+  return [];
+}
+
+async function extractFromTarget(driver: WebDriver, target: ScrapeTarget, retryCount: number): Promise<ImageCandidate[]> {
+  logger.info('Opening Selenium target', { portal: portal.key, url: target.url, category: target.category });
+  await pacePortalRequest(target.url, {
+    portal: portal.key,
+    minDelayMs: portal.minDelayMs,
+    maxDelayMs: portal.maxDelayMs,
+  });
   await driver.get(target.url);
   await driver.wait(until.elementLocated(By.css('body')), 30_000);
   await driver.sleep(2500);
   await slowScroll(driver);
+  await waitForSeleniumImageCountToStabilize(driver);
 
   const blocked = await detectBlockedState(driver);
   if (blocked) {
-    records.push(failedRecord(blocked.reason, blocked.status, target.url, target.category, target.position));
-    return [];
+    await captureSeleniumFailureDiagnostics(driver, blocked.status, blocked.reason, retryCount);
+    throw new Error(`${blocked.status}: ${blocked.reason}`);
   }
 
   const raw = (await driver.executeScript(extractionScript())) as Array<{
@@ -120,22 +163,22 @@ async function extractFromTarget(driver: WebDriver, target: ScrapeTarget): Promi
       altText: item.altText,
       breadcrumbText: item.breadcrumbText,
       productText: item.productText,
-      categoryHint: target.category,
-      positionHint: target.position,
+      categoryHint: sanitizeCategory(target.category),
     });
     if (candidates.length >= (target.maxImages ?? args.maxImagesPerPortal)) break;
   }
 
   if (candidates.length === 0) {
-    records.push(failedRecord('no product images found', 'bot_detected', target.url, target.category, target.position));
+    records.push(failedRecord('no product images found', 'bot_detected', target.url, target.category));
   }
 
-  logger.info('Zara Selenium candidates extracted', { url: target.url, category: target.category, position: target.position, candidates: candidates.length });
+  logger.info('Selenium candidates extracted', { portal: portal.key, url: target.url, category: target.category, candidates: candidates.length });
   return candidates;
 }
 
 async function slowScroll(driver: WebDriver): Promise<void> {
-  for (let index = 0; index < 8; index += 1) {
+  const maxScrolls = Math.max(1, Number(process.env.SELENIUM_MAX_SCROLLS ?? process.env.CRAWLER_MAX_SCROLLS ?? portal.maxScrollRounds ?? 8));
+  for (let index = 0; index < maxScrolls; index += 1) {
     await driver.executeScript('window.scrollBy(0, Math.floor(window.innerHeight * 0.85));');
     await driver.sleep(900);
   }
@@ -145,24 +188,65 @@ async function slowScroll(driver: WebDriver): Promise<void> {
   await driver.sleep(1500);
 }
 
+async function waitForSeleniumImageCountToStabilize(driver: WebDriver): Promise<number> {
+  const stableChecks = Math.max(1, portal.imageStabilizationRounds ?? 3);
+  const maxChecks = Math.max(stableChecks + 1, Number(process.env.SELENIUM_IMAGE_STABILIZATION_CHECKS ?? 8));
+  let previousCount = -1;
+  let stableCount = 0;
+  let latestCount = 0;
+
+  for (let index = 0; index < maxChecks; index += 1) {
+    latestCount = Number(await driver.executeScript('return document.images ? document.images.length : 0;'));
+    if (latestCount === previousCount) stableCount += 1;
+    else stableCount = 0;
+    if (stableCount >= stableChecks) return latestCount;
+    previousCount = latestCount;
+    await driver.sleep(700);
+  }
+
+  return latestCount;
+}
+
 async function detectBlockedState(driver: WebDriver): Promise<{ status: MetadataRecord['blocked_status']; reason: string } | undefined> {
   const title = await driver.getTitle().catch(() => '');
   const bodyText = await driver.findElement(By.css('body')).getText().catch(() => '');
   const currentUrl = await driver.getCurrentUrl().catch(() => '');
-  const text = `${title} ${bodyText} ${currentUrl}`.toLowerCase();
 
-  if (text.includes('captcha')) return { status: 'captcha', reason: 'captcha detected' };
-  if (text.includes('verify you are human') || text.includes('verification')) {
-    return { status: 'verification_page', reason: 'verification page detected' };
-  }
-  if (text.includes('access denied') || text.includes('forbidden') || text.includes('403')) {
-    return { status: 'access_denied', reason: 'access denied or forbidden response detected' };
-  }
-  if (text.includes('bot') || text.includes('unusual traffic')) {
-    return { status: 'bot_detected', reason: 'bot detection or unusual traffic page detected' };
-  }
-  if (!bodyText.trim() && !title.trim()) return { status: 'bot_detected', reason: 'blank or empty response' };
+  const status = classifyBlockedPage({
+    page_title: title,
+    final_url: currentUrl,
+    body_snippet: bodyText.slice(0, 2000),
+    portal,
+  });
+  if (status !== 'none') return { status, reason: `${status} detected` };
   return undefined;
+}
+
+async function captureSeleniumFailureDiagnostics(driver: WebDriver, blockedStatus: BlockedPageStatus, reason: string, retryCount: number): Promise<void> {
+  try {
+    const pageTitle = await driver.getTitle().catch(() => '');
+    const finalUrl = await driver.getCurrentUrl().catch(() => portal.baseUrl);
+    const bodySnippet = (await driver.findElement(By.css('body')).getText().catch(() => '')).slice(0, 2000);
+    const html = await driver.getPageSource().catch(() => undefined);
+    const screenshotBase64 = await driver.takeScreenshot().catch(() => undefined);
+    await saveFailureDiagnostics({
+      week,
+      portal: portal.name,
+      blockedStatus,
+      finalUrl,
+      pageTitle,
+      bodySnippet,
+      html,
+      screenshot: screenshotBase64 ? Buffer.from(screenshotBase64, 'base64') : undefined,
+      reason,
+      retryCount,
+    });
+  } catch (error) {
+    logger.warn('Selenium failure diagnostics capture failed', {
+      portal: portal.key,
+      error: error instanceof Error ? error.message : String(error),
+    });
+  }
 }
 
 function extractionScript(): string {
@@ -179,7 +263,7 @@ function extractionScript(): string {
       const normalized = absolute(imageUrl);
       if (!normalized || normalized.startsWith('data:') || normalized.startsWith('blob:')) return;
       if (/null|transparent-background|\\.svg|onetrust|cookie|consent|logo/i.test(normalized)) return;
-      if (!productUrl || !/-p\\d+\\.html/i.test(productUrl)) return;
+      if (!productUrl || !(/-p-?\\d+\\.html/i.test(productUrl) || /\\/product\\//i.test(productUrl))) return;
       candidates.push({
         imageUrl: normalized,
         productUrl: productUrl ? absolute(productUrl) : undefined,
@@ -221,18 +305,18 @@ function failedRecord(
   blockedStatus: MetadataRecord['blocked_status'],
   pageUrl = portal.baseUrl,
   category: Category = 'unknown',
-  position: MetadataRecord['position'] = 'unknown',
 ): MetadataRecord {
   const now = new Date();
+  const sanitizedCategory = sanitizeCategory(category);
   return applyAiEligibility({
     image_id: '',
     scraper_run_id: runId,
     week,
     portal: portal.name,
-    category,
-    position,
+    category: sanitizedCategory,
+    position: 'unknown',
     subcategory: 'unknown',
-    garment_type: '',
+    garment_type: 'unknown',
     product_name: '',
     brand: portal.label,
     source_page_url: pageUrl,
@@ -254,7 +338,7 @@ function failedRecord(
     first_seen_week: '',
     retry_count: 0,
     blocked_status: blockedStatus,
-    out_of_scope_for_ai_analysis: position === 'accessories',
+    out_of_scope_for_ai_analysis: false,
     ai_eligible: false,
     ai_ineligibility_reason: '',
     ai_exclusion_reason: '',
@@ -268,6 +352,7 @@ function targetsForRun(): ScrapeTarget[] {
   const quota = perTargetQuota(args.maxImagesPerPortal, portal.scrapeTargets.length);
   return portal.scrapeTargets.map((target) => ({
     ...target,
+    category: sanitizeCategory(target.category),
     maxImages: Math.min(target.maxImages ?? quota, quota),
   }));
 }
@@ -288,7 +373,7 @@ async function seleniumCookieHeader(driver: WebDriver): Promise<string> {
 async function updateCombinedMetadata(weekValue: string): Promise<void> {
   const allRecords: MetadataRecord[] = [];
   for (const key of portalKeys) {
-    allRecords.push(...(await readMetadataWorkbook(portalMetadataPath(key, weekValue))));
+    allRecords.push(...(await readMetadataWorkbook(portalMetadataPath(key, weekValue))).map(sanitizeMetadataRecord));
   }
   await writeCombinedMetadata(weekValue, allRecords);
 }
@@ -327,16 +412,11 @@ function summarize(items: MetadataRecord[]): {
   };
 }
 
-function blockedStatusFromText(value: string): MetadataRecord['blocked_status'] {
-  const text = value.toLowerCase();
-  if (text.includes('captcha')) return 'captcha';
-  if (text.includes('verify') || text.includes('verification')) return 'verification_page';
-  if (text.includes('access denied') || text.includes('forbidden') || text.includes('403')) return 'access_denied';
-  if (text.includes('bot') || text.includes('unusual traffic') || text.includes('blank') || text.includes('empty')) return 'bot_detected';
-  return 'none';
+function blockedStatusFromText(value: string): BlockedPageStatus {
+  return classifyBlockedPage({ body_snippet: value, portal });
 }
 
-function parseArgs(argv: string[]): { maxImagesPerPortal: number } {
+function parseArgs(argv: string[]): { maxImagesPerPortal: number; portal: 'zara' | 'shein' } {
   const values = Object.fromEntries(
     argv
       .filter((arg) => arg.startsWith('--'))
@@ -345,7 +425,12 @@ function parseArgs(argv: string[]): { maxImagesPerPortal: number } {
         return [key, rest.join('=') || 'true'];
       }),
   );
+  const selectedPortal = String(values.portal ?? process.env.SELENIUM_PORTAL ?? 'zara').toLowerCase();
+  if (selectedPortal !== 'zara' && selectedPortal !== 'shein') {
+    throw new Error('Selenium fallback is restricted to --portal=zara or --portal=shein');
+  }
   return {
+    portal: selectedPortal,
     maxImagesPerPortal: Number(values.maxImagesPerPortal ?? process.env.MAX_IMAGES_PER_PORTAL ?? 50),
   };
 }

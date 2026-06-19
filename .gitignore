@@ -5,5 +5,10 @@ dist/
 storage/
 data/*/images/*
 data/*/metadata.xlsx
+data/raw-images/
+data/metadata/
+data/reports/
+data/logs/
+data/index/
 *.log
 debug*.png

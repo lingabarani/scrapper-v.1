@@ -9,10 +9,12 @@ Implemented in this repository:
 - Crawlee + Playwright browser scraping for ASOS, HBX/Hypebeast, Revolve, Zara, H&M, Vogue, Mango, and Shein.
 - Browser-rendered DOM extraction for lazy-loaded catalog images.
 - Product URL matching using portal-specific patterns.
-- Image download retries, browser-style headers, validation, and failure logging.
+- Clothing-only category page targeting, image download retries, browser-style headers, validation, and failure logging.
 - Weekly partitioned storage under `data/raw-images/week=YYYY-WW/` and `data/metadata/week=YYYY-WW/`.
 - Metadata for successful, failed, duplicate, blocked, out-of-scope, and AI-ineligible rows.
 - Weekly coverage and ingestion reports under `data/reports/week=YYYY-WW/`.
+- Safe resilience utilities for blocked-page diagnostics, bounded retry/backoff, request pacing, dedupe, and portal session tuning.
+- Selenium fallback is restricted to Zara and Shein only.
 
 Documented for the broader SOW:
 
@@ -49,14 +51,22 @@ CLI options:
 Each run writes to weekly partitions:
 
 ```text
-data/raw-images/week=YYYY-WW/portal=<portal>/category=<category>/position=<position>/
+data/raw-images/week=YYYY-WW/portal=<asos|revolve|zara|hm|hbx|vogue|mango|shein>/category=<men_clothes|women_clothes|kids_clothes|other|unknown>/
 data/metadata/week=YYYY-WW/<portal>_metadata.xlsx
 data/metadata/week=YYYY-WW/all_portals_metadata.xlsx
 data/reports/week=YYYY-WW/coverage-audit.md
 data/reports/week=YYYY-WW/ingestion-summary.md
 ```
 
-The workbook includes SOW category/position, source URL, image URL, local/S3-ready path, SHA256 identity, duplicate status, blocked status, resolution validation, AI eligibility, exclusion reason, error message, and scrape timestamp.
+The scraper intentionally targets only men, women, and kids clothing/apparel category pages. It does not intentionally target shoes, footwear, bags, accessories, jewelry, beauty, home, decor, cosmetics, watches, or sunglasses.
+
+Metadata category values remain `men_clothes`, `women_clothes`, `kids_clothes`, `other`, or `unknown`, but portal target progress counts only successful men/women/kids clothing images. Obvious non-clothing candidates are skipped before download when detectable and recorded as `download_status=skipped_out_of_scope`.
+
+The scraper does not classify upper/lower/footwear, garment type, color, pattern, silhouette, neckline, sleeves, or design details during scraping. The workbook keeps `position`, `subcategory`, and `garment_type` for schema stability and writes them as `unknown` for AI/Bedrock Phase-3 enrichment.
+
+Image filenames use `<portal>_<category>_<sha256short>_<timestamp>.<true_ext>`, for example `asos_men_clothes_a84f92cd_20260619T154212.jpg`.
+
+The workbook includes category, source URL, image URL, local/S3-ready path, SHA256 identity, duplicate status, blocked status, resolution validation, AI eligibility, exclusion reason, error message, and scrape timestamp.
 
 Useful validation commands:
 
